@@ -94,6 +94,7 @@
 
 <script>
 const DKAB = {
+  4:["Günlük Hayattaki Dinî İfadeler","İslam'ı Tanıyalım","Güzel Ahlak","Hz. Muhammed'i Tanıyalım","Din ve Temizlik"],
   5:["Allah İnancı","Namaz","Kur'an-ı Kerim","Peygamber Kıssaları","Mimarimizde Dinî Motifler"],
   6:["Peygamber ve İlahi Kitap İnancı","Ramazan ve Oruç","Ahlaki Davranışlar","Peygamberliğinden Önce Hz. Muhammed","Kültürümüzdeki Dinî Motifler"],
   7:["Melek ve Ahiret İnancı","Hac, Umre ve Kurban","İslam Düşüncesinde Yorumlar","Peygamber Olarak Hz. Muhammed","Yaşayan Dünya Dinleri"],
@@ -101,18 +102,19 @@ const DKAB = {
 };
 // Hazır setler: [sınıf, ünite no] -> {dosya, sayfa, içerik}
 const SETLER = {
+  "4-2":{dosya:"4-Sinif-Islami-Taniyalim-Unitesi-Etkinlik-Seti.pdf",sayfa:11,icerik:"İnanç esasları eşleştirme, İslam'ın beş şartı (el etkinliği), inanç mı şart mı, Kur'an-ı Kerim'i tanıyalım, kavramlar domino, Kelime-i şehadet ve tevhid, Âmentü duası, doğru-yanlış ve beş vakit, bingo"},
   "5-2":{dosya:"5-Sinif-Namaz-Unitesi-Etkinlik-Seti.pdf",sayfa:21,icerik:"Abdest ve namaz sıralama kartları, abdest-gusül-teyemmüm, abdesti bozan durumlar, farz-vacip-nafile, namazları tanıyalım, vakit-rekât eşleştirme, vakit çarkı, farzlar ağacı, bozar mı bozmaz mı, domino, kıble pusulası ve seccade, bingo, Tahiyyat duası, namazın kazandırdıkları"},
   "6-2":{dosya:"6-Sinif-Ramazan-ve-Oruc-Unitesi-Etkinlik-Seti.pdf",sayfa:10,icerik:"Oruçlu bir gün sıralaması, orucu bozan ve bozmayan durumlar, oruç çeşitleri, bayram namazının kılınışı, Ramazan kavramları domino, orucun kazandırdıkları, iftar duası, bingo"},
   "7-2":{dosya:"7-Sinif-Hac-Umre-ve-Kurban-Unitesi-Etkinlik-Seti.pdf",sayfa:17,icerik:"Haccın yapılışı, hac mı umre mi, farzlar-vacipler ve ihram, hac mekânları haritası, domino, telbiye ve teşrik tekbiri, kurbanlık hayvanlar, kurban olur mu, kurban çeşitleri, kültürümüzde hac ve kurban, Kâfirun suresi, bingo"},
   "8-2":{dosya:"8-Sinif-Zekat-ve-Sadaka-Unitesi-Etkinlik-Seti.pdf",sayfa:13,icerik:"Zekât kimlere verilir, zekât verilebilir mi, hangi maldan ne kadar, zekât-sadaka-fitre, her iyilik sadakadır, faydalar ve vakıf kültürü, domino, Hz. Şuayb, Maun suresi, bingo"}
 };
-const SRENK={5:["#2e7d32","#e9f5ea"],6:["#e07a1f","#fdf0e3"],7:["#c2185b","#fce9f1"],8:["#3553c9","#e9eefb"]};
+const SRENK={4:["#0e8a8f","#e4f5f5"],5:["#2e7d32","#e9f5ea"],6:["#e07a1f","#fdf0e3"],7:["#c2185b","#fce9f1"],8:["#3553c9","#e9eefb"]};
 const RENK=[["#2f8a55","#eef8f1"],["#d9772e","#fff4e8"],["#c2185b","#fdecf3"],["#3563c9","#edf2fd"],["#5a46b5","#f1eefb"]];
 let sinif=5;
 try{ const k=JSON.parse(localStorage.getItem("etkinlikSecim")||"{}"); if(k.sinif) sinif=k.sinif; }catch(e){}
 function ciz(){
   try{ localStorage.setItem("etkinlikSecim",JSON.stringify({sinif})); }catch(e){}
-  document.getElementById("siniflar").innerHTML=[5,6,7,8].map(s=>
+  document.getElementById("siniflar").innerHTML=[4,5,6,7,8].map(s=>
     `<button class="sinif${s===sinif?" aktif":""}" style="--c:${SRENK[s][0]};--ct:${SRENK[s][1]}" onclick="sinifSec(${s})">${s}. Sınıf</button>`).join("");
   document.getElementById("bolumBaslik").textContent=`${sinif}. Sınıf Din Kültürü ve Ahlak Bilgisi`;
   let h="";
