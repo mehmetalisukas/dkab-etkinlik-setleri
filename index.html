@@ -1,97 +1,88 @@
 <!DOCTYPE html>
-<html lang="tr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Etkinlik Setleri · Mehmet Ali SUKAS</title>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DKAB Etkinlik Setleri · Mehmet Ali Sukas</title>
 <style>
-  :root{
-    --bg:#1e2a32; --kart:#ffffff; --yazi:#1f2a33; --soluk:#5d6b76;
-    --ana:#1f7a5c; --ana2:#134d3a; --acik:#e6f3ee; --vurgu:#c8963e; --cizgi:#e2ddd2;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--yazi);min-height:100vh;display:flex;flex-direction:column}
-  header{background:linear-gradient(135deg,var(--ana),var(--ana2));color:#fff;text-align:center;padding:28px 16px 22px}
-  header h1{font-size:clamp(24px,4vw,38px);letter-spacing:.5px}
-  header p{margin-top:6px;opacity:.9;font-size:clamp(14px,2vw,18px)}
-  .kapsayici{width:100%;max-width:1100px;margin:0 auto;padding:20px 16px 40px;flex:1}
-  .baslik-kucuk{text-align:center;color:var(--soluk);font-weight:600;margin:6px 0 10px;font-size:15px}
-  .sekmeler,.siniflar{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:18px}
-  .sekme,.sinif{border:2px solid var(--ana);background:#fff;color:var(--ana);font-size:17px;font-weight:700;
-    padding:12px 20px;border-radius:12px;cursor:pointer;min-width:150px;transition:.15s}
-  .sinif{min-width:110px;font-size:18px}
-  .sekme:hover,.sinif:hover{background:#e8f2ef}
-  .sekme.aktif,.sinif.aktif{background:var(--ana);color:#fff}
-  .bolum-baslik{text-align:center;font-size:22px;margin:8px 0 18px;color:var(--ana2)}
-  .izgara{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
-  .izgara>.kart{width:calc(50% - 8px)}
-  .izgara>.kart.tum,.izgara>.ayrac{width:100%}
-  @media(max-width:700px){.izgara>.kart{width:100%}}
-  .kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;padding:18px;display:flex;flex-direction:column;
-    align-items:center;text-align:center;box-shadow:0 2px 6px rgba(0,0,0,.05)}
-  .kart.tum{border:3px solid var(--vurgu);background:#fffaf0;grid-column:1/-1;flex-direction:row;gap:18px;text-align:left;padding:20px 24px}
-  .kart.tum .ust{flex:1}
-  .kart.tum h3{justify-content:flex-start;min-height:0;margin:4px 0 0;font-size:22px}
-  .kart.tum .butonlar{width:auto;min-width:320px}
-  .kart.tum .etiket{font-size:15px;padding:5px 14px}
-  .kart.unite{border:2px solid var(--r);border-top:10px solid var(--r);overflow:hidden;background:var(--t)}
-  .kart.unite .no{width:46px;height:46px;border-radius:50%;background:var(--r);color:#fff;font-weight:800;font-size:24px;display:flex;align-items:center;justify-content:center;margin-bottom:8px}
-  .kart.unite .etiket{background:#fff;color:var(--r);border:2px solid var(--r)}
-  .ayrac{grid-column:1/-1;font-weight:800;color:var(--soluk);font-size:15px;margin:6px 0 -4px;text-align:center;letter-spacing:.5px}
-  @media(max-width:640px){.kart.tum{flex-direction:column;text-align:center}.kart.tum h3{justify-content:center}.kart.tum .butonlar{width:100%;min-width:0}}
-  .etiket{display:inline-block;background:var(--vurgu);color:#fff;font-weight:700;font-size:14px;padding:4px 12px;border-radius:20px;margin-bottom:10px}
-  .kart h3{font-size:19px;line-height:1.3;margin-bottom:14px;min-height:50px;display:flex;align-items:center;justify-content:center}
-  .butonlar{display:flex;gap:10px;justify-content:center;width:100%}
-  .btn{flex:1;text-decoration:none;font-weight:700;font-size:16px;padding:12px 10px;border-radius:10px;text-align:center}
-  .btn.ac{background:var(--ana);color:#fff}
-  .btn.ac:hover{background:var(--ana2)}
-  .btn.indir{background:#fff;color:var(--ana);border:2px solid var(--ana)}
-  .btn.indir:hover{background:#e8f2ef}
-  .sekme{border:3px solid var(--c);background:var(--ct);color:var(--c)}
-  .sekme:hover{filter:brightness(.96);background:var(--ct)}
-  .sekme.aktif{background:var(--c);color:#fff;box-shadow:0 4px 10px rgba(0,0,0,.18);transform:translateY(-1px)}
-  .sinif{border:3px solid var(--c);background:var(--ct);color:var(--c)}
-  .sinif:hover{filter:brightness(.96);background:var(--ct)}
-  .sinif.aktif{background:var(--c);color:#fff;box-shadow:0 4px 10px rgba(0,0,0,.18);transform:translateY(-1px)}
-  .bilgi{text-align:center;color:var(--soluk);font-size:15px;margin-top:22px;line-height:1.5}
-  footer{text-align:center;padding:16px;color:var(--soluk);font-size:14px;border-top:1px solid var(--cizgi);background:#fff}
-  body{background:var(--bg)}
-  .baslik-kucuk{color:#c9d4dc}
-  .bolum-baslik{color:#ffffff}
-  .ayrac{color:#c9d4dc!important}
-  .bilgi{color:#c9d4dc}
-  .bilgi b{color:#fff}
-  footer{background:#162027;color:#a9b6bf;border-top:1px solid #2c3a44}
-  .kart{box-shadow:0 4px 14px rgba(0,0,0,.35)}
-  header{box-shadow:0 2px 10px rgba(0,0,0,.4)}
-  #mufredat{text-align:center;margin:-8px 0 16px}
-  .mf{display:inline-block;font-weight:800;font-size:15px;padding:6px 16px;border-radius:999px;color:#fff}
-  .mf.yeni{background:#1f8a5c}
-  .mf.eski{background:#b8701a}
-  .mfu{max-width:640px;margin:10px auto 0;background:#fff4d6;color:#5c3b00;border:2px solid #e0a11a;border-radius:10px;padding:10px 14px;font-size:15px;line-height:1.4}
-  .kart.yakinda{opacity:.6}
-  .kart.yakinda .btn{background:#eee;color:#777;border:2px dashed #bbb;pointer-events:none}
-  .icerik{font-size:14px;color:#33424d;line-height:1.45;margin:-4px 0 14px;text-align:left;background:#fff;border-radius:10px;padding:10px 12px;width:100%}
-  .icerik b{color:var(--r)}
-</style>
-</head>
-<body>
+*{box-sizing:border-box}
+:root{--ink:#1d2433;--mut:#667085;--bg:#f4f2ee;--line:#e4dfd5;--gold:#c9a24a}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;display:flex;flex-direction:column}
+header{background:linear-gradient(135deg,#1f2a44,#2d3d63);color:#fff;text-align:center;padding:34px 16px 30px;border-bottom:4px solid var(--gold)}
+header h1{margin:0;font-size:clamp(1.5rem,3.2vw,2.2rem);letter-spacing:.01em}
+header p{margin:8px 0 0;color:#d9deea;font-size:1rem}
+header .vr{display:inline-block;margin-top:14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 16px;font-weight:700;font-size:.92rem;color:#ffe3a3}
+main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:28px 16px 40px}
+.stats{display:flex;gap:14px;justify-content:center;margin:0 auto 26px;max-width:520px}
+.stats div{flex:1;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center;color:var(--mut);font-size:.9rem;box-shadow:0 2px 6px rgba(20,30,50,.05)}
+.stats b{display:block;font-size:1.6rem;color:var(--ink);margin-top:2px}
+h2.t{text-align:center;font-size:1.25rem;margin:0 0 18px;color:var(--ink)}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}.grid .card{flex:0 1 190px;min-width:170px}
+.card{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 20px 20px;text-align:center;cursor:pointer;transition:transform .15s,box-shadow .15s;box-shadow:0 3px 10px rgba(20,30,50,.06);overflow:hidden;font:inherit;color:inherit;width:100%}
+.card::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:var(--c)}
+.card:hover,.card:focus-visible{transform:translateY(-3px);box-shadow:0 10px 24px rgba(20,30,50,.12);outline:none}
+.card .ic{width:68px;height:68px;margin:4px auto 12px;border-radius:50%;display:grid;place-items:center;font-size:2rem;background:var(--l)}
+.card h3{margin:0;font-size:1.08rem;min-height:2.6em;display:flex;align-items:center;justify-content:center;color:var(--c)}
+.card p{margin:6px 0 14px;color:var(--mut);font-size:.92rem}
+.card .go{display:inline-block;font-weight:800;font-size:.95rem;color:#fff;background:var(--c);border-radius:999px;padding:8px 20px}
+.bar{display:flex;align-items:center;justify-content:center;position:relative;margin:0 0 22px;min-height:46px}
+.back{position:absolute;left:0;top:50%;transform:translateY(-50%);font:inherit;font-weight:800;font-size:.95rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px;cursor:pointer;color:var(--ink);box-shadow:0 2px 6px rgba(20,30,50,.06)}
+.back:hover{background:#faf8f4}
+.ch{display:flex;align-items:center;gap:12px}
+.ch .ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:1.5rem;background:var(--l)}
+.ch h2{margin:0;font-size:clamp(1.2rem,2.6vw,1.6rem);color:var(--c)}
+.gr{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}.gr .g{flex:0 1 300px;min-width:260px}
+.g{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 3px 10px rgba(20,30,50,.06);display:flex;flex-direction:column;gap:12px;text-align:center;border-top:6px solid var(--c)}
+.g .n{font-size:2rem;font-weight:900;color:var(--c);line-height:1}
+.g h4{margin:0;font-size:1.02rem;color:var(--ink)}
+.g .vk{font-size:.82rem;color:var(--mut);min-height:1.1em}
+.bt{display:flex;gap:10px}
+.bt a{flex:1;text-decoration:none;font-weight:800;font-size:1rem;padding:11px 8px;border-radius:12px;border:2px solid var(--c);transition:filter .15s}
+.bt a:hover{filter:brightness(1.08)}
+.bt a small{display:block;font-weight:600;font-size:.72rem;margin-top:2px;opacity:.9}
+.bt .a{background:var(--c);color:#fff}.bt .i{background:#fff;color:var(--c)}
+.note{margin:28px auto 0;max-width:760px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:12px;padding:12px 16px;font-size:.92rem;color:#4a4231;text-align:center}
+footer{text-align:center;color:var(--mut);font-size:.85rem;padding:18px 12px 24px;border-top:1px solid var(--line);background:#fbfaf7}
+footer b{color:var(--ink)}
+@media (max-width:620px){.bar{flex-direction:column;gap:12px}.back{position:static;transform:none}}
+.gc{cursor:pointer;font:inherit;color:inherit;transition:transform .15s,box-shadow .15s}
+.gc:hover,.gc:focus-visible{transform:translateY(-3px);box-shadow:0 10px 24px rgba(20,30,50,.12);outline:none}
+.gc .go{align-self:center;display:inline-block;font-weight:800;font-size:.95rem;color:#fff;background:var(--c);border-radius:999px;padding:8px 22px}
+.gr.u .g{flex:0 1 330px}
+.g .no{width:46px;height:46px;margin:0 auto;border-radius:50%;background:var(--c);color:#fff;font-weight:900;font-size:1.35rem;display:grid;place-items:center}
+.g .et{font-size:.85rem;font-weight:800;color:var(--c);letter-spacing:.02em}
+.g h4{min-height:2.6em;display:flex;align-items:center;justify-content:center}
+.g .ick{font-size:.86rem;color:#4a5160;line-height:1.45;text-align:left;background:var(--l,#f6f4ef);border-radius:10px;padding:10px 12px}
+.g .ick b{color:var(--c)}
+.wide{max-width:1012px;margin:0 auto 18px;background:#fffaf0;border:2px solid var(--gold);border-radius:18px;padding:18px 22px;display:flex;align-items:center;gap:18px;box-shadow:0 3px 10px rgba(20,30,50,.06)}
+.wide .tx{flex:1;text-align:left}.wide .tx .et{font-weight:800;color:#8a6a1c;font-size:.88rem}.wide .tx h4{margin:4px 0 0;font-size:1.15rem}
+.wide .bt{min-width:300px}
+.ayr{text-align:center;color:var(--mut);font-weight:800;font-size:.85rem;letter-spacing:.12em;margin:4px 0 14px}
+.mf{text-align:center;margin:-8px 0 18px}.mf span{display:inline-block;font-weight:800;font-size:.85rem;padding:5px 14px;border-radius:999px;color:#fff}
+.mf .yeni{background:#2f7a57}.mf .eski{background:#b8701a}
+.g.yk{opacity:.6}.g.yk .bt span{flex:1;font-weight:800;padding:11px 8px;border-radius:12px;border:2px dashed #bbb;color:#888;background:#f3f3f3}
+@media (max-width:640px){.wide{flex-direction:column;text-align:center}.wide .tx{text-align:center}.wide .bt{min-width:0;width:100%}}
+
+#siniflar{max-width:1000px;margin:0 auto}
+.bt a{text-align:center}
+.gr.c2{max-width:700px;margin:0 auto}
+#setler .g{flex:0 1 520px}
+#yakin .ayr{margin-top:26px}
+.yk2{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.yk2 span{background:#fff;border:2px dashed #cfc8ba;border-radius:999px;padding:8px 16px;font-weight:700;font-size:.92rem;color:#7a7f8a}
+.yk2 span b{color:var(--c)}
+</style></head><body>
 <header>
-  <h1>DKAB Etkinlik Setleri</h1>
-  <p>Yazdırılabilir, renkli sınıf etkinlikleri · Kes-yapıştır, sıralama, eşleştirme, domino, bingo</p>
-  <p><b>Son güncelleme: 8 Aralık 2026</b></p>
+ <h1>DKAB Etkinlik Setleri</h1>
+ <p>Yazdırılabilir, renkli sınıf etkinlikleri · Kes-yapıştır, sıralama, eşleştirme, domino, bingo</p>
+ <span class="vr">Son güncelleme · 8 Aralık 2026</span>
 </header>
-
-<div class="kapsayici">
-  <div class="baslik-kucuk">Sınıf seçin</div>
-  <div class="siniflar" id="siniflar"></div>
-  <h2 class="bolum-baslik" id="bolumBaslik"></h2>
-  <div class="izgara" id="izgara"></div>
-  <p class="bilgi"><b>Seti Aç</b> düğmesi PDF dosyasını yeni sekmede açar. <b>İndir</b> düğmesi dosyayı cihaza kaydeder.<br>Her sette cevap anahtarı ve öğretmen notları bulunur. Renkli çıktı alınması önerilir.</p>
-</div>
-
-<footer>Hazırlayan: Mehmet Ali SUKAS · Din Kültürü ve Ahlak Bilgisi Öğretmeni · 2026</footer>
-
+<main>
+ <section id="home"><h2 class="t">Sınıf seçin</h2><div class="gr" id="siniflar"></div></section>
+ <section id="sayfa" hidden>
+  <div class="bar"><button class="back" id="geri" type="button">← Tüm Sınıflar</button><div class="ch" id="baslik"></div></div>
+  <div class="gr u" id="setler"></div><div id="yakin"></div>
+ </section>
+ <div class="note"><b>Seti Aç</b> PDF dosyasını yeni sekmede açar, <b>İndir</b> cihaza kaydeder. Her sette cevap anahtarı ve öğretmen notları bulunur. Renkli çıktı alınması önerilir.</div>
+</main>
+<footer>Hazırlayan <b>Mehmet Ali Sukas</b> · DKAB Öğretmeni · 2026</footer>
 <script>
 const DKAB = {
   4:["Günlük Hayattaki Dinî İfadeler","İslam'ı Tanıyalım","Güzel Ahlak","Hz. Muhammed'i Tanıyalım","Din ve Temizlik"],
@@ -108,31 +99,20 @@ const SETLER = {
   "7-2":{dosya:"7-Sinif-Hac-Umre-ve-Kurban-Unitesi-Etkinlik-Seti.pdf",sayfa:17,icerik:"Haccın yapılışı, hac mı umre mi, farzlar-vacipler ve ihram, hac mekânları haritası, domino, telbiye ve teşrik tekbiri, kurbanlık hayvanlar, kurban olur mu, kurban çeşitleri, kültürümüzde hac ve kurban, Kâfirun suresi, bingo"},
   "8-2":{dosya:"8-Sinif-Zekat-ve-Sadaka-Unitesi-Etkinlik-Seti.pdf",sayfa:13,icerik:"Zekât kimlere verilir, zekât verilebilir mi, hangi maldan ne kadar, zekât-sadaka-fitre, her iyilik sadakadır, faydalar ve vakıf kültürü, domino, Hz. Şuayb, Maun suresi, bingo"}
 };
-const SRENK={4:["#0e8a8f","#e4f5f5"],5:["#2e7d32","#e9f5ea"],6:["#e07a1f","#fdf0e3"],7:["#c2185b","#fce9f1"],8:["#3553c9","#e9eefb"]};
-const RENK=[["#2f8a55","#eef8f1"],["#d9772e","#fff4e8"],["#c2185b","#fdecf3"],["#3563c9","#edf2fd"],["#5a46b5","#f1eefb"]];
-let sinif=5;
-try{ const k=JSON.parse(localStorage.getItem("etkinlikSecim")||"{}"); if(k.sinif) sinif=k.sinif; }catch(e){}
-function ciz(){
-  try{ localStorage.setItem("etkinlikSecim",JSON.stringify({sinif})); }catch(e){}
-  document.getElementById("siniflar").innerHTML=[4,5,6,7,8].map(s=>
-    `<button class="sinif${s===sinif?" aktif":""}" style="--c:${SRENK[s][0]};--ct:${SRENK[s][1]}" onclick="sinifSec(${s})">${s}. Sınıf</button>`).join("");
-  document.getElementById("bolumBaslik").textContent=`${sinif}. Sınıf Din Kültürü ve Ahlak Bilgisi`;
-  let h="";
-  DKAB[sinif].forEach((ad,i)=>{
-    const [r,t]=RENK[i%RENK.length]; const s=SETLER[`${sinif}-${i+1}`];
-    if(s){
-      h+=`<div class="kart unite" style="--r:${r};--t:${t}"><div class="no">${i+1}</div><span class="etiket">${i+1}. Ünite · ${s.sayfa} sayfa</span><h3>${ad}</h3>
-      <div class="icerik"><b>İçindekiler:</b> ${s.icerik}</div>
-      <div class="butonlar"><a class="btn ac" href="${s.dosya}" target="_blank" rel="noopener">Seti Aç</a><a class="btn indir" href="${s.dosya}" download>İndir</a></div></div>`;
-    } else {
-      h+=`<div class="kart unite yakinda" style="--r:${r};--t:${t}"><div class="no">${i+1}</div><span class="etiket">${i+1}. Ünite</span><h3>${ad}</h3>
-      <div class="butonlar"><span class="btn">Hazırlanıyor</span></div></div>`;
-    }
-  });
-  document.getElementById("izgara").innerHTML=h;
-}
-function sinifSec(s){sinif=s;ciz();}
-ciz();
-</script>
-</body>
-</html>
+
+var SR={4:['#0e8a8f','#e4f5f5'],5:['#2f7a57','#e6f2ec'],6:['#d06a17','#fdf0e3'],7:['#b4235f','#fce9f1'],8:['#2f4cb8','#e9eefb']};
+var IC='🕌';
+function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e;}
+function hazir(s){var n=0;DKAB[s].forEach(function(a,i){if(SETLER[s+'-'+(i+1)])n++});return n;}
+function home(){var g=document.getElementById('siniflar');[4,5,6,7,8].forEach(function(s){var n=hazir(s);var b=el('button','g gc','<div class="n">'+s+'</div><h4>'+s+'. Sınıf</h4><div class="vk">'+(n?n+' etkinlik seti hazır':'Hazırlanıyor')+'</div><span class="go">Setleri Aç →</span>');b.type='button';b.style.setProperty('--c',SR[s][0]);b.onclick=function(){location.hash=String(s)};g.appendChild(b);});}
+function route(){var s=parseInt(location.hash.slice(1),10);var ok=!!DKAB[s];document.getElementById('home').hidden=ok;document.getElementById('sayfa').hidden=!ok;window.scrollTo(0,0);if(!ok)return;
+ var c=SR[s][0],l=SR[s][1],b=document.getElementById('baslik');b.style.setProperty('--c',c);b.style.setProperty('--l',l);b.innerHTML='<div class="ic">'+IC+'</div><h2>'+s+'. Sınıf Din Kültürü ve Ahlak Bilgisi</h2>';
+ var g=document.getElementById('setler');g.innerHTML='';
+ var y=[];DKAB[s].forEach(function(ad,i){var t=SETLER[s+'-'+(i+1)];
+  if(!t){y.push('<span><b>'+(i+1)+'. Ünite</b> · '+ad+'</span>');return;}
+  var k=el('div','g','<div class="no">'+(i+1)+'</div><div class="et">'+(i+1)+'. Ünite · '+t.sayfa+' sayfa</div><h4>'+ad+'</h4><div class="ick"><b>İçindekiler:</b> '+t.icerik+'</div><div class="bt"><a class="a" href="'+t.dosya+'" target="_blank" rel="noopener">▶ Seti Aç</a><a class="i" href="'+t.dosya+'" download>⬇ İndir</a></div>');
+  k.style.setProperty('--c',c);k.style.setProperty('--l',l);g.appendChild(k);});
+ var yz=document.getElementById('yakin');yz.style.setProperty('--c',c);yz.innerHTML=y.length?'<div class="ayr">— HAZIRLANIYOR —</div><div class="yk2">'+y.join('')+'</div>':'';}
+document.getElementById('geri').onclick=function(){location.hash='';};
+window.addEventListener('hashchange',route);home();route();
+</script></body></html>
