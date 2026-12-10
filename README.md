@@ -1,7 +1,7 @@
 # DKAB Etkinlik Setleri
 
 Din Kültürü ve Ahlak Bilgisi dersi için yazdırılabilir, renkli etkinlik setleri.
-Her sette kesme-yapıştırma, sıralama, eşleştirme, domino, bingo etkinlikleri ile cevap anahtarı ve öğretmen notları vardır.
+Her sette kesme-yapıştırma, sıralama, eşleştirme, domino, bingo etkinlikleri, bir boyama sayfası ve kes-katla-yapıştır 3D maket ile cevap anahtarı ve öğretmen notları vardır. Maketler sınıf seviyesi yükseldikçe zorlaşır; 160–200 gr/m² A4 kartona %100 ölçekte basılması önerilir.
 
 | Sınıf | Ünite | Dosya |
 |---|---|---|
