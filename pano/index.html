@@ -30,6 +30,21 @@ main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:28px 16px 40px}
 .dl a small{display:block;font-weight:600;font-size:.74rem;opacity:.9;margin-top:2px}
 .dl a:hover{filter:brightness(1.12)}
 .hz{text-align:center;color:var(--mut);font-weight:700;margin-top:26px}
+.bc{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;margin:0 auto 22px;font-weight:700;font-size:.95rem}
+.bc a{color:#1f2a44;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px}
+.bc a:hover{background:#faf8f4}.bc span.s{color:#b9b1a2}.bc b{color:var(--c,#1f2a44);padding:6px 4px}
+.gr{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+.gc{flex:0 1 190px;min-width:170px;background:#fff;border:1px solid var(--line);border-top:6px solid var(--c);border-radius:18px;padding:20px;text-align:center;cursor:pointer;font:inherit;color:inherit;box-shadow:0 3px 10px rgba(20,30,50,.06);transition:transform .15s,box-shadow .15s;display:flex;flex-direction:column;gap:8px;align-items:center;text-decoration:none}
+.gc:hover,.gc:focus-visible{transform:translateY(-3px);box-shadow:0 10px 24px rgba(20,30,50,.12);outline:none}
+.gc .n{font-size:2rem;font-weight:900;color:var(--c);line-height:1}
+.gc h4{margin:0;font-size:1.05rem}
+.gc .vk{font-size:.85rem;color:var(--mut)}
+.gc .go{display:inline-block;font-weight:800;font-size:.92rem;color:#fff;background:var(--c);border-radius:999px;padding:7px 18px;margin-top:4px}
+.uc{flex:0 1 330px;min-width:260px}
+.uc img{width:100%;border-radius:10px;border:1px solid var(--line);aspect-ratio:2/1;object-fit:cover;background:#f3f0ea}
+.uc .no{width:42px;height:42px;border-radius:50%;background:var(--c);color:#fff;font-weight:900;font-size:1.2rem;display:grid;place-items:center}
+.uc.yk{opacity:.6;cursor:default}.uc.yk:hover{transform:none;box-shadow:0 3px 10px rgba(20,30,50,.06)}
+.uc .ph{width:100%;aspect-ratio:2/1;border-radius:10px;border:2px dashed #cfc8ba;display:grid;place-items:center;color:#9a9284;font-weight:800;font-size:.9rem}
 footer{text-align:center;color:var(--mut);font-size:.85rem;padding:18px 12px 24px;border-top:1px solid var(--line);background:#fbfaf7}
 footer b{color:var(--ink)}
 @media (max-width:640px){.dl{grid-template-columns:1fr}}
@@ -37,14 +52,13 @@ footer b{color:var(--ink)}
 <header>
  <h1>DKAB Sınıf Panoları</h1>
  <p>Ünite ünite, yazdır-kes-as sınıf panosu paketleri · 170×85 ve 120×60 cm</p>
- <a href="../">⌂ Ana sayfaya dön</a>
 </header>
 <main>
+ <nav class="bc" id="bc"></nav>
  <div class="info">Önce <b>bitmiş pano görseline</b> bakın, sonra okulunuzdaki panonun rengine uygun dosyayı indirin.<br>
  <b>Bordo pano</b> → Bordo dosya · <b>Mavi, lacivert ya da yeşil pano</b> → Mavi dosya · <b>Mantar, gri, siyah, beyaz</b> → ikisi de olur.<br>
  Her PDF'te bitmiş hâl, ölçekli yerleşim planı, öğretmen rehberi ve tüm parçalar vardır. Yazdırırken <b>“Gerçek boyut / %100”</b> seçin.</div>
  <div id="list"></div>
- <div class="hz">Diğer ünitelerin panoları hazırlanıyor.</div>
 </main>
 <footer>Hazırlayan <b>Mehmet Ali Sukas</b> · DKAB Öğretmeni · 2026</footer>
 <script>
@@ -60,18 +74,48 @@ const PANOLAR = [
   onek:"4-Sinif-Guzel-Ahlak-Iyilik-Yolculugu", gorsel:"4-3", sayfa:{"170x85":21,"120x60":14},
   aciklama:"Bir kez kurulan, bakım istemeyen bilgi panosu: BAŞLA tabelasından madalyaya uzanan yol üzerinde 6 durak (Sevgi, Saygı, Dürüstlük, Merhamet, Paylaşma, Komşuluk). Her durakta tanım, ayet/hadis ve “Ben de yapabilirim” önerisi; ayrıca sürpriz kapakçıklar, şifreli hadis, Biliyor muydun? ve Sihirli Sözler kartları."}
 ];
-const L=document.getElementById('list');
-PANOLAR.forEach(function(p){
+const DKAB = {
+  4:["Günlük Hayattaki Dinî İfadeler","İslam’ı Tanıyalım","Güzel Ahlak","Hz. Muhammed’i Tanıyalım","Din ve Temizlik"],
+  5:["Allah İnancı","Namaz","Kur’an-ı Kerim","Peygamber Kıssaları","Mimarimizde Dinî Motifler"],
+  6:["Peygamber ve İlahi Kitap İnancı","Ramazan ve Oruç","Ahlaki Davranışlar","Peygamberliğinden Önce Hz. Muhammed","Kültürümüzdeki Dinî Motifler"],
+  7:["Melek ve Ahiret İnancı","Hac, Umre ve Kurban","İslam Düşüncesinde Yorumlar","Peygamber Olarak Hz. Muhammed","Yaşayan Dünya Dinleri"],
+  8:["Kader İnancı","Zekât ve Sadaka","Din ve Hayat","Hz. Muhammed’in Örnekliği","Kur’an-ı Kerim ve Özellikleri"]
+};
+const SR={4:'#0e8a8f',5:'#2f7a57',6:'#d06a17',7:'#b4235f',8:'#2f4cb8'};
+const BUL={};PANOLAR.forEach(function(p){BUL[p.sinif+'-'+p.unite]=p;});
+const L=document.getElementById('list'),BC=document.getElementById('bc');
+function hazir(s){return PANOLAR.filter(function(p){return p.sinif==s}).length;}
+function crumbs(parts){BC.innerHTML='<a href="../">⌂ Ana sayfa</a>'+parts.map(function(x,i){return '<span class="s">›</span>'+(i<parts.length-1?'<a href="'+x[1]+'">'+x[0]+'</a>':'<b>'+x[0]+'</b>');}).join('');}
+function detay(p){
  var d=document.createElement('div');d.className='pc';d.style.setProperty('--c',p.renk);
  function btn(v,s,lab){return '<a href="'+p.onek+'-'+v+'-Pano-'+s+'.pdf" download>⬇ '+lab+'<small>'+p.sayfa[s]+' sayfa · PDF</small></a>';}
  d.innerHTML='<div class="et">'+p.sinif+'. Sınıf · '+p.unite+'. Ünite: '+p.ad+'</div><h3>'+p.baslik+'</h3><p class="ds">'+p.aciklama+'</p>'+
   '<div class="tg"><button class="b on" type="button">Bordo pano</button><button class="m" type="button">Mavi pano</button></div>'+
-  '<a href="onizleme/'+p.gorsel+'-bordo.jpg" target="_blank" rel="noopener"><img class="pv" alt="Bitmiş pano görünümü" src="onizleme/'+p.gorsel+'-bordo.jpg" loading="lazy"></a>'+
+  '<a href="onizleme/'+p.gorsel+'-bordo.jpg" target="_blank" rel="noopener"><img class="pv" alt="Bitmiş pano görünümü" src="onizleme/'+p.gorsel+'-bordo.jpg"></a>'+
   '<div class="dl"><div class="col b"><h4>Bordo panolar için</h4>'+btn('Bordo','170x85','170 × 85 cm')+btn('Bordo','120x60','120 × 60 cm')+'</div>'+
   '<div class="col m"><h4>Mavi panolar için</h4>'+btn('Mavi','170x85','170 × 85 cm')+btn('Mavi','120x60','120 × 60 cm')+'</div></div>';
  var bs=d.querySelectorAll('.tg button'),img=d.querySelector('.pv'),a=img.parentNode;
  bs.forEach(function(b){b.onclick=function(){bs.forEach(function(x){x.classList.remove('on')});b.classList.add('on');
   var f='onizleme/'+p.gorsel+'-'+(b.classList.contains('b')?'bordo':'mavi')+'.jpg';img.src=f;a.href=f;};});
- L.appendChild(d);
-});
+ return d;}
+function route(){
+ var h=location.hash.slice(1).split('-'),s=parseInt(h[0],10),u=parseInt(h[1],10);
+ if(!DKAB[s])s=0; if(!s||!DKAB[s][u-1])u=0;
+ L.innerHTML='';window.scrollTo(0,0);
+ if(!s){crumbs([['Sınıf Panoları','#']]);
+  var g=document.createElement('div');g.className='gr';
+  [4,5,6,7,8].forEach(function(k){var n=hazir(k),a=document.createElement('a');a.className='gc';a.href='#'+k;a.style.setProperty('--c',SR[k]);
+   a.innerHTML='<div class="n">'+k+'</div><h4>'+k+'. Sınıf</h4><div class="vk">'+(n?n+' pano hazır':'Hazırlanıyor')+'</div><span class="go">Üniteleri Aç →</span>';g.appendChild(a);});
+  L.appendChild(g);return;}
+ if(!u){crumbs([['Sınıf Panoları','#'],[s+'. Sınıf','#'+s]]);
+  var g=document.createElement('div');g.className='gr';
+  DKAB[s].forEach(function(ad,i){var p=BUL[s+'-'+(i+1)],a=document.createElement(p?'a':'div');a.className='gc uc'+(p?'':' yk');a.style.setProperty('--c',p?p.renk:SR[s]);
+   if(p)a.href='#'+s+'-'+(i+1);
+   a.innerHTML='<div class="no">'+(i+1)+'</div><div class="vk">'+(i+1)+'. Ünite</div><h4>'+ad+'</h4>'+(p?'<img alt="" src="onizleme/'+p.gorsel+'-bordo.jpg" loading="lazy"><div class="vk">Pano: <b>'+p.baslik+'</b></div><span class="go">Panoyu Aç →</span>':'<div class="ph">Hazırlanıyor</div>');
+   g.appendChild(a);});
+  L.appendChild(g);return;}
+ var p=BUL[s+'-'+u];
+ crumbs([['Sınıf Panoları','#'],[s+'. Sınıf','#'+s],[u+'. Ünite','#'+s+'-'+u]]);
+ if(p)L.appendChild(detay(p));else L.innerHTML='<p class="hz">Bu ünitenin panosu hazırlanıyor.</p>';}
+window.addEventListener('hashchange',route);route();
 </script></body></html>

@@ -69,6 +69,9 @@ footer b{color:var(--ink)}
 .yk2 span{background:#fff;border:2px dashed #cfc8ba;border-radius:999px;padding:8px 16px;font-weight:700;font-size:.92rem;color:#7a7f8a}
 .yk2 span b{color:var(--c)}
 .mk{display:block;max-width:520px;margin:18px auto 0;text-align:center;background:#fff;border:2px solid #2f7a57;color:#2f7a57;border-radius:99px;padding:10px 18px;font-weight:900;text-decoration:none}
+.bc{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;margin:0 auto 22px;font-weight:700;font-size:.95rem}
+.bc a{color:#1f2a44;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px}
+.bc a:hover{background:#faf8f4}.bc span.s{color:#b9b1a2}.bc b{color:var(--c,#1f2a44);padding:6px 4px}
 </style></head><body>
 <header>
  <h1>Etkinlik ve Maket Setleri</h1>
@@ -76,9 +79,10 @@ footer b{color:var(--ink)}
  <span class="vr">Son güncelleme · 11 Aralık 2026</span>
 </header>
 <main>
- <section id="home"><h2 class="t">Sınıf seçin</h2><div class="gr" id="siniflar"></div><a class="mk" href="../maket/">🧩 3D maketlerin adım adım yapılış rehberleri</a><a class="mk" href="../" style="border-color:#1f2a44;color:#1f2a44">⌂ Ana sayfaya dön</a></section>
+ <nav class="bc" id="bc"></nav>
+ <section id="home"><h2 class="t">Sınıf seçin</h2><div class="gr" id="siniflar"></div><a class="mk" href="../maket/">🧩 3D maketlerin adım adım yapılış rehberleri</a></section>
  <section id="sayfa" hidden>
-  <div class="bar"><button class="back" id="geri" type="button">← Tüm Sınıflar</button><div class="ch" id="baslik"></div></div>
+  <div class="bar"><div class="ch" id="baslik"></div></div>
   <div class="gr u" id="setler"></div><div id="yakin"></div>
  </section>
  <div class="note"><b>Seti Aç</b> PDF dosyasını yeni sekmede açar, <b>İndir</b> cihaza kaydeder. Her sette cevap anahtarı ve öğretmen notları bulunur. Renkli çıktı alınması önerilir.</div>
@@ -126,7 +130,7 @@ var IC='🕌';
 function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e;}
 function hazir(s){var n=0;DKAB[s].forEach(function(a,i){if(SETLER[s+'-'+(i+1)])n++});return n;}
 function home(){var g=document.getElementById('siniflar');[4,5,6,7,8].forEach(function(s){var n=hazir(s);var b=el('button','g gc','<div class="n">'+s+'</div><h4>'+s+'. Sınıf</h4><div class="vk">'+(n?n+' etkinlik seti hazır':'Hazırlanıyor')+'</div><span class="go">Setleri Aç →</span>');b.type='button';b.style.setProperty('--c',SR[s][0]);b.onclick=function(){location.hash=String(s)};g.appendChild(b);});}
-function route(){var s=parseInt(location.hash.slice(1),10);var ok=!!DKAB[s];document.getElementById('home').hidden=ok;document.getElementById('sayfa').hidden=!ok;window.scrollTo(0,0);if(!ok)return;
+function route(){var s=parseInt(location.hash.slice(1),10);var ok=!!DKAB[s];document.getElementById('home').hidden=ok;document.getElementById('sayfa').hidden=!ok;window.scrollTo(0,0);var BC=document.getElementById('bc');BC.style.setProperty('--c',ok?SR[s][0]:'#1f2a44');BC.innerHTML='<a href="../">⌂ Ana sayfa</a><span class="s">›</span>'+(ok?'<a href="#">Etkinlik ve Maket Setleri</a><span class="s">›</span><b>'+s+'. Sınıf</b>':'<b>Etkinlik ve Maket Setleri</b>');if(!ok)return;
  var c=SR[s][0],l=SR[s][1],b=document.getElementById('baslik');b.style.setProperty('--c',c);b.style.setProperty('--l',l);b.innerHTML='<div class="ic">'+IC+'</div><h2>'+s+'. Sınıf Din Kültürü ve Ahlak Bilgisi</h2>';
  var g=document.getElementById('setler');g.innerHTML='';
  var y=[];DKAB[s].forEach(function(ad,i){var t=SETLER[s+'-'+(i+1)];
@@ -134,6 +138,5 @@ function route(){var s=parseInt(location.hash.slice(1),10);var ok=!!DKAB[s];docu
   var k=el('div','g','<div class="no">'+(i+1)+'</div><div class="et">'+(i+1)+'. Ünite · '+t.sayfa+' sayfa</div><h4>'+ad+'</h4><div class="ick"><b>İçindekiler:</b> '+t.icerik+'</div><div class="bt"><a class="a" href="'+t.dosya+'" target="_blank" rel="noopener">▶ Seti Aç</a><a class="i" href="'+t.dosya+'" download>⬇ İndir</a></div>');
   k.style.setProperty('--c',c);k.style.setProperty('--l',l);g.appendChild(k);});
  var yz=document.getElementById('yakin');yz.style.setProperty('--c',c);yz.innerHTML=y.length?'<div class="ayr">— HAZIRLANIYOR —</div><div class="yk2">'+y.join('')+'</div>':'';}
-document.getElementById('geri').onclick=function(){location.hash='';};
 window.addEventListener('hashchange',route);home();route();
 </script></body></html>
