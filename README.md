@@ -55,3 +55,4 @@ Maarif Modeli Erdem-Değer-Eylem çerçevesindeki 20 değer için pasif sınıf 
 | Değer | Pano | 170×85 | 120×60 |
 |---|---|---|---|
 | Adalet | Adalet Terazisi | [Bordo](degerler/Degerler-Egitimi-Adalet-Adalet-Terazisi-Bordo-Pano-170x85.pdf) · [Mavi](degerler/Degerler-Egitimi-Adalet-Adalet-Terazisi-Mavi-Pano-170x85.pdf) | [Bordo](degerler/Degerler-Egitimi-Adalet-Adalet-Terazisi-Bordo-Pano-120x60.pdf) · [Mavi](degerler/Degerler-Egitimi-Adalet-Adalet-Terazisi-Mavi-Pano-120x60.pdf) |
+| Aile Bütünlüğü | Ailemizin Konağı | [Bordo](degerler/Degerler-Egitimi-Aile-Butunlugu-Ailemizin-Konagi-Bordo-Pano-170x85.pdf) · [Mavi](degerler/Degerler-Egitimi-Aile-Butunlugu-Ailemizin-Konagi-Mavi-Pano-170x85.pdf) | [Bordo](degerler/Degerler-Egitimi-Aile-Butunlugu-Ailemizin-Konagi-Bordo-Pano-120x60.pdf) · [Mavi](degerler/Degerler-Egitimi-Aile-Butunlugu-Ailemizin-Konagi-Mavi-Pano-120x60.pdf) |
