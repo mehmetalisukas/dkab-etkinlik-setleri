@@ -1,139 +1,49 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DKAB Etkinlik Setleri · Mehmet Ali Sukas</title>
+<title>DKAB Materyalleri · Mehmet Ali Sukas</title>
 <style>
 *{box-sizing:border-box}
-:root{--ink:#1d2433;--mut:#667085;--bg:#f4f2ee;--line:#e4dfd5;--gold:#c9a24a}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;display:flex;flex-direction:column}
-header{background:linear-gradient(135deg,#1f2a44,#2d3d63);color:#fff;text-align:center;padding:34px 16px 30px;border-bottom:4px solid var(--gold)}
-header h1{margin:0;font-size:clamp(1.5rem,3.2vw,2.2rem);letter-spacing:.01em}
-header p{margin:8px 0 0;color:#d9deea;font-size:1rem}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f4f2ee;color:#1d2433;min-height:100vh;display:flex;flex-direction:column}
+header{background:linear-gradient(135deg,#1f2a44,#2d3d63);color:#fff;text-align:center;padding:38px 16px 34px;border-bottom:4px solid #c9a24a}
+header h1{margin:0;font-size:clamp(1.6rem,3.4vw,2.4rem)}
+header p{margin:8px 0 0;color:#d9deea}
 header .vr{display:inline-block;margin-top:14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 16px;font-weight:700;font-size:.92rem;color:#ffe3a3}
-main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:28px 16px 40px}
-.stats{display:flex;gap:14px;justify-content:center;margin:0 auto 26px;max-width:520px}
-.stats div{flex:1;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center;color:var(--mut);font-size:.9rem;box-shadow:0 2px 6px rgba(20,30,50,.05)}
-.stats b{display:block;font-size:1.6rem;color:var(--ink);margin-top:2px}
-h2.t{text-align:center;font-size:1.25rem;margin:0 0 18px;color:var(--ink)}
-.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}.grid .card{flex:0 1 190px;min-width:170px}
-.card{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 20px 20px;text-align:center;cursor:pointer;transition:transform .15s,box-shadow .15s;box-shadow:0 3px 10px rgba(20,30,50,.06);overflow:hidden;font:inherit;color:inherit;width:100%}
-.card::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:var(--c)}
-.card:hover,.card:focus-visible{transform:translateY(-3px);box-shadow:0 10px 24px rgba(20,30,50,.12);outline:none}
-.card .ic{width:68px;height:68px;margin:4px auto 12px;border-radius:50%;display:grid;place-items:center;font-size:2rem;background:var(--l)}
-.card h3{margin:0;font-size:1.08rem;min-height:2.6em;display:flex;align-items:center;justify-content:center;color:var(--c)}
-.card p{margin:6px 0 14px;color:var(--mut);font-size:.92rem}
-.card .go{display:inline-block;font-weight:800;font-size:.95rem;color:#fff;background:var(--c);border-radius:999px;padding:8px 20px}
-.bar{display:flex;align-items:center;justify-content:center;position:relative;margin:0 0 22px;min-height:46px}
-.back{position:absolute;left:0;top:50%;transform:translateY(-50%);font:inherit;font-weight:800;font-size:.95rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px;cursor:pointer;color:var(--ink);box-shadow:0 2px 6px rgba(20,30,50,.06)}
-.back:hover{background:#faf8f4}
-.ch{display:flex;align-items:center;gap:12px}
-.ch .ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:1.5rem;background:var(--l)}
-.ch h2{margin:0;font-size:clamp(1.2rem,2.6vw,1.6rem);color:var(--c)}
-.gr{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}.gr .g{flex:0 1 300px;min-width:260px}
-.g{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 3px 10px rgba(20,30,50,.06);display:flex;flex-direction:column;gap:12px;text-align:center;border-top:6px solid var(--c)}
-.g .n{font-size:2rem;font-weight:900;color:var(--c);line-height:1}
-.g h4{margin:0;font-size:1.02rem;color:var(--ink)}
-.g .vk{font-size:.82rem;color:var(--mut);min-height:1.1em}
-.bt{display:flex;gap:10px}
-.bt a{flex:1;text-decoration:none;font-weight:800;font-size:1rem;padding:11px 8px;border-radius:12px;border:2px solid var(--c);transition:filter .15s}
-.bt a:hover{filter:brightness(1.08)}
-.bt a small{display:block;font-weight:600;font-size:.72rem;margin-top:2px;opacity:.9}
-.bt .a{background:var(--c);color:#fff}.bt .i{background:#fff;color:var(--c)}
-.note{margin:28px auto 0;max-width:760px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:12px;padding:12px 16px;font-size:.92rem;color:#4a4231;text-align:center}
-footer{text-align:center;color:var(--mut);font-size:.85rem;padding:18px 12px 24px;border-top:1px solid var(--line);background:#fbfaf7}
-footer b{color:var(--ink)}
-@media (max-width:620px){.bar{flex-direction:column;gap:12px}.back{position:static;transform:none}}
-.gc{cursor:pointer;font:inherit;color:inherit;transition:transform .15s,box-shadow .15s}
-.gc:hover,.gc:focus-visible{transform:translateY(-3px);box-shadow:0 10px 24px rgba(20,30,50,.12);outline:none}
-.gc .go{align-self:center;display:inline-block;font-weight:800;font-size:.95rem;color:#fff;background:var(--c);border-radius:999px;padding:8px 22px}
-.gr.u .g{flex:0 1 330px}
-.g .no{width:46px;height:46px;margin:0 auto;border-radius:50%;background:var(--c);color:#fff;font-weight:900;font-size:1.35rem;display:grid;place-items:center}
-.g .et{font-size:.85rem;font-weight:800;color:var(--c);letter-spacing:.02em}
-.g h4{min-height:2.6em;display:flex;align-items:center;justify-content:center}
-.g .ick{font-size:.86rem;color:#4a5160;line-height:1.45;text-align:left;background:var(--l,#f6f4ef);border-radius:10px;padding:10px 12px}
-.g .ick b{color:var(--c)}
-.wide{max-width:1012px;margin:0 auto 18px;background:#fffaf0;border:2px solid var(--gold);border-radius:18px;padding:18px 22px;display:flex;align-items:center;gap:18px;box-shadow:0 3px 10px rgba(20,30,50,.06)}
-.wide .tx{flex:1;text-align:left}.wide .tx .et{font-weight:800;color:#8a6a1c;font-size:.88rem}.wide .tx h4{margin:4px 0 0;font-size:1.15rem}
-.wide .bt{min-width:300px}
-.ayr{text-align:center;color:var(--mut);font-weight:800;font-size:.85rem;letter-spacing:.12em;margin:4px 0 14px}
-.mf{text-align:center;margin:-8px 0 18px}.mf span{display:inline-block;font-weight:800;font-size:.85rem;padding:5px 14px;border-radius:999px;color:#fff}
-.mf .yeni{background:#2f7a57}.mf .eski{background:#b8701a}
-.g.yk{opacity:.6}.g.yk .bt span{flex:1;font-weight:800;padding:11px 8px;border-radius:12px;border:2px dashed #bbb;color:#888;background:#f3f3f3}
-@media (max-width:640px){.wide{flex-direction:column;text-align:center}.wide .tx{text-align:center}.wide .bt{min-width:0;width:100%}}
-
-#siniflar{max-width:1000px;margin:0 auto}
-.bt a{text-align:center}
-.gr.c2{max-width:700px;margin:0 auto}
-#setler .g{flex:0 1 520px}
-#yakin .ayr{margin-top:26px}
-.yk2{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
-.yk2 span{background:#fff;border:2px dashed #cfc8ba;border-radius:999px;padding:8px 16px;font-weight:700;font-size:.92rem;color:#7a7f8a}
-.yk2 span b{color:var(--c)}
-.mk{display:block;max-width:520px;margin:18px auto 0;text-align:center;background:#fff;border:2px solid #2f7a57;color:#2f7a57;border-radius:99px;padding:10px 18px;font-weight:900;text-decoration:none}
+main{flex:1;width:100%;max-width:1000px;margin:0 auto;padding:34px 16px 44px}
+h2{text-align:center;margin:0 0 22px;font-size:1.25rem}
+.fs{display:flex;flex-wrap:wrap;gap:26px;justify-content:center}
+.f{flex:1 1 400px;max-width:460px;text-decoration:none;color:inherit;position:relative;padding-top:22px;transition:transform .15s}
+.f:hover,.f:focus-visible{transform:translateY(-4px);outline:none}
+.f .tab{position:absolute;left:0;top:0;width:46%;height:34px;background:var(--c);border-radius:16px 16px 0 0}
+.f .bd{position:relative;background:#fff;border:3px solid var(--c);border-radius:0 18px 18px 18px;padding:28px 24px 24px;text-align:center;box-shadow:0 8px 22px rgba(20,30,50,.10)}
+.f .ic{width:92px;height:92px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;font-size:2.8rem;background:var(--l)}
+.f h3{margin:0;font-size:1.5rem;color:var(--c)}
+.f p{margin:10px auto 16px;color:#5b6170;max-width:330px;line-height:1.45}
+.f .ch{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:18px}
+.f .ch span{background:var(--l);color:var(--c);font-weight:800;font-size:.85rem;border-radius:99px;padding:5px 12px}
+.f .go{display:inline-block;background:var(--c);color:#fff;font-weight:900;border-radius:99px;padding:11px 26px}
+.ex{display:block;max-width:520px;margin:30px auto 0;text-align:center;background:#fff;border:2px solid #2f7a57;color:#2f7a57;border-radius:99px;padding:11px 18px;font-weight:900;text-decoration:none}
+footer{text-align:center;color:#667085;font-size:.85rem;padding:18px 12px 24px;border-top:1px solid #e4dfd5;background:#fbfaf7}footer b{color:#1d2433}
 </style></head><body>
 <header>
- <h1>DKAB Etkinlik Setleri</h1>
- <p>Yazdırılabilir, renkli sınıf etkinlikleri · Kes-yapıştır, sıralama, eşleştirme, domino, bingo</p>
+ <h1>DKAB Materyalleri</h1>
+ <p>Din Kültürü ve Ahlak Bilgisi · 4–8. sınıf · Ücretsiz, yazdırılabilir</p>
  <span class="vr">Son güncelleme · 11 Aralık 2026</span>
 </header>
 <main>
- <section id="home"><h2 class="t">Sınıf seçin</h2><div class="gr" id="siniflar"></div><a class="mk" href="maket/">🧩 3D maketlerin adım adım yapılış rehberleri</a><a class="mk" href="pano/" style="border-color:#7a1a30;color:#7a1a30">📌 Sınıf panoları (bordo ve mavi pano için, 2 ölçü)</a></section>
- <section id="sayfa" hidden>
-  <div class="bar"><button class="back" id="geri" type="button">← Tüm Sınıflar</button><div class="ch" id="baslik"></div></div>
-  <div class="gr u" id="setler"></div><div id="yakin"></div>
- </section>
- <div class="note"><b>Seti Aç</b> PDF dosyasını yeni sekmede açar, <b>İndir</b> cihaza kaydeder. Her sette cevap anahtarı ve öğretmen notları bulunur. Renkli çıktı alınması önerilir.</div>
+ <h2>Bir bölüm seçin</h2>
+ <div class="fs">
+  <a class="f" href="pano/" style="--c:#7a1a30;--l:#f8e8ec"><span class="tab"></span><div class="bd">
+   <div class="ic">📌</div><h3>Sınıf Panoları</h3>
+   <p>Ünite ünite hazır pano paketleri. Bir kez kurulur, bakım istemez. Bitmiş hâli, yerleşim planı ve kesilecek parçalar bir arada.</p>
+   <div class="ch"><span>3 pano</span><span>Bordo ve mavi pano</span><span>170×85 · 120×60 cm</span></div>
+   <span class="go">Panolara git →</span></div></a>
+  <a class="f" href="etkinlik/" style="--c:#1f5f8b;--l:#e6f0f7"><span class="tab"></span><div class="bd">
+   <div class="ic">✂️</div><h3>Etkinlik ve Maket Setleri</h3>
+   <p>Renkli kes-yapıştır etkinlikleri, boyama sayfaları ve her ünitede kes-katla-yapıştır 3D maket.</p>
+   <div class="ch"><span>25 set</span><span>26 maket</span><span>Cevap anahtarlı</span></div>
+   <span class="go">Setlere git →</span></div></a>
+ </div>
+ <a class="ex" href="maket/">🧩 3D maketlerin adım adım yapılış rehberleri</a>
 </main>
 <footer>Hazırlayan <b>Mehmet Ali Sukas</b> · DKAB Öğretmeni · 2026</footer>
-<script>
-const DKAB = {
-  4:["Günlük Hayattaki Dinî İfadeler","İslam'ı Tanıyalım","Güzel Ahlak","Hz. Muhammed'i Tanıyalım","Din ve Temizlik"],
-  5:["Allah İnancı","Namaz","Kur'an-ı Kerim","Peygamber Kıssaları","Mimarimizde Dinî Motifler"],
-  6:["Peygamber ve İlahi Kitap İnancı","Ramazan ve Oruç","Ahlaki Davranışlar","Peygamberliğinden Önce Hz. Muhammed","Kültürümüzdeki Dinî Motifler"],
-  7:["Melek ve Ahiret İnancı","Hac, Umre ve Kurban","İslam Düşüncesinde Yorumlar","Peygamber Olarak Hz. Muhammed","Yaşayan Dünya Dinleri"],
-  8:["Kader İnancı","Zekât ve Sadaka","Din ve Hayat","Hz. Muhammed'in Örnekliği","Kur'an-ı Kerim ve Özellikleri"]
-};
-// Hazır setler: [sınıf, ünite no] -> {dosya, sayfa, içerik}
-const SETLER = {
-  "4-1":{dosya:"4-Sinif-Gunluk-Hayattaki-Dini-Ifadeler-Unitesi-Etkinlik-Seti.pdf",sayfa:17,icerik:"Hangi söz ne zaman, kavramları tanıyalım, hangi durumda ne deriz, sevap mı günah mı, helal mi haram mı, selam sevgiye ulaştırır, domino, Sübhaneke duası okuma kartı ve etkinliği, bingo, boyama sayfası, çok sayfalı 3D maket: Güzel Sözler Treni"},
-  "5-1":{dosya:"5-Sinif-Allah-Inanci-Unitesi-Etkinlik-Seti.pdf",sayfa:18,icerik:"Evrende düzen var, bunu görünce ne anlarız, her varlığın bir görevi var, tevhit mi şirk mi, Allah'ın güzel isimleri, hangi durum hangi isim, ihlaslı mı gösteriş mi, domino, İhlas suresi okuma kartı ve etkinliği, bingo, boyama sayfası, çok sayfalı 3D maket: Evren Kâşifi Roketi"},
-  "6-1":{dosya:"6-Sinif-Peygamber-ve-Ilahi-Kitap-Inanci-Unitesi-Etkinlik-Seti.pdf",sayfa:17,icerik:"Kavramları tanıyalım, peygamberlerin özellikleri ve görevleri, vahiy neleri anlatır, mucizeler ve örnek peygamberler, dört büyük ilahi kitap, bil bakalım hangi kitap, domino, Felak suresi okuma kartı ve etkinliği, bingo, boyama sayfası, çok sayfalı 3D maket: Hz. Nuh’un Gemisi"},
-  "7-1":{dosya:"7-Sinif-Melek-ve-Ahiret-Inanci-Unitesi-Etkinlik-Seti.pdf",sayfa:17,icerik:"Varlıklar âlemi, melek-cin-insan-şeytan, meleklerin görevleri, meleklerin özelliği mi, ahiret hayatının aşamaları, inanç-düşünce-davranış, domino, Nâs suresi okuma kartı ve etkinliği, bingo, boyama sayfası, çok sayfalı 3D maket: Rahle ve Kur’an-ı Kerim"},
-  "8-1":{dosya:"8-Sinif-Kader-Inanci-Unitesi-Etkinlik-Seti.pdf",sayfa:18,icerik:"Kavramları tanıyalım, evrendeki yasalar, cüzi irade mi külli irade mi, doğru tevekkül mü, yanlış anlayış doğru düşünce, Hz. Musa'yı tanıyorum, domino, Ayetelkürsi okuma kartı ve etkinliği, bingo, boyama sayfası, çok sayfalı 3D maket: El-Cezerî’nin Fil Saati"},
-  "4-2":{dosya:"4-Sinif-Islami-Taniyalim-Unitesi-Etkinlik-Seti.pdf",sayfa:17,icerik:"İnanç esasları eşleştirme, İslam'ın beş şartı (el etkinliği), inanç mı şart mı, Kur'an-ı Kerim'i tanıyalım, kavramlar domino, Kelime-i şehadet ve tevhid, Âmentü duası, doğru-yanlış ve beş vakit, bingo, boyama sayfası, çok sayfalı 3D maket: İslam Kalesi"},
-  "5-2":{dosya:"5-Sinif-Namaz-Unitesi-Etkinlik-Seti.pdf",sayfa:27,icerik:"Abdest ve namaz sıralama kartları, abdest-gusül-teyemmüm, abdesti bozan durumlar, farz-vacip-nafile, namazları tanıyalım, vakit-rekât eşleştirme, vakit çarkı, farzlar ağacı, bozar mı bozmaz mı, domino, kıble pusulası ve seccade, bingo, Tahiyyat duası, namazın kazandırdıkları, boyama sayfası, çok sayfalı 3D maket: Selimiye Camii"},
-  "6-2":{dosya:"6-Sinif-Ramazan-ve-Oruc-Unitesi-Etkinlik-Seti.pdf",sayfa:14,icerik:"Oruçlu bir gün sıralaması, orucu bozan ve bozmayan durumlar, oruç çeşitleri, bayram namazının kılınışı, Ramazan kavramları domino, orucun kazandırdıkları, iftar duası, bingo, boyama sayfası, çok sayfalı 3D maket: Büyük Ramazan Fanusu"},
-  "7-2":{dosya:"7-Sinif-Hac-Umre-ve-Kurban-Unitesi-Etkinlik-Seti.pdf",sayfa:28,icerik:"Haccın yapılışı, hac mı umre mi, farzlar-vacipler ve ihram, hac mekânları haritası, domino, telbiye ve teşrik tekbiri, kurbanlık hayvanlar, kurban olur mu, kurban çeşitleri, kültürümüzde hac ve kurban, Kâfirun suresi, bingo, boyama sayfası, çok sayfalı 3D maketler: Mescid-i Haram Maketi ve Hac Yolculuğu oyun tahtası"},
-  "8-2":{dosya:"8-Sinif-Zekat-ve-Sadaka-Unitesi-Etkinlik-Seti.pdf",sayfa:19,icerik:"Zekât kimlere verilir, zekât verilebilir mi, hangi maldan ne kadar, zekât-sadaka-fitre, her iyilik sadakadır, faydalar ve vakıf kültürü, domino, Hz. Şuayb, Maun suresi, bingo, boyama sayfası, çok sayfalı 3D maket: Vakıf Kumbarası"},
-  "4-3":{dosya:"4-Sinif-Guzel-Ahlak-Unitesi-Etkinlik-Seti.pdf",sayfa:17,icerik:"Kavramları Tanıyalım, Güzel Ahlak mı, Kötü Ahlak mı?, Sevgi Ağacı, Kime Nasıl Davranırız?, Ayet ve Hadisler Ne Diyor?, İyi Arkadaş, Kötü Arkadaş, Güzel Ahlak Domino, Fâtiha Suresi, Fâtiha Suresini Öğreniyorum, bingo, boyama sayfası, çok sayfalı 3D maket: Güzel Ahlak Mahallesi"},
-  "4-4":{dosya:"4-Sinif-Hz-Muhammedi-Taniyalim-Unitesi-Etkinlik-Seti.pdf",sayfa:17,icerik:"Kavramları Tanıyalım, Peygamberimizin Ailesi, Hayatından Sayfalar, Cahiliye mi, Örneklik mi?, Kim, Ne Yaptı?, Kâbe Hakemliği, Peygamberimiz Domino, Salli ve Barik Duaları, Salli ve Barik Dualarını Öğreniyorum, bingo, boyama sayfası, çok sayfalı 3D maket: İlk Mescid: Mescid-i Nebevi"},
-  "4-5":{dosya:"4-Sinif-Din-ve-Temizlik-Unitesi-Etkinlik-Seti.pdf",sayfa:15,icerik:"Kavramları Tanıyalım, Maddi mi, Manevi mi?, Abdest Nasıl Alınır?, Abdestin Farzları, Evde ve Okulda Temizlik, Hadisler Ne Diyor?, Çevremi Temiz Tutarım, Temizlik Domino, bingo, boyama sayfası, çok sayfalı 3D maket: Abdest Şadırvanı"},
-  "5-3":{dosya:"5-Sinif-Kuran-i-Kerim-Unitesi-Etkinlik-Seti.pdf",sayfa:15,icerik:"Kavramları Tanıyalım, Kur’an’ı Tanıyalım, Mekki mi, Medeni mi?, Kur’an’ın Özellikleri, Kur’an’ın Ana Konuları, Kur’an Domino, Kevser Suresi, Kevser Suresini Öğreniyorum, bingo, boyama sayfası, çok sayfalı 3D maket: Sıbyan Mektebi"},
-  "5-4":{dosya:"5-Sinif-Peygamber-Kissalari-Unitesi-Etkinlik-Seti.pdf",sayfa:15,icerik:"Kavramları Tanıyalım, Peygamberlerin Görevleri, Hangi Peygamber?, Kıssalardan Dersler, Hz. Nuh’un Kıssası, Kıssalar Domino, Kureyş Suresi, Kureyş Suresini Öğreniyorum, bingo, boyama sayfası, çok sayfalı 3D maket: Ülü’l-Azm Kıssa Kulesi"},
-  "5-5":{dosya:"5-Sinif-Mimarimizde-Dini-Motifler-Unitesi-Etkinlik-Seti.pdf",sayfa:15,icerik:"Kavramları Tanıyalım, İlkeler ve Eserler, İlk Mescitler ve Kutsal Mekânlar, Caminin Bölümleri, Ulu Cami mi, Selatin Camisi mi?, Külliyeyi Tamamla, Mimari Domino, bingo, boyama sayfası, çok sayfalı 3D maket: Motifli Mahalle Camii"},
-  "6-3":{dosya:"6-Sinif-Ahlaki-Davranislar-Unitesi-Etkinlik-Seti.pdf",sayfa:17,icerik:"Kavramları Tanıyalım, Doğruluk Yolu, Merhamet Halkası, Adap ve Nezaket, Vatanımızı Seviyoruz, Ahlak Domino, Kunut Duaları, Kunut Dualarını Öğreniyorum, bingo, boyama sayfası, çok sayfalı 3D maket: Çanakkale Şehitler Abidesi"},
-  "6-4":{dosya:"6-Sinif-Peygamberliginden-Once-Hz-Muhammed-Unitesi-Etkinlik-Seti.pdf",sayfa:15,icerik:"Kavramları Tanıyalım, Cahiliye Döneminde Mekke, Çocukluk Yılları, Gençlik Yılları, Kim Kimdir?, Peygamberimiz Domino, Fil Suresi, Fil Suresini Öğreniyorum, bingo, boyama sayfası, çok sayfalı 3D maket: Mekke Kervanı"},
-  "6-5":{dosya:"6-Sinif-Kulturumuzdeki-Dini-Motifler-Unitesi-Etkinlik-Seti.pdf",sayfa:15,icerik:"Kavramları Tanıyalım, Geleneğimizde Dinin İzleri, Yardımlaşma Geleneklerimiz, Edebiyatımızda Dinin İzleri, Musikimizde Dinin İzleri, Atasözlerindeki Öğüt, Kültür Domino, bingo, boyama sayfası, çok sayfalı 3D maket: Mahyalı Cami"},
-  "7-3":{dosya:"7-Sinif-Islam-Dusuncesinde-Yorumlar-Unitesi-Etkinlik-Seti.pdf",sayfa:15,icerik:"Kavramları Tanıyalım, Karanlıkta Fil, Yorum Biçimleri, Mezhepler Haritası, Tasavvufi Yorumlar, Cem ve Erkânı, Yorumlar Domino, bingo, boyama sayfası, çok sayfalı 3D maket: Hoca Ahmed Yesevi Türbesi"},
-  "7-4":{dosya:"7-Sinif-Peygamber-Olarak-Hz-Muhammed-Unitesi-Etkinlik-Seti.pdf",sayfa:16,icerik:"Kavramları Tanıyalım, Mekke Dönemi, Hicret Yolculuğu, Medine Dönemi, Veda Hutbesi’nden İlkeler, Peygamberimiz Domino, Nasr Suresi, Nasr Suresini Öğreniyorum, bingo, boyama sayfası, çok sayfalı 3D maket: Nur Dağı ve Hira Mağarası"},
-  "7-5":{dosya:"7-Sinif-Yasayan-Dunya-Dinleri-Unitesi-Etkinlik-Seti.pdf",sayfa:14,icerik:"Dinleri Tanıyalım, Hangi Dine Ait?, Kavramları Tanıyalım, Hristiyanlık, Hinduizm ve Budizm, Neden Tanımalıyız?, Dünya Dinleri Domino, bingo, boyama sayfası, çok sayfalı 3D maket: Dünya Dinleri Bilgi Topu"},
-  "8-3":{dosya:"8-Sinif-Din-ve-Hayat-Unitesi-Etkinlik-Seti.pdf",sayfa:16,icerik:"Kavramları Tanıyalım, Din, Birey ve Toplum, Dinin Pusulası, Beş Temel Değer, Hz. Yusuf’un Hayatı, Hz. Yusuf’tan Dersler, Din ve Hayat Domino, Asr Suresi, Asr Suresini Öğreniyorum, bingo, boyama sayfası, çok sayfalı 3D maket: Hz. Yusuf Kıssası Maketi"},
-  "8-4":{dosya:"8-Sinif-Hz-Muhammedin-Ornekligi-Unitesi-Etkinlik-Seti.pdf",sayfa:16,icerik:"Kavramları Tanıyalım, Örnek Davranışlar, İstişare Tablosu, Adalet ve İnsan Sevgisi, Münafığın Üç Alameti, Örneklik Domino, Kureyş Suresi, Kureyş Suresini Öğreniyorum, bingo, boyama sayfası, çok sayfalı 3D maket: Mescid-i Nebevi ve Yeşil Kubbe"},
-  "8-5":{dosya:"8-Sinif-Kuran-i-Kerim-ve-Ozellikleri-Unitesi-Etkinlik-Seti.pdf",sayfa:15,icerik:"Kavramları Tanıyalım, Kur’an Nasıl Korundu?, Sünnetin Çeşitleri, Kur’an’ın Ana Konuları, Kur’an’ın Özellikleri, Bir Peygamber Tanıyorum: Hz. Nuh, Kur’an Domino, bingo, boyama sayfası, çok sayfalı 3D maket: Mushaf Mahfazası"}
-};
-
-var SR={4:['#0e8a8f','#e4f5f5'],5:['#2f7a57','#e6f2ec'],6:['#d06a17','#fdf0e3'],7:['#b4235f','#fce9f1'],8:['#2f4cb8','#e9eefb']};
-var IC='🕌';
-function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e;}
-function hazir(s){var n=0;DKAB[s].forEach(function(a,i){if(SETLER[s+'-'+(i+1)])n++});return n;}
-function home(){var g=document.getElementById('siniflar');[4,5,6,7,8].forEach(function(s){var n=hazir(s);var b=el('button','g gc','<div class="n">'+s+'</div><h4>'+s+'. Sınıf</h4><div class="vk">'+(n?n+' etkinlik seti hazır':'Hazırlanıyor')+'</div><span class="go">Setleri Aç →</span>');b.type='button';b.style.setProperty('--c',SR[s][0]);b.onclick=function(){location.hash=String(s)};g.appendChild(b);});}
-function route(){var s=parseInt(location.hash.slice(1),10);var ok=!!DKAB[s];document.getElementById('home').hidden=ok;document.getElementById('sayfa').hidden=!ok;window.scrollTo(0,0);if(!ok)return;
- var c=SR[s][0],l=SR[s][1],b=document.getElementById('baslik');b.style.setProperty('--c',c);b.style.setProperty('--l',l);b.innerHTML='<div class="ic">'+IC+'</div><h2>'+s+'. Sınıf Din Kültürü ve Ahlak Bilgisi</h2>';
- var g=document.getElementById('setler');g.innerHTML='';
- var y=[];DKAB[s].forEach(function(ad,i){var t=SETLER[s+'-'+(i+1)];
-  if(!t){y.push('<span><b>'+(i+1)+'. Ünite</b> · '+ad+'</span>');return;}
-  var k=el('div','g','<div class="no">'+(i+1)+'</div><div class="et">'+(i+1)+'. Ünite · '+t.sayfa+' sayfa</div><h4>'+ad+'</h4><div class="ick"><b>İçindekiler:</b> '+t.icerik+'</div><div class="bt"><a class="a" href="'+t.dosya+'" target="_blank" rel="noopener">▶ Seti Aç</a><a class="i" href="'+t.dosya+'" download>⬇ İndir</a></div>');
-  k.style.setProperty('--c',c);k.style.setProperty('--l',l);g.appendChild(k);});
- var yz=document.getElementById('yakin');yz.style.setProperty('--c',c);yz.innerHTML=y.length?'<div class="ayr">— HAZIRLANIYOR —</div><div class="yk2">'+y.join('')+'</div>':'';}
-document.getElementById('geri').onclick=function(){location.hash='';};
-window.addEventListener('hashchange',route);home();route();
-</script></body></html>
+</body></html>
