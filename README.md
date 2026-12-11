@@ -47,3 +47,11 @@ Her sette kesme-yapıştırma, sıralama, eşleştirme, domino, bingo etkinlikle
 | 4. Sınıf | Güzel Ahlak | İyilik Yolculuğu | [Bordo 170×85](pano/4-Sinif-Guzel-Ahlak-Iyilik-Yolculugu-Bordo-Pano-170x85.pdf) · [Bordo 120×60](pano/4-Sinif-Guzel-Ahlak-Iyilik-Yolculugu-Bordo-Pano-120x60.pdf) · [Mavi 170×85](pano/4-Sinif-Guzel-Ahlak-Iyilik-Yolculugu-Mavi-Pano-170x85.pdf) · [Mavi 120×60](pano/4-Sinif-Guzel-Ahlak-Iyilik-Yolculugu-Mavi-Pano-120x60.pdf) |
 
 Hazırlayan: Mehmet Ali SUKAS · Din Kültürü ve Ahlak Bilgisi Öğretmeni
+
+## Değerler Eğitimi Panoları
+
+Maarif Modeli Erdem-Değer-Eylem çerçevesindeki 20 değer için pasif sınıf panoları ([degerler/](degerler/)). Her pano 4 PDF: Bordo/Mavi × 170×85/120×60 cm.
+
+| Değer | Pano | 170×85 | 120×60 |
+|---|---|---|---|
+| Adalet | Adalet Terazisi | [Bordo](degerler/Degerler-Egitimi-Adalet-Adalet-Terazisi-Bordo-Pano-170x85.pdf) · [Mavi](degerler/Degerler-Egitimi-Adalet-Adalet-Terazisi-Mavi-Pano-170x85.pdf) | [Bordo](degerler/Degerler-Egitimi-Adalet-Adalet-Terazisi-Bordo-Pano-120x60.pdf) · [Mavi](degerler/Degerler-Egitimi-Adalet-Adalet-Terazisi-Mavi-Pano-120x60.pdf) |

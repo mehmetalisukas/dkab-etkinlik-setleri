@@ -53,7 +53,8 @@ footer b{color:var(--ink)}
 
 .vc{flex:0 1 200px;min-width:170px}
 .vc .ic{width:74px;height:74px;border-radius:50%;display:grid;place-items:center;font-size:2.3rem;background:var(--l)}
-.vd{max-width:820px;margin:0 auto;background:#fff;border:1px solid var(--line);border-top:6px solid var(--c);border-radius:18px;padding:26px 22px;text-align:center;box-shadow:0 3px 10px rgba(20,30,50,.06)}
+.vp{background:#faf7f0;border:1px solid var(--line);border-radius:16px;padding:16px;margin:0 0 10px}.vpt{font-weight:900;color:var(--c);font-size:1rem;letter-spacing:.04em}.vph{font-size:1.7rem !important;margin:4px 0 6px !important}
+.vd{max-width:1000px;margin:0 auto;background:#fff;border:1px solid var(--line);border-top:6px solid var(--c);border-radius:18px;padding:26px 22px;text-align:center;box-shadow:0 3px 10px rgba(20,30,50,.06)}
 .vd .ic{width:110px;height:110px;margin:0 auto 10px;border-radius:50%;display:grid;place-items:center;font-size:3.4rem;background:var(--l)}
 .vd h3{margin:0;font-size:2.2rem;color:var(--c)}
 .vd .tn{font-size:1.15rem;color:#4a4231;margin:10px auto 22px;max-width:620px;line-height:1.5}
@@ -77,7 +78,8 @@ footer b{color:var(--ink)}
 <script>
 // p: pano (sınıf-ünite), e: etkinlik seti (sınıf-ünite)
 const DEGERLER=[
- {k:"adalet",ad:"Adalet",ic:"⚖️",c:"#2f4cb8",t:"Herkese hakkını vermek, haksızlık yapmamak ve doğrunun yanında durmak.",e:["8-4","6-3"]},
+ {k:"adalet",ad:"Adalet",ic:"⚖️",c:"#2f4cb8",t:"Herkese hakkını vermek, haksızlık yapmamak ve doğrunun yanında durmak.",e:["8-4","6-3"],
+  dp:{baslik:"Adalet Terazisi",onek:"Degerler-Egitimi-Adalet-Adalet-Terazisi",sayfa:{"170x85":25,"120x60":15},aciklama:"Kemerli levhada dengede duran altın bir terazi: “Herkese hakkını ver” ve “Kimseye haksızlık yapma”. Yanlarda terazi kefesi, hat levhası, rulo, balon, bulut ve papatya şeklinde 12 kart (Nahl 90, Mâide 8, Rahmân 9, Kâbe hakemliği, Fârûk, Ahilik…); tezhip bordür, boş öğrenci kartları. Bakım istemez."}},
  {k:"aile-butunlugu",ad:"Aile Bütünlüğü",ic:"🏡",c:"#b8701a",t:"Aile bireylerinin birbirini sevmesi, desteklemesi ve aile bağlarını güçlü tutması.",e:["4-4"]},
  {k:"caliskanlik",ad:"Çalışkanlık",ic:"🐝",c:"#c08a00",t:"Hedefine ulaşmak için emek vermek, sebebe sarılıp sonra tevekkül etmek.",e:["8-1"]},
  {k:"dostluk",ad:"Dostluk",ic:"🌻",c:"#d06a17",t:"İyi günde ve kötü günde yanında olmak, güven veren bir arkadaş olmak.",p:["4-3"],e:["4-3"]},
@@ -107,14 +109,22 @@ function route(){
  L.innerHTML='';window.scrollTo(0,0);
  if(!v){BC.style.setProperty('--c','#1f2a44');BC.innerHTML='<a class="gb" href="../">← Geri</a><a href="../">⌂ Ana sayfa</a><span class="s">›</span><b>Değerler Eğitimi</b>';
   var g=document.createElement('div');g.className='gr';
-  DEGERLER.forEach(function(d){var n=(d.p||[]).length+d.e.length,a=document.createElement('a');a.className='gc vc';a.href='#'+d.k;a.style.setProperty('--c',d.c);a.style.setProperty('--l',lt(d.c));
-   a.innerHTML='<div class="ic">'+d.ic+'</div><h4>'+d.ad+'</h4><div class="vk">'+(n?n+' materyal':'Hazırlanıyor')+'</div><span class="go">Aç →</span>';g.appendChild(a);});
+  DEGERLER.forEach(function(d){var n=(d.p||[]).length+d.e.length+(d.dp?1:0),a=document.createElement('a');a.className='gc vc';a.href='#'+d.k;a.style.setProperty('--c',d.c);a.style.setProperty('--l',lt(d.c));
+   a.innerHTML='<div class="ic">'+d.ic+'</div><h4>'+d.ad+'</h4><div class="vk">'+(d.dp?'✅ Pano hazır · ':'')+(n?n+' materyal':'Hazırlanıyor')+'</div><span class="go">Aç →</span>';g.appendChild(a);});
   L.appendChild(g);return;}
  BC.style.setProperty('--c',v.c);BC.innerHTML='<a class="gb" href="#">← Geri</a><a href="../">⌂ Ana sayfa</a><span class="s">›</span><a href="#">Değerler Eğitimi</a><span class="s">›</span><b>'+v.ad+'</b>';
  var d=document.createElement('div');d.className='vd';d.style.setProperty('--c',v.c);d.style.setProperty('--l',lt(v.c));
  var h='<div class="ic">'+v.ic+'</div><h3>'+v.ad+'</h3><p class="tn">'+v.t+'</p>';
- h+='<h4>📌 Bu değeri işleyen sınıf panoları</h4>'+((v.p||[]).length?'<div class="ml">'+v.p.map(function(x){var s=x.split('-');return '<a class="p" href="../pano/#'+x+'">'+s[0]+'. Sınıf · '+PB[x]+'</a>';}).join('')+'</div>':'<div class="yk3">Bu değerin panosu hazırlanıyor.</div>');
+ if(v.dp){var dp=v.dp;function btn(c,z,lab){return '<a href="'+dp.onek+'-'+c+'-Pano-'+z+'.pdf" download>⬇ '+lab+'<small>'+dp.sayfa[z]+' sayfa · PDF</small></a>';}
+  h+='<div class="vp"><div class="vpt">🌱 Değer Panosu</div><h4 class="vph">'+dp.baslik+'</h4><p class="ds">'+dp.aciklama+'</p>'+
+  '<div class="tg"><button class="b on" type="button">Bordo pano</button><button class="m" type="button">Mavi pano</button></div>'+
+  '<a class="pvl" href="onizleme/'+v.k+'-bordo.jpg" target="_blank" rel="noopener"><img class="pv" alt="Bitmiş pano görünümü" src="onizleme/'+v.k+'-bordo.jpg"></a>'+
+  '<div class="dl"><div class="col b"><h4>Bordo panolar için</h4>'+btn('Bordo','170x85','170 × 85 cm')+btn('Bordo','120x60','120 × 60 cm')+'</div>'+
+  '<div class="col m"><h4>Mavi panolar için</h4>'+btn('Mavi','170x85','170 × 85 cm')+btn('Mavi','120x60','120 × 60 cm')+'</div></div></div>';}
+ else h+='<div class="vp"><div class="vpt">🌱 Değer Panosu</div><div class="yk3">Bu değerin panosu hazırlanıyor.</div></div>';
+ h+='<h4>📌 Bu değeri işleyen ünite panoları</h4>'+((v.p||[]).length?'<div class="ml">'+v.p.map(function(x){var s=x.split('-');return '<a class="p" href="../pano/#'+x+'">'+s[0]+'. Sınıf · '+PB[x]+'</a>';}).join('')+'</div>':'<div class="yk3">Bu değeri işleyen ünite panosu henüz yok.</div>');
  h+='<h4>✂️ Bu değerle ilgili etkinlik ve maket setleri</h4>'+(v.e.length?'<div class="ml">'+v.e.map(function(x){var s=x.split('-');return '<a class="e" href="../etkinlik/#'+s[0]+'">'+s[0]+'. Sınıf · '+s[1]+'. Ünite: '+UN[x]+'</a>';}).join('')+'</div>':'<div class="yk3">Bu değerin etkinlikleri hazırlanıyor.</div>');
- d.innerHTML=h;L.appendChild(d);}
+ d.innerHTML=h;L.appendChild(d);
+ var bs=d.querySelectorAll('.tg button'),img=d.querySelector('.pv');if(img){var a=img.parentNode;bs.forEach(function(b){b.onclick=function(){bs.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var f='onizleme/'+v.k+'-'+(b.classList.contains('b')?'bordo':'mavi')+'.jpg';img.src=f;a.href=f;};});}}
 window.addEventListener('hashchange',route);route();
 </script></body></html>
