@@ -7,6 +7,7 @@ Her sette kesme-yapıştırma, sıralama, eşleştirme, domino, bingo etkinlikle
 |---|---|---|
 | 4. Sınıf | Günlük Hayattaki Dinî İfadeler | [4-Sinif-Gunluk-Hayattaki-Dini-Ifadeler-Unitesi-Etkinlik-Seti.pdf](4-Sinif-Gunluk-Hayattaki-Dini-Ifadeler-Unitesi-Etkinlik-Seti.pdf) |
 | 4. Sınıf | İslam'ı Tanıyalım | [4-Sinif-Islami-Taniyalim-Unitesi-Etkinlik-Seti.pdf](4-Sinif-Islami-Taniyalim-Unitesi-Etkinlik-Seti.pdf) |
+| 4. Sınıf | İslam’ı Tanıyalım | İslam’ın Evi | [Bordo 170×85](pano/4-Sinif-Islami-Taniyalim-Islamin-Evi-Bordo-Pano-170x85.pdf) · [Bordo 120×60](pano/4-Sinif-Islami-Taniyalim-Islamin-Evi-Bordo-Pano-120x60.pdf) · [Mavi 170×85](pano/4-Sinif-Islami-Taniyalim-Islamin-Evi-Mavi-Pano-170x85.pdf) · [Mavi 120×60](pano/4-Sinif-Islami-Taniyalim-Islamin-Evi-Mavi-Pano-120x60.pdf) |
 | 4. Sınıf | Güzel Ahlak | [4-Sinif-Guzel-Ahlak-Unitesi-Etkinlik-Seti.pdf](4-Sinif-Guzel-Ahlak-Unitesi-Etkinlik-Seti.pdf) |
 | 4. Sınıf | Hz. Muhammed’i Tanıyalım | [4-Sinif-Hz-Muhammedi-Taniyalim-Unitesi-Etkinlik-Seti.pdf](4-Sinif-Hz-Muhammedi-Taniyalim-Unitesi-Etkinlik-Seti.pdf) |
 | 4. Sınıf | Din ve Temizlik | [4-Sinif-Din-ve-Temizlik-Unitesi-Etkinlik-Seti.pdf](4-Sinif-Din-ve-Temizlik-Unitesi-Etkinlik-Seti.pdf) |
