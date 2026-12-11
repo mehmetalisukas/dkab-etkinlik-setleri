@@ -69,9 +69,11 @@ footer b{color:var(--ink)}
 .yk2 span{background:#fff;border:2px dashed #cfc8ba;border-radius:999px;padding:8px 16px;font-weight:700;font-size:.92rem;color:#7a7f8a}
 .yk2 span b{color:var(--c)}
 .mk{display:block;max-width:520px;margin:18px auto 0;text-align:center;background:#fff;border:2px solid #2f7a57;color:#2f7a57;border-radius:99px;padding:10px 18px;font-weight:900;text-decoration:none}
-.bc{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;margin:0 auto 22px;font-weight:700;font-size:.95rem}
-.bc a{color:#1f2a44;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px}
-.bc a:hover{background:#faf8f4}.bc span.s{color:#b9b1a2}.bc b{color:var(--c,#1f2a44);padding:6px 4px}
+.bc{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin:0 auto 24px;font-weight:800;font-size:1.25rem}
+.bc a{color:#1f2a44;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 20px;box-shadow:0 2px 6px rgba(20,30,50,.06)}
+.bc a:hover{background:#faf8f4}.bc span.s{color:#b9b1a2;font-size:1.4rem}.bc b{color:var(--c,#1f2a44);padding:9px 6px;font-size:1.35rem}
+.bc a.gb{background:#1f2a44;color:#fff;border-color:#1f2a44;margin-right:8px}.bc a.gb:hover{background:#2d3d63}
+@media (max-width:640px){.bc{font-size:1.05rem}.bc b{font-size:1.1rem}.bc a.gb{flex-basis:100%;max-width:220px;margin:0 auto 4px;text-align:center}}
 </style></head><body>
 <header>
  <h1>Etkinlik ve Maket Setleri</h1>
@@ -130,7 +132,7 @@ var IC='🕌';
 function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e;}
 function hazir(s){var n=0;DKAB[s].forEach(function(a,i){if(SETLER[s+'-'+(i+1)])n++});return n;}
 function home(){var g=document.getElementById('siniflar');[4,5,6,7,8].forEach(function(s){var n=hazir(s);var b=el('button','g gc','<div class="n">'+s+'</div><h4>'+s+'. Sınıf</h4><div class="vk">'+(n?n+' etkinlik seti hazır':'Hazırlanıyor')+'</div><span class="go">Setleri Aç →</span>');b.type='button';b.style.setProperty('--c',SR[s][0]);b.onclick=function(){location.hash=String(s)};g.appendChild(b);});}
-function route(){var s=parseInt(location.hash.slice(1),10);var ok=!!DKAB[s];document.getElementById('home').hidden=ok;document.getElementById('sayfa').hidden=!ok;window.scrollTo(0,0);var BC=document.getElementById('bc');BC.style.setProperty('--c',ok?SR[s][0]:'#1f2a44');BC.innerHTML='<a href="../">⌂ Ana sayfa</a><span class="s">›</span>'+(ok?'<a href="#">Etkinlik ve Maket Setleri</a><span class="s">›</span><b>'+s+'. Sınıf</b>':'<b>Etkinlik ve Maket Setleri</b>');if(!ok)return;
+function route(){var s=parseInt(location.hash.slice(1),10);var ok=!!DKAB[s];document.getElementById('home').hidden=ok;document.getElementById('sayfa').hidden=!ok;window.scrollTo(0,0);var BC=document.getElementById('bc');BC.style.setProperty('--c',ok?SR[s][0]:'#1f2a44');BC.innerHTML='<a class="gb" href="'+(ok?'#':'../')+'">← Geri</a><a href="../">⌂ Ana sayfa</a><span class="s">›</span>'+(ok?'<a href="#">Etkinlik ve Maket Setleri</a><span class="s">›</span><b>'+s+'. Sınıf</b>':'<b>Etkinlik ve Maket Setleri</b>');if(!ok)return;
  var c=SR[s][0],l=SR[s][1],b=document.getElementById('baslik');b.style.setProperty('--c',c);b.style.setProperty('--l',l);b.innerHTML='<div class="ic">'+IC+'</div><h2>'+s+'. Sınıf Din Kültürü ve Ahlak Bilgisi</h2>';
  var g=document.getElementById('setler');g.innerHTML='';
  var y=[];DKAB[s].forEach(function(ad,i){var t=SETLER[s+'-'+(i+1)];
