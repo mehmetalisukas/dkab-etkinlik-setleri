@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DKAB Sınıf Panoları · Mehmet Ali Sukas</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#1d2433;--mut:#667085;--bg:#f4f2ee;--line:#e4dfd5;--gold:#c9a24a}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;display:flex;flex-direction:column}
+header{background:linear-gradient(135deg,#1f2a44,#2d3d63);color:#fff;text-align:center;padding:34px 16px 30px;border-bottom:4px solid var(--gold)}
+header h1{margin:0;font-size:clamp(1.5rem,3.2vw,2.2rem)}
+header p{margin:8px 0 0;color:#d9deea;font-size:1rem}
+header a{display:inline-block;margin-top:14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 16px;font-weight:700;font-size:.92rem;color:#ffe3a3;text-decoration:none}
+main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:28px 16px 40px}
+.info{max-width:820px;margin:0 auto 24px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:12px;padding:14px 18px;text-align:center;font-size:.95rem;color:#4a4231;line-height:1.5}
+.info b{color:var(--ink)}
+.pc{background:#fff;border:1px solid var(--line);border-top:6px solid var(--c);border-radius:18px;padding:20px;margin:0 auto 22px;box-shadow:0 3px 10px rgba(20,30,50,.06);text-align:center}
+.pc .et{font-size:.85rem;font-weight:800;color:var(--c);letter-spacing:.02em}
+.pc h3{margin:4px 0 4px;font-size:1.35rem}
+.pc .ds{color:var(--mut);font-size:.93rem;margin:0 auto 14px;max-width:760px;line-height:1.45}
+.tg{display:inline-flex;gap:6px;background:#f3f0ea;border-radius:999px;padding:4px;margin-bottom:12px}
+.tg button{font:inherit;font-weight:800;font-size:.92rem;border:0;border-radius:999px;padding:7px 18px;cursor:pointer;background:transparent;color:#555}
+.tg button.on.b{background:#7a1a30;color:#fff}.tg button.on.m{background:#1f4583;color:#fff}
+.pv{display:block;width:100%;border-radius:12px;border:1px solid var(--line);cursor:zoom-in}
+.dl{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+.dl .col{border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.dl .col h4{margin:0;font-size:1rem}
+.dl .col.b{background:#fbeef1}.dl .col.b h4{color:#7a1a30}
+.dl .col.m{background:#eaf0fa}.dl .col.m h4{color:#1f4583}
+.dl a{display:block;text-decoration:none;font-weight:800;font-size:1rem;color:#fff;border-radius:12px;padding:11px 8px}
+.dl .b a{background:#7a1a30}.dl .m a{background:#1f4583}
+.dl a small{display:block;font-weight:600;font-size:.74rem;opacity:.9;margin-top:2px}
+.dl a:hover{filter:brightness(1.12)}
+.hz{text-align:center;color:var(--mut);font-weight:700;margin-top:26px}
+footer{text-align:center;color:var(--mut);font-size:.85rem;padding:18px 12px 24px;border-top:1px solid var(--line);background:#fbfaf7}
+footer b{color:var(--ink)}
+@media (max-width:640px){.dl{grid-template-columns:1fr}}
+</style></head><body>
+<header>
+ <h1>DKAB Sınıf Panoları</h1>
+ <p>Ünite ünite, yazdır-kes-as sınıf panosu paketleri · 170×85 ve 120×60 cm</p>
+ <a href="../">← Etkinlik setlerine dön</a>
+</header>
+<main>
+ <div class="info">Önce <b>bitmiş pano görseline</b> bakın, sonra okulunuzdaki panonun rengine uygun dosyayı indirin.<br>
+ <b>Bordo pano</b> → Bordo dosya · <b>Mavi, lacivert ya da yeşil pano</b> → Mavi dosya · <b>Mantar, gri, siyah, beyaz</b> → ikisi de olur.<br>
+ Her PDF'te bitmiş hâl, ölçekli yerleşim planı, öğretmen rehberi ve tüm parçalar vardır. Yazdırırken <b>“Gerçek boyut / %100”</b> seçin.</div>
+ <div id="list"></div>
+ <div class="hz">Diğer ünitelerin panoları hazırlanıyor.</div>
+</main>
+<footer>Hazırlayan <b>Mehmet Ali Sukas</b> · DKAB Öğretmeni · 2026</footer>
+<script>
+// Hazır panolar: dosya adları <onek>-Bordo-Pano-170x85.pdf vb.
+const PANOLAR = [
+ {sinif:4, unite:3, ad:"Güzel Ahlak", baslik:"İyilik Yolculuğu", renk:"#b4235f",
+  onek:"4-Sinif-Guzel-Ahlak-Iyilik-Yolculugu", gorsel:"4-3", sayfa:{"170x85":27,"120x60":20},
+  aciklama:"Panoya taşınmış bir masa oyunu: her öğrencinin piyonu 6 durakta (Sevgi, Saygı, Dürüstlük, Merhamet, Paylaşma, Komşuluk) gerçek hayattaki iyilik görevleriyle ilerler. İyilik pasaportu, rozetler, sınıf termometresi, sürpriz kapakçıklar ve hazine şifresi içerir."}
+];
+const L=document.getElementById('list');
+PANOLAR.forEach(function(p){
+ var d=document.createElement('div');d.className='pc';d.style.setProperty('--c',p.renk);
+ function btn(v,s,lab){return '<a href="'+p.onek+'-'+v+'-Pano-'+s+'.pdf" download>⬇ '+lab+'<small>'+p.sayfa[s]+' sayfa · PDF</small></a>';}
+ d.innerHTML='<div class="et">'+p.sinif+'. Sınıf · '+p.unite+'. Ünite: '+p.ad+'</div><h3>'+p.baslik+'</h3><p class="ds">'+p.aciklama+'</p>'+
+  '<div class="tg"><button class="b on" type="button">Bordo pano</button><button class="m" type="button">Mavi pano</button></div>'+
+  '<a href="onizleme/'+p.gorsel+'-bordo.jpg" target="_blank" rel="noopener"><img class="pv" alt="Bitmiş pano görünümü" src="onizleme/'+p.gorsel+'-bordo.jpg" loading="lazy"></a>'+
+  '<div class="dl"><div class="col b"><h4>Bordo panolar için</h4>'+btn('Bordo','170x85','170 × 85 cm')+btn('Bordo','120x60','120 × 60 cm')+'</div>'+
+  '<div class="col m"><h4>Mavi panolar için</h4>'+btn('Mavi','170x85','170 × 85 cm')+btn('Mavi','120x60','120 × 60 cm')+'</div></div>';
+ var bs=d.querySelectorAll('.tg button'),img=d.querySelector('.pv'),a=img.parentNode;
+ bs.forEach(function(b){b.onclick=function(){bs.forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+  var f='onizleme/'+p.gorsel+'-'+(b.classList.contains('b')?'bordo':'mavi')+'.jpg';img.src=f;a.href=f;};});
+ L.appendChild(d);
+});
+</script></body></html>

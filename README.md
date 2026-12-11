@@ -31,4 +31,13 @@ Her sette kesme-yapıştırma, sıralama, eşleştirme, domino, bingo etkinlikle
 | 8. Sınıf | Hz. Muhammed’in Örnekliği | [8-Sinif-Hz-Muhammedin-Ornekligi-Unitesi-Etkinlik-Seti.pdf](8-Sinif-Hz-Muhammedin-Ornekligi-Unitesi-Etkinlik-Seti.pdf) |
 | 8. Sınıf | Kur’an-ı Kerim ve Özellikleri | [8-Sinif-Kuran-i-Kerim-ve-Ozellikleri-Unitesi-Etkinlik-Seti.pdf](8-Sinif-Kuran-i-Kerim-ve-Ozellikleri-Unitesi-Etkinlik-Seti.pdf) |
 
+
+## Sınıf Panoları
+
+Önizleme ve indirme: [pano/](pano/) · Her pano bordo ve mavi panolar için 2 renkte, 170×85 ve 120×60 cm olmak üzere 2 ölçüdedir.
+
+| Sınıf | Ünite | Pano | Dosyalar |
+|---|---|---|---|
+| 4. Sınıf | Güzel Ahlak | İyilik Yolculuğu | [Bordo 170×85](pano/4-Sinif-Guzel-Ahlak-Iyilik-Yolculugu-Bordo-Pano-170x85.pdf) · [Bordo 120×60](pano/4-Sinif-Guzel-Ahlak-Iyilik-Yolculugu-Bordo-Pano-120x60.pdf) · [Mavi 170×85](pano/4-Sinif-Guzel-Ahlak-Iyilik-Yolculugu-Mavi-Pano-170x85.pdf) · [Mavi 120×60](pano/4-Sinif-Guzel-Ahlak-Iyilik-Yolculugu-Mavi-Pano-120x60.pdf) |
+
 Hazırlayan: Mehmet Ali SUKAS · Din Kültürü ve Ahlak Bilgisi Öğretmeni
