@@ -38,6 +38,7 @@ Her sette kesme-yapıştırma, sıralama, eşleştirme, domino, bingo etkinlikle
 
 | Sınıf | Ünite | Pano | Dosyalar |
 |---|---|---|---|
+| 4. Sınıf | Günlük Hayattaki Dinî İfadeler | Ne Zaman Ne Deriz? | [Bordo 170×85](pano/4-Sinif-Gunluk-Hayattaki-Dini-Ifadeler-Ne-Zaman-Ne-Deriz-Bordo-Pano-170x85.pdf) · [Bordo 120×60](pano/4-Sinif-Gunluk-Hayattaki-Dini-Ifadeler-Ne-Zaman-Ne-Deriz-Bordo-Pano-120x60.pdf) · [Mavi 170×85](pano/4-Sinif-Gunluk-Hayattaki-Dini-Ifadeler-Ne-Zaman-Ne-Deriz-Mavi-Pano-170x85.pdf) · [Mavi 120×60](pano/4-Sinif-Gunluk-Hayattaki-Dini-Ifadeler-Ne-Zaman-Ne-Deriz-Mavi-Pano-120x60.pdf) |
 | 4. Sınıf | Güzel Ahlak | İyilik Yolculuğu | [Bordo 170×85](pano/4-Sinif-Guzel-Ahlak-Iyilik-Yolculugu-Bordo-Pano-170x85.pdf) · [Bordo 120×60](pano/4-Sinif-Guzel-Ahlak-Iyilik-Yolculugu-Bordo-Pano-120x60.pdf) · [Mavi 170×85](pano/4-Sinif-Guzel-Ahlak-Iyilik-Yolculugu-Mavi-Pano-170x85.pdf) · [Mavi 120×60](pano/4-Sinif-Guzel-Ahlak-Iyilik-Yolculugu-Mavi-Pano-120x60.pdf) |
 
 Hazırlayan: Mehmet Ali SUKAS · Din Kültürü ve Ahlak Bilgisi Öğretmeni
