@@ -163,3 +163,4 @@ Ramazan, bayramlar ve millî günler için pasif panolar ([ozelgun/](ozelgun/)).
 | Türkiye 14 | Yeşil Türbe | ★★ | [PDF](turk-islam/Turkiye-14-Yesil-Turbe-Maketi.pdf) · [Yapılış](maket/yesil-turbe.html) |
 | Türkiye 15 | Rumeli Hisarı | ★★★★ | [PDF](turk-islam/Turkiye-15-Rumeli-Hisari-Maketi.pdf) · [Yapılış](maket/rumeli-hisari.html) |
 | Türkiye 16 | İnce Minareli Medrese | ★★★ | [PDF](turk-islam/Turkiye-16-Ince-Minareli-Medrese-Maketi.pdf) · [Yapılış](maket/ince-minareli-medrese.html) |
+| Türkiye 17 | III. Ahmed Çeşmesi | ★★★ | [PDF](turk-islam/Turkiye-17-Ucuncu-Ahmed-Cesmesi-Maketi.pdf) · [Yapılış](maket/ucuncu-ahmed-cesmesi.html) |
