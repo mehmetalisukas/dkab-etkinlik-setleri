@@ -121,3 +121,16 @@ Ramazan, bayramlar ve millî günler için pasif panolar ([ozelgun/](ozelgun/)).
 | 15 Temmuz Demokrasi ve Millî Birlik Günü | Demokrasi ve Millî Birlik Günü | [Bordo](ozelgun/Ozel-Gun-Panolari-15-Temmuz-Demokrasi-ve-Milli-Birlik-Gunu-Bordo-Pano-170x85.pdf) · [Mavi](ozelgun/Ozel-Gun-Panolari-15-Temmuz-Demokrasi-ve-Milli-Birlik-Gunu-Mavi-Pano-170x85.pdf) | [Bordo](ozelgun/Ozel-Gun-Panolari-15-Temmuz-Demokrasi-ve-Milli-Birlik-Gunu-Bordo-Pano-120x60.pdf) · [Mavi](ozelgun/Ozel-Gun-Panolari-15-Temmuz-Demokrasi-ve-Milli-Birlik-Gunu-Mavi-Pano-120x60.pdf) |
 | 18 Mart Çanakkale Zaferi | Çanakkale Geçilmez | [Bordo](ozelgun/Ozel-Gun-Panolari-18-Mart-Canakkale-Canakkale-Gecilmez-Bordo-Pano-170x85.pdf) · [Mavi](ozelgun/Ozel-Gun-Panolari-18-Mart-Canakkale-Canakkale-Gecilmez-Mavi-Pano-170x85.pdf) | [Bordo](ozelgun/Ozel-Gun-Panolari-18-Mart-Canakkale-Canakkale-Gecilmez-Bordo-Pano-120x60.pdf) · [Mavi](ozelgun/Ozel-Gun-Panolari-18-Mart-Canakkale-Canakkale-Gecilmez-Mavi-Pano-120x60.pdf) |
 | İstiklal Marşı ve Mehmet Akif | Kahraman Ordumuza | [Bordo](ozelgun/Ozel-Gun-Panolari-Istiklal-Marsi-ve-Mehmet-Akif-Kahraman-Ordumuza-Bordo-Pano-170x85.pdf) · [Mavi](ozelgun/Ozel-Gun-Panolari-Istiklal-Marsi-ve-Mehmet-Akif-Kahraman-Ordumuza-Mavi-Pano-170x85.pdf) | [Bordo](ozelgun/Ozel-Gun-Panolari-Istiklal-Marsi-ve-Mehmet-Akif-Kahraman-Ordumuza-Bordo-Pano-120x60.pdf) · [Mavi](ozelgun/Ozel-Gun-Panolari-Istiklal-Marsi-ve-Mehmet-Akif-Kahraman-Ordumuza-Mavi-Pano-120x60.pdf) |
+
+## Takip Çizelgeleri ve Evraklar
+
+[cizelge/](cizelge/) sayfasında 5 grupta 54 matbu çizelge ve evrak var. Her biri PDF (elle yazmak için) ve Word (bilgisayarda doldurmak için); puanlı sınıf listelerinin Excel'i de var.
+
+| Grup | İçerik |
+|---|---|
+| 01 Kur'an-ı Kerim ve Ezber Takibi | Ezber, yüzünden okuma, tecvit (5-8. sınıf), Elif-Ba, dinleme defteri, ezber ve hatim kartları |
+| 02 Ders İçi Takip ve Değerlendirme | Katılım, derse hazırlık, ölçekler, performans/proje, not çizelgesi, soru analizi, kazanım, değer gözlemi |
+| 03 Ödev, Kitap ve Okuma | Ödev takibi ve ölçeği, kitap okuma, okuma günlüğü, kitap tanıtım, kitap teslim, defter kontrolü, kitaplık |
+| 04 DKAB Öğretmeni Planlama ve Evrak | Ders programı, şube listesi, yıllık plan takibi, sınav takvimi, zümre, görüşme formları, belirli günler, kurs yoklama, nöbet, izin dilekçesi |
+| 05 Sınıf Rehber Öğretmeni Dosyası | Öğrenci tanıma, veli iletişim, oturma planı, devamsızlık, rehberlik etkinlikleri, veli toplantısı, başkan seçimi, yönlendirme, ev ziyareti, dönem raporu |
+
