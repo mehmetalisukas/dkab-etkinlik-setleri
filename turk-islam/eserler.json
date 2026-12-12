@@ -218,5 +218,15 @@
   "yildiz": 3,
   "sayfa": 3,
   "aciklama": "Kare tuğla gövde, kemerli galeri ve turkuaz kubbesiyle Büyük Selçuklu’nun Merv’deki anıt türbesi."
+ },
+ {
+  "bolge": "Dunya",
+  "no": 3,
+  "ad": "Registan Meydanı",
+  "slug": "registan-meydani",
+  "pdf": "Dunya-03-Registan-Meydani-Maketi.pdf",
+  "yildiz": 4,
+  "sayfa": 4,
+  "aciklama": "Uluğ Bey, Şirdar ve Tillakari medreseleri; dev taç kapılar, çinili minareler ve turkuaz kubbeler."
  }
 ]
