@@ -159,3 +159,4 @@ Ramazan, bayramlar ve millî günler için pasif panolar ([ozelgun/](ozelgun/)).
 | Türkiye 10 | Erzurum Çifte Minareli Medrese | ★★★ | [PDF](turk-islam/Turkiye-10-Cifte-Minareli-Medrese-Maketi.pdf) · [Yapılış](maket/cifte-minareli-medrese.html) |
 | Türkiye 11 | Döner Kümbet | ★★ | [PDF](turk-islam/Turkiye-11-Doner-Kumbet-Maketi.pdf) · [Yapılış](maket/doner-kumbet.html) |
 | Türkiye 12 | Ahlat Ulu Kümbet | ★★ | [PDF](turk-islam/Turkiye-12-Ahlat-Ulu-Kumbet-Maketi.pdf) · [Yapılış](maket/ahlat-ulu-kumbet.html) |
+| Türkiye 13 | Üç Şerefeli Camii | ★★★★ | [PDF](turk-islam/Turkiye-13-Uc-Serefeli-Camii-Maketi.pdf) · [Yapılış](maket/uc-serefeli-camii.html) |
