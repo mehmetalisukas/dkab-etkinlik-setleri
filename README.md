@@ -171,3 +171,4 @@ Ramazan, bayramlar ve millî günler için pasif panolar ([ozelgun/](ozelgun/)).
 | Dünya 2 | Sultan Sencer Türbesi | ★★★ | [PDF](turk-islam/Dunya-02-Sultan-Sencer-Turbesi-Maketi.pdf) · [Yapılış](maket/sultan-sencer-turbesi.html) |
 | Dünya 3 | Registan Meydanı | ★★★★ | [PDF](turk-islam/Dunya-03-Registan-Meydani-Maketi.pdf) · [Yapılış](maket/registan-meydani.html) |
 | Dünya 4 | Gûr-i Emir Türbesi | ★★★ | [PDF](turk-islam/Dunya-04-Gur-I-Emir-Turbesi-Maketi.pdf) · [Yapılış](maket/gur-i-emir-turbesi.html) |
+| Dünya 5 | Tac Mahal | ★★★★ | [PDF](turk-islam/Dunya-05-Tac-Mahal-Maketi.pdf) · [Yapılış](maket/tac-mahal.html) |
