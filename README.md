@@ -173,3 +173,4 @@ Ramazan, bayramlar ve millî günler için pasif panolar ([ozelgun/](ozelgun/)).
 | Dünya 4 | Gûr-i Emir Türbesi | ★★★ | [PDF](turk-islam/Dunya-04-Gur-I-Emir-Turbesi-Maketi.pdf) · [Yapılış](maket/gur-i-emir-turbesi.html) |
 | Dünya 5 | Tac Mahal | ★★★★ | [PDF](turk-islam/Dunya-05-Tac-Mahal-Maketi.pdf) · [Yapılış](maket/tac-mahal.html) |
 | Dünya 6 | Mostar Köprüsü | ★★★★ | [PDF](turk-islam/Dunya-06-Mostar-Koprusu-Maketi.pdf) · [Yapılış](maket/mostar-koprusu.html) |
+| Dünya 7 | Sokullu Mehmed Paşa Köprüsü | ★★★ | [PDF](turk-islam/Dunya-07-Sokullu-Mehmed-Pasa-Koprusu-Maketi.pdf) · [Yapılış](maket/sokullu-mehmed-pasa-koprusu.html) |
