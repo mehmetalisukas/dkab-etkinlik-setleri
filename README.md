@@ -168,3 +168,4 @@ Ramazan, bayramlar ve millî günler için pasif panolar ([ozelgun/](ozelgun/)).
 | Türkiye 19 | Zeynel Bey Türbesi | ★★★ | [PDF](turk-islam/Turkiye-19-Zeynel-Bey-Turbesi-Maketi.pdf) · [Yapılış](maket/zeynel-bey-turbesi.html) |
 | Türkiye 20 | Hacı Bayram-ı Veli Camii ve Türbesi | ★★★ | [PDF](turk-islam/Turkiye-20-Haci-Bayram-Veli-Camii-Maketi.pdf) · [Yapılış](maket/haci-bayram-veli-camii.html) |
 | Dünya 1 | Kubbetü’s-Sahra ve Mescid-i Aksa | ★★★★ | [PDF](turk-islam/Dunya-01-Kubbetus-Sahra-Mescid-I-Aksa-Maketi.pdf) · [Yapılış](maket/kubbetus-sahra-mescid-i-aksa.html) |
+| Dünya 2 | Sultan Sencer Türbesi | ★★★ | [PDF](turk-islam/Dunya-02-Sultan-Sencer-Turbesi-Maketi.pdf) · [Yapılış](maket/sultan-sencer-turbesi.html) |
