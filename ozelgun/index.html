@@ -74,7 +74,8 @@ const OZELGUNLER = [
  {k:"canakkale",ad:"18 Mart Çanakkale Zaferi",ay:"18 Mart",c:"#8a2a26"},
  {k:"kurbanbayrami",ad:"Kurban Bayramı",ay:"16–19 Mayıs 2027",c:"#2e8b57",
   pano:{baslik:"Paylaştıkça Bayram",onek:"Ozel-Gun-Panolari-Kurban-Bayrami-Paylastikca-Bayram",sayfa:{"170x85":28,"120x60":24},aciklama:"Üst ortada kurdeleli, kınalı koç levhası: Hacc 37, kurban etinin üç payı ve 2027 bayram-arefe tarihleri. Levhanın iki yanında ve altta 10 kurdeleli koyun çanı kartı: kurban nedir, Hz. İbrâhim (Saffât 107), kimler keser, ne zaman, arefe, bayram namazı, teşrik tekbiri, hayvan hakkı, bayramlaşma, kurban bağışı."}},
- {k:"temmuz15",ad:"15 Temmuz Demokrasi ve Millî Birlik Günü",ay:"15 Temmuz",c:"#1f4583"}
+ {k:"temmuz15",ad:"15 Temmuz Demokrasi ve Millî Birlik Günü",ay:"15 Temmuz",c:"#1f4583",
+  pano:{baslik:"Demokrasi ve Millî Birlik Günü",onek:"Ozel-Gun-Panolari-15-Temmuz-Demokrasi-ve-Milli-Birlik-Gunu",sayfa:{"170x85":30,"120x60":19},aciklama:"Şafakta bayraklı 15 Temmuz Şehitler Köprüsü, Âl-i İmrân 169 ve Şehit Ömer Halisdemir kitabesi; zikzak flama kartları, karanfil demetleri, flama bordür."}}
 ];
 const L=document.getElementById('list'),BC=document.getElementById('bc');
 function crumbs(parts){var up=parts.length>1?parts[parts.length-2][1]:'../';BC.innerHTML='<a class="gb" href="'+up+'">← Geri</a><a href="../">⌂ Ana sayfa</a>'+parts.map(function(x,i){return '<span class="s">›</span>'+(i<parts.length-1?'<a href="'+x[1]+'">'+x[0]+'</a>':'<b>'+x[0]+'</b>');}).join('');}
