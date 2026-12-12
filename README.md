@@ -164,3 +164,4 @@ Ramazan, bayramlar ve millî günler için pasif panolar ([ozelgun/](ozelgun/)).
 | Türkiye 15 | Rumeli Hisarı | ★★★★ | [PDF](turk-islam/Turkiye-15-Rumeli-Hisari-Maketi.pdf) · [Yapılış](maket/rumeli-hisari.html) |
 | Türkiye 16 | İnce Minareli Medrese | ★★★ | [PDF](turk-islam/Turkiye-16-Ince-Minareli-Medrese-Maketi.pdf) · [Yapılış](maket/ince-minareli-medrese.html) |
 | Türkiye 17 | III. Ahmed Çeşmesi | ★★★ | [PDF](turk-islam/Turkiye-17-Ucuncu-Ahmed-Cesmesi-Maketi.pdf) · [Yapılış](maket/ucuncu-ahmed-cesmesi.html) |
+| Türkiye 18 | İshak Paşa Sarayı | ★★★★ | [PDF](turk-islam/Turkiye-18-Ishak-Pasa-Sarayi-Maketi.pdf) · [Yapılış](maket/ishak-pasa-sarayi.html) |
