@@ -201,4 +201,5 @@ function route(){
  crumbs([['Sınıf Panoları','#'],[s+'. Sınıf','#'+s],[u+'. Ünite','#'+s+'-'+u]]);
  if(p)ALL[s+'-'+u].forEach(function(q){L.appendChild(detay(q));});else L.innerHTML='<p class="hz">Bu ünitenin panosu hazırlanıyor.</p>';}
 window.addEventListener('hashchange',route);route();
-</script></body></html>
+</script><script src="../zoom.js"></script>
+</body></html>
