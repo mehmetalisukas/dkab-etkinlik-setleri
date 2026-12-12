@@ -58,5 +58,15 @@
   "yildiz": 3,
   "sayfa": 4,
   "aciklama": "Konya’nın simgesi. 16 dilimli turkuaz Yeşil Kubbe, türbe ve semahane bloğu, derviş hücreleri, avlu ve şadırvan."
+ },
+ {
+  "bolge": "Turkiye",
+  "no": 7,
+  "ad": "Bursa Ulu Camii",
+  "slug": "bursa-ulu-camii",
+  "pdf": "Turkiye-07-Bursa-Ulu-Camii-Maketi.pdf",
+  "yildiz": 4,
+  "sayfa": 4,
+  "aciklama": "Yıldırım Bayezid’in 20 kubbeli ulu camisi. Numaralı dairelere tek tek yerleştirilen 20 kubbe, iki minare."
  }
 ]
