@@ -153,6 +153,7 @@ Ramazan, bayramlar ve millî günler için pasif panolar ([ozelgun/](ozelgun/)).
 | Türkiye 5 | Divriği Ulu Camii ve Darüşşifası | ★★★ | [PDF](turk-islam/Turkiye-05-Divrigi-Ulu-Camii-Maketi.pdf) · [Yapılış](maket/divrigi-ulu-camii.html) |
 | Türkiye 6 | Mevlânâ Türbesi | ★★★ | [PDF](turk-islam/Turkiye-06-Mevlana-Turbesi-Maketi.pdf) · [Yapılış](maket/mevlana-turbesi.html) |
 | Türkiye 7 | Bursa Ulu Camii | ★★★★ | [PDF](turk-islam/Turkiye-07-Bursa-Ulu-Camii-Maketi.pdf) · [Yapılış](maket/bursa-ulu-camii.html) |
+| Türkiye 8 | Topkapı Sarayı Bâbüsselâm ve Adalet Kulesi | ★★★★ | [PDF](turk-islam/Turkiye-08-Topkapi-Babusselam-Maketi.pdf) · [Yapılış](maket/topkapi-babusselam.html) |
 
 ## Takip Çizelgeleri ve Evraklar
 

@@ -68,5 +68,15 @@
   "yildiz": 4,
   "sayfa": 4,
   "aciklama": "Yıldırım Bayezid’in 20 kubbeli ulu camisi. Numaralı dairelere tek tek yerleştirilen 20 kubbe, iki minare."
+ },
+ {
+  "bolge": "Turkiye",
+  "no": 8,
+  "ad": "Topkapı Sarayı Bâbüsselâm ve Adalet Kulesi",
+  "slug": "topkapi-babusselam",
+  "pdf": "Turkiye-08-Topkapi-Babusselam-Maketi.pdf",
+  "yildiz": 4,
+  "sayfa": 4,
+  "aciklama": "Osmanlı’nın yönetim merkezi. İki sivri külahlı kuleli Bâbüsselâm (Orta Kapı), surlar, üç kubbeli Divan-ı Hümayun ve Adalet Kulesi."
  }
 ]
