@@ -176,3 +176,4 @@ Ramazan, bayramlar ve millî günler için pasif panolar ([ozelgun/](ozelgun/)).
 | Dünya 7 | Sokullu Mehmed Paşa Köprüsü | ★★★ | [PDF](turk-islam/Dunya-07-Sokullu-Mehmed-Pasa-Koprusu-Maketi.pdf) · [Yapılış](maket/sokullu-mehmed-pasa-koprusu.html) |
 | Dünya 8 | Kalyan Minaresi ve Camii | ★★★ | [PDF](turk-islam/Dunya-08-Kalyan-Minaresi-Maketi.pdf) · [Yapılış](maket/kalyan-minaresi.html) |
 | Dünya 9 | Kutub Minar | ★★★ | [PDF](turk-islam/Dunya-09-Kutub-Minar-Maketi.pdf) · [Yapılış](maket/kutub-minar.html) |
+| Dünya 10 | Gazi Hüsrev Bey Camii | ★★★ | [PDF](turk-islam/Dunya-10-Gazi-Husrev-Bey-Camii-Maketi.pdf) · [Yapılış](maket/gazi-husrev-bey-camii.html) |
