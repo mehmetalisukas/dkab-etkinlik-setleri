@@ -128,6 +128,14 @@ Ramazan, bayramlar ve millî günler için pasif panolar ([ozelgun/](ozelgun/)).
 | 18 Mart Çanakkale Zaferi | Çanakkale Geçilmez | [Bordo](ozelgun/Ozel-Gun-Panolari-18-Mart-Canakkale-Canakkale-Gecilmez-Bordo-Pano-170x85.pdf) · [Mavi](ozelgun/Ozel-Gun-Panolari-18-Mart-Canakkale-Canakkale-Gecilmez-Mavi-Pano-170x85.pdf) | [Bordo](ozelgun/Ozel-Gun-Panolari-18-Mart-Canakkale-Canakkale-Gecilmez-Bordo-Pano-120x60.pdf) · [Mavi](ozelgun/Ozel-Gun-Panolari-18-Mart-Canakkale-Canakkale-Gecilmez-Mavi-Pano-120x60.pdf) |
 | İstiklal Marşı ve Mehmet Akif | Kahraman Ordumuza | [Bordo](ozelgun/Ozel-Gun-Panolari-Istiklal-Marsi-ve-Mehmet-Akif-Kahraman-Ordumuza-Bordo-Pano-170x85.pdf) · [Mavi](ozelgun/Ozel-Gun-Panolari-Istiklal-Marsi-ve-Mehmet-Akif-Kahraman-Ordumuza-Mavi-Pano-170x85.pdf) | [Bordo](ozelgun/Ozel-Gun-Panolari-Istiklal-Marsi-ve-Mehmet-Akif-Kahraman-Ordumuza-Bordo-Pano-120x60.pdf) · [Mavi](ozelgun/Ozel-Gun-Panolari-Istiklal-Marsi-ve-Mehmet-Akif-Kahraman-Ordumuza-Mavi-Pano-120x60.pdf) |
 
+## Türk-İslam Eserleri Maket Serisi
+
+Ünitelerden bağımsız 3D maketler ([turk-islam/](turk-islam/)): önce Türkiye, sonra dünya.
+
+| Sıra | Eser | Zorluk | Dosyalar |
+|---|---|---|---|
+| Türkiye 1 | Süleymaniye Camii | ★★★★★ | [PDF](turk-islam/Turkiye-01-Suleymaniye-Camii-Maketi.pdf) · [Yapılış](maket/suleymaniye-camii.html) |
+
 ## Takip Çizelgeleri ve Evraklar
 
 [cizelge/](cizelge/) sayfasında 5 grupta 54 matbu çizelge ve evrak var. Her biri PDF (elle yazmak için) ve Word (bilgisayarda doldurmak için); puanlı sınıf listelerinin Excel'i de var.
