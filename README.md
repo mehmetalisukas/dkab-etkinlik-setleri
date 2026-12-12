@@ -116,3 +116,4 @@ Ramazan, bayramlar ve millî günler için pasif panolar ([ozelgun/](ozelgun/)).
 | Özel gün | Pano | 170×85 | 120×60 |
 |---|---|---|---|
 | Ramazan Ayı | Davul Çaldı, Ramazan Geldi | [Bordo](ozelgun/Ozel-Gun-Panolari-Ramazan-Ayi-Davul-Caldi-Ramazan-Geldi-Bordo-Pano-170x85.pdf) · [Mavi](ozelgun/Ozel-Gun-Panolari-Ramazan-Ayi-Davul-Caldi-Ramazan-Geldi-Mavi-Pano-170x85.pdf) | [Bordo](ozelgun/Ozel-Gun-Panolari-Ramazan-Ayi-Davul-Caldi-Ramazan-Geldi-Bordo-Pano-120x60.pdf) · [Mavi](ozelgun/Ozel-Gun-Panolari-Ramazan-Ayi-Davul-Caldi-Ramazan-Geldi-Mavi-Pano-120x60.pdf) |
+| Ramazan Bayramı | İyi Bayramlar | [Bordo](ozelgun/Ozel-Gun-Panolari-Ramazan-Bayrami-Iyi-Bayramlar-Bordo-Pano-170x85.pdf) · [Mavi](ozelgun/Ozel-Gun-Panolari-Ramazan-Bayrami-Iyi-Bayramlar-Mavi-Pano-170x85.pdf) | [Bordo](ozelgun/Ozel-Gun-Panolari-Ramazan-Bayrami-Iyi-Bayramlar-Bordo-Pano-120x60.pdf) · [Mavi](ozelgun/Ozel-Gun-Panolari-Ramazan-Bayrami-Iyi-Bayramlar-Mavi-Pano-120x60.pdf) |
