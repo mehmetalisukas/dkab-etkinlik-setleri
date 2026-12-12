@@ -104,3 +104,4 @@ Her kandil için ayrı pasif pano ([kandil/](kandil/)). Her pano 4 PDF: Bordo/Ma
 | Kandil | Pano | 170×85 | 120×60 |
 |---|---|---|---|
 | Mevlid Kandili | Hoş Geldin Ey Nebi | [Bordo](kandil/Kandil-Panolari-Mevlid-Kandili-Hos-Geldin-Ey-Nebi-Bordo-Pano-170x85.pdf) · [Mavi](kandil/Kandil-Panolari-Mevlid-Kandili-Hos-Geldin-Ey-Nebi-Mavi-Pano-170x85.pdf) | [Bordo](kandil/Kandil-Panolari-Mevlid-Kandili-Hos-Geldin-Ey-Nebi-Bordo-Pano-120x60.pdf) · [Mavi](kandil/Kandil-Panolari-Mevlid-Kandili-Hos-Geldin-Ey-Nebi-Mavi-Pano-120x60.pdf) |
+| Regaip Kandili | Üç Ayların Müjdesi | [Bordo](kandil/Kandil-Panolari-Regaip-Kandili-Uc-Aylarin-Mujdesi-Bordo-Pano-170x85.pdf) · [Mavi](kandil/Kandil-Panolari-Regaip-Kandili-Uc-Aylarin-Mujdesi-Mavi-Pano-170x85.pdf) | [Bordo](kandil/Kandil-Panolari-Regaip-Kandili-Uc-Aylarin-Mujdesi-Bordo-Pano-120x60.pdf) · [Mavi](kandil/Kandil-Panolari-Regaip-Kandili-Uc-Aylarin-Mujdesi-Mavi-Pano-120x60.pdf) |
