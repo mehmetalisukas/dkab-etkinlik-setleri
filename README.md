@@ -155,16 +155,3 @@ Ramazan, bayramlar ve millî günler için pasif panolar ([ozelgun/](ozelgun/)).
 | Türkiye 7 | Bursa Ulu Camii | ★★★★ | [PDF](turk-islam/Turkiye-07-Bursa-Ulu-Camii-Maketi.pdf) · [Yapılış](maket/bursa-ulu-camii.html) |
 | Türkiye 8 | Topkapı Sarayı Bâbüsselâm ve Adalet Kulesi | ★★★★ | [PDF](turk-islam/Turkiye-08-Topkapi-Babusselam-Maketi.pdf) · [Yapılış](maket/topkapi-babusselam.html) |
 | Türkiye 9 | Sultanhanı Kervansarayı | ★★★ | [PDF](turk-islam/Turkiye-09-Sultanhani-Kervansarayi-Maketi.pdf) · [Yapılış](maket/sultanhani-kervansarayi.html) |
-
-## Takip Çizelgeleri ve Evraklar
-
-[cizelge/](cizelge/) sayfasında 5 grupta 54 matbu çizelge ve evrak var. Her biri PDF (elle yazmak için) ve Word (bilgisayarda doldurmak için); puanlı sınıf listelerinin Excel'i de var.
-
-| Grup | İçerik |
-|---|---|
-| 01 Kur'an-ı Kerim ve Ezber Takibi | Ezber, yüzünden okuma, tecvit (5-8. sınıf), Elif-Ba, dinleme defteri, ezber ve hatim kartları |
-| 02 Ders İçi Takip ve Değerlendirme | Katılım, derse hazırlık, ölçekler, performans/proje, not çizelgesi, soru analizi, kazanım, değer gözlemi |
-| 03 Ödev, Kitap ve Okuma | Ödev takibi ve ölçeği, kitap okuma, okuma günlüğü, kitap tanıtım, kitap teslim, defter kontrolü, kitaplık |
-| 04 DKAB Öğretmeni Planlama ve Evrak | Ders programı, şube listesi, yıllık plan takibi, sınav takvimi, zümre, görüşme formları, belirli günler, kurs yoklama, nöbet, izin dilekçesi |
-| 05 Sınıf Rehber Öğretmeni Dosyası | Öğrenci tanıma, veli iletişim, oturma planı, devamsızlık, rehberlik etkinlikleri, veli toplantısı, başkan seçimi, yönlendirme, ev ziyareti, dönem raporu |
-
