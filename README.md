@@ -101,6 +101,18 @@ Maarif Modeli Erdem-Değer-Eylem çerçevesindeki 20 değer için pasif sınıf 
 | Vatanseverlik | Al Sancak | [Bordo](degerler/Degerler-Egitimi-Vatanseverlik-Al-Sancak-Bordo-Pano-170x85.pdf) · [Mavi](degerler/Degerler-Egitimi-Vatanseverlik-Al-Sancak-Mavi-Pano-170x85.pdf) | [Bordo](degerler/Degerler-Egitimi-Vatanseverlik-Al-Sancak-Bordo-Pano-120x60.pdf) · [Mavi](degerler/Degerler-Egitimi-Vatanseverlik-Al-Sancak-Mavi-Pano-120x60.pdf) |
 | Yardımseverlik | Askıda Ekmek | [Bordo](degerler/Degerler-Egitimi-Yardimseverlik-Askida-Ekmek-Bordo-Pano-170x85.pdf) · [Mavi](degerler/Degerler-Egitimi-Yardimseverlik-Askida-Ekmek-Mavi-Pano-170x85.pdf) | [Bordo](degerler/Degerler-Egitimi-Yardimseverlik-Askida-Ekmek-Bordo-Pano-120x60.pdf) · [Mavi](degerler/Degerler-Egitimi-Yardimseverlik-Askida-Ekmek-Mavi-Pano-120x60.pdf) |
 
+## Değerler Eğitimi Hikâyeleri
+
+Akıllı tahta için sesli (kadın/erkek), sayfa çevirmeli, internetsiz açılan tek dosyalık HTML ders hikâyeleri. Sayfa: [hikaye/](https://mehmetalisukas.github.io/dkab-etkinlik-setleri/hikaye/)
+
+| Değer | Sınıf | Hikâye | Kazanım |
+|---|---|---|---|
+| 01 Adalet | 4 | [Hüsnü Dede’nin Terazisi](hikaye/01-adalet-4.html) | DKAB.4.4.1 |
+| 01 Adalet | 5 | [Lale Tarhı ve Koyun Sürüsü](hikaye/01-adalet-5.html) | DKAB.5.4.2 |
+| 01 Adalet | 6 | [Erdemliler Kulübü](hikaye/01-adalet-6.html) | DKAB.6.4.3 |
+| 01 Adalet | 7 | [Hakemin Düdüğü](hikaye/01-adalet-7.html) | DKAB.7.4.3 |
+| 01 Adalet | 8 | [Meclisin Kararı](hikaye/01-adalet-8.html) | 8. sınıf 4. ünite |
+
 ## Kandil Panoları
 
 Her kandil için ayrı pasif pano ([kandil/](kandil/)). Her pano 4 PDF: Bordo/Mavi × 170×85/120×60 cm.
