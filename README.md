@@ -96,3 +96,11 @@ Maarif Modeli Erdem-Değer-Eylem çerçevesindeki 20 değer için pasif sınıf 
 | Temizlik | Pırıl Pırıl Hamam | [Bordo](degerler/Degerler-Egitimi-Temizlik-Piril-Piril-Hamam-Bordo-Pano-170x85.pdf) · [Mavi](degerler/Degerler-Egitimi-Temizlik-Piril-Piril-Hamam-Mavi-Pano-170x85.pdf) | [Bordo](degerler/Degerler-Egitimi-Temizlik-Piril-Piril-Hamam-Bordo-Pano-120x60.pdf) · [Mavi](degerler/Degerler-Egitimi-Temizlik-Piril-Piril-Hamam-Mavi-Pano-120x60.pdf) |
 | Vatanseverlik | Al Sancak | [Bordo](degerler/Degerler-Egitimi-Vatanseverlik-Al-Sancak-Bordo-Pano-170x85.pdf) · [Mavi](degerler/Degerler-Egitimi-Vatanseverlik-Al-Sancak-Mavi-Pano-170x85.pdf) | [Bordo](degerler/Degerler-Egitimi-Vatanseverlik-Al-Sancak-Bordo-Pano-120x60.pdf) · [Mavi](degerler/Degerler-Egitimi-Vatanseverlik-Al-Sancak-Mavi-Pano-120x60.pdf) |
 | Yardımseverlik | Askıda Ekmek | [Bordo](degerler/Degerler-Egitimi-Yardimseverlik-Askida-Ekmek-Bordo-Pano-170x85.pdf) · [Mavi](degerler/Degerler-Egitimi-Yardimseverlik-Askida-Ekmek-Mavi-Pano-170x85.pdf) | [Bordo](degerler/Degerler-Egitimi-Yardimseverlik-Askida-Ekmek-Bordo-Pano-120x60.pdf) · [Mavi](degerler/Degerler-Egitimi-Yardimseverlik-Askida-Ekmek-Mavi-Pano-120x60.pdf) |
+
+## Kandil Panoları
+
+Her kandil için ayrı pasif pano ([kandil/](kandil/)). Her pano 4 PDF: Bordo/Mavi × 170×85/120×60 cm.
+
+| Kandil | Pano | 170×85 | 120×60 |
+|---|---|---|---|
+| Mevlid Kandili | Hoş Geldin Ey Nebi | [Bordo](kandil/Kandil-Panolari-Mevlid-Kandili-Hos-Geldin-Ey-Nebi-Bordo-Pano-170x85.pdf) · [Mavi](kandil/Kandil-Panolari-Mevlid-Kandili-Hos-Geldin-Ey-Nebi-Mavi-Pano-170x85.pdf) | [Bordo](kandil/Kandil-Panolari-Mevlid-Kandili-Hos-Geldin-Ey-Nebi-Bordo-Pano-120x60.pdf) · [Mavi](kandil/Kandil-Panolari-Mevlid-Kandili-Hos-Geldin-Ey-Nebi-Mavi-Pano-120x60.pdf) |
