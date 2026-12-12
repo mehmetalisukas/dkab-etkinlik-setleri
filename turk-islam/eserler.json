@@ -308,5 +308,15 @@
   "yildiz": 4,
   "sayfa": 5,
   "aciklama": "Kahire Kalesi’nde büyük kubbe, dört yarım kubbe, kalem minareler ve saat kuleli avlusuyla kaymaktaşı cami."
+ },
+ {
+  "bolge": "Dunya",
+  "no": 12,
+  "ad": "Gül Baba Türbesi",
+  "slug": "gul-baba-turbesi",
+  "pdf": "Dunya-12-Gul-Baba-Turbesi-Maketi.pdf",
+  "yildiz": 2,
+  "sayfa": 3,
+  "aciklama": "Gül Tepesi’ndeki gül bahçeli terasta sekizgen kurşun kubbeli Osmanlı türbesi."
  }
 ]

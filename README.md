@@ -178,3 +178,4 @@ Ramazan, bayramlar ve millî günler için pasif panolar ([ozelgun/](ozelgun/)).
 | Dünya 9 | Kutub Minar | ★★★ | [PDF](turk-islam/Dunya-09-Kutub-Minar-Maketi.pdf) · [Yapılış](maket/kutub-minar.html) |
 | Dünya 10 | Gazi Hüsrev Bey Camii | ★★★ | [PDF](turk-islam/Dunya-10-Gazi-Husrev-Bey-Camii-Maketi.pdf) · [Yapılış](maket/gazi-husrev-bey-camii.html) |
 | Dünya 11 | Mehmed Ali Paşa Camii | ★★★★ | [PDF](turk-islam/Dunya-11-Mehmed-Ali-Pasa-Camii-Maketi.pdf) · [Yapılış](maket/mehmed-ali-pasa-camii.html) |
+| Dünya 12 | Gül Baba Türbesi | ★★ | [PDF](turk-islam/Dunya-12-Gul-Baba-Turbesi-Maketi.pdf) · [Yapılış](maket/gul-baba-turbesi.html) |
