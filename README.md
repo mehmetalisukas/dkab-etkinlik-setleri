@@ -108,3 +108,11 @@ Her kandil için ayrı pasif pano ([kandil/](kandil/)). Her pano 4 PDF: Bordo/Ma
 | Miraç Kandili | Göğe Yükseliş | [Bordo](kandil/Kandil-Panolari-Mirac-Kandili-Goge-Yukselis-Bordo-Pano-170x85.pdf) · [Mavi](kandil/Kandil-Panolari-Mirac-Kandili-Goge-Yukselis-Mavi-Pano-170x85.pdf) | [Bordo](kandil/Kandil-Panolari-Mirac-Kandili-Goge-Yukselis-Bordo-Pano-120x60.pdf) · [Mavi](kandil/Kandil-Panolari-Mirac-Kandili-Goge-Yukselis-Mavi-Pano-120x60.pdf) |
 | Berat Kandili | Affın Müjdesi | [Bordo](kandil/Kandil-Panolari-Berat-Kandili-Affin-Mujdesi-Bordo-Pano-170x85.pdf) · [Mavi](kandil/Kandil-Panolari-Berat-Kandili-Affin-Mujdesi-Mavi-Pano-170x85.pdf) | [Bordo](kandil/Kandil-Panolari-Berat-Kandili-Affin-Mujdesi-Bordo-Pano-120x60.pdf) · [Mavi](kandil/Kandil-Panolari-Berat-Kandili-Affin-Mujdesi-Mavi-Pano-120x60.pdf) |
 | Kadir Gecesi | Bin Aydan Hayırlı | [Bordo](kandil/Kandil-Panolari-Kadir-Gecesi-Bin-Aydan-Hayirli-Bordo-Pano-170x85.pdf) · [Mavi](kandil/Kandil-Panolari-Kadir-Gecesi-Bin-Aydan-Hayirli-Mavi-Pano-170x85.pdf) | [Bordo](kandil/Kandil-Panolari-Kadir-Gecesi-Bin-Aydan-Hayirli-Bordo-Pano-120x60.pdf) · [Mavi](kandil/Kandil-Panolari-Kadir-Gecesi-Bin-Aydan-Hayirli-Mavi-Pano-120x60.pdf) |
+
+## Özel Gün Panoları
+
+Ramazan, bayramlar ve millî günler için pasif panolar ([ozelgun/](ozelgun/)). Her pano 4 PDF: Bordo/Mavi × 170×85/120×60 cm. Tarihler her yıl Diyanet takvimine göre güncellenir.
+
+| Özel gün | Pano | 170×85 | 120×60 |
+|---|---|---|---|
+| Ramazan Ayı | Davul Çaldı, Ramazan Geldi | [Bordo](ozelgun/Ozel-Gun-Panolari-Ramazan-Ayi-Davul-Caldi-Ramazan-Geldi-Bordo-Pano-170x85.pdf) · [Mavi](ozelgun/Ozel-Gun-Panolari-Ramazan-Ayi-Davul-Caldi-Ramazan-Geldi-Mavi-Pano-170x85.pdf) | [Bordo](ozelgun/Ozel-Gun-Panolari-Ramazan-Ayi-Davul-Caldi-Ramazan-Geldi-Bordo-Pano-120x60.pdf) · [Mavi](ozelgun/Ozel-Gun-Panolari-Ramazan-Ayi-Davul-Caldi-Ramazan-Geldi-Mavi-Pano-120x60.pdf) |
