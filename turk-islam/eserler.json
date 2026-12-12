@@ -298,5 +298,15 @@
   "yildiz": 3,
   "sayfa": 3,
   "aciklama": "Büyük kubbe, beş kubbeli son cemaat yeri, minare, şadırvan, türbe ve alaturka saat kulesi."
+ },
+ {
+  "bolge": "Dunya",
+  "no": 11,
+  "ad": "Mehmed Ali Paşa Camii",
+  "slug": "mehmed-ali-pasa-camii",
+  "pdf": "Dunya-11-Mehmed-Ali-Pasa-Camii-Maketi.pdf",
+  "yildiz": 4,
+  "sayfa": 5,
+  "aciklama": "Kahire Kalesi’nde büyük kubbe, dört yarım kubbe, kalem minareler ve saat kuleli avlusuyla kaymaktaşı cami."
  }
 ]

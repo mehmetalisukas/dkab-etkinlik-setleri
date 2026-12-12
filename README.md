@@ -177,3 +177,4 @@ Ramazan, bayramlar ve millî günler için pasif panolar ([ozelgun/](ozelgun/)).
 | Dünya 8 | Kalyan Minaresi ve Camii | ★★★ | [PDF](turk-islam/Dunya-08-Kalyan-Minaresi-Maketi.pdf) · [Yapılış](maket/kalyan-minaresi.html) |
 | Dünya 9 | Kutub Minar | ★★★ | [PDF](turk-islam/Dunya-09-Kutub-Minar-Maketi.pdf) · [Yapılış](maket/kutub-minar.html) |
 | Dünya 10 | Gazi Hüsrev Bey Camii | ★★★ | [PDF](turk-islam/Dunya-10-Gazi-Husrev-Bey-Camii-Maketi.pdf) · [Yapılış](maket/gazi-husrev-bey-camii.html) |
+| Dünya 11 | Mehmed Ali Paşa Camii | ★★★★ | [PDF](turk-islam/Dunya-11-Mehmed-Ali-Pasa-Camii-Maketi.pdf) · [Yapılış](maket/mehmed-ali-pasa-camii.html) |
