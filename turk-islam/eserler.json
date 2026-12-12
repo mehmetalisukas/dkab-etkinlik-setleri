@@ -18,5 +18,15 @@
   "yildiz": 5,
   "sayfa": 6,
   "aciklama": "Mimar Sinan’ın ustalık eseri. Sekiz ayağa oturan dev kubbe, sekizgen kasnak ve sekiz ağırlık kulesi, üçer şerefeli dört minare, revaklı avlu ve şadırvan."
+ },
+ {
+  "bolge": "Turkiye",
+  "no": 3,
+  "ad": "Sultanahmet Camii",
+  "slug": "sultanahmet-camii",
+  "pdf": "Turkiye-03-Sultanahmet-Camii-Maketi.pdf",
+  "yildiz": 5,
+  "sayfa": 7,
+  "aciklama": "Altı minareli Mavi Cami. Dört yarım kubbeyle desteklenen ana kubbe, dört ağırlık kulesi, 16 şerefeli altı minare, büyük revaklı avlu ve altıgen şadırvan."
  }
 ]
