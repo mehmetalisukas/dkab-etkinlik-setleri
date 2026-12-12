@@ -135,7 +135,7 @@ const SR={4:'#0e8a8f',5:'#2f7a57',6:'#d06a17',7:'#b4235f',8:'#2f4cb8'};
 const BUL={};PANOLAR.forEach(function(p){BUL[p.sinif+'-'+p.unite]=p;});
 const L=document.getElementById('list'),BC=document.getElementById('bc');
 function hazir(s){return PANOLAR.filter(function(p){return p.sinif==s}).length;}
-function crumbs(parts){var up=parts.length>1?parts[parts.length-2][1]:'../';if(up==='#')up='#';BC.innerHTML='<a class="gb" href="'+up+'">← Geri</a><a href="../">⌂ Ana sayfa</a>'+parts.map(function(x,i){return '<span class="s">›</span>'+(i<parts.length-1?'<a href="'+x[1]+'">'+x[0]+'</a>':'<b>'+x[0]+'</b>');}).join('');}
+function crumbs(parts){var up=parts.length>1?parts[parts.length-2][1]:'../';if(up==='#')up='#';BC.innerHTML='<a class="gb" href="'+up+'">← Geri</a><a href="https://mehmetalisukas.github.io/dkab/">⌂ Ana sayfa</a><span class="s">›</span><a href="../">Panolar ve Etkinlikler</a>'+parts.map(function(x,i){return '<span class="s">›</span>'+(i<parts.length-1?'<a href="'+x[1]+'">'+x[0]+'</a>':'<b>'+x[0]+'</b>');}).join('');}
 function detay(p){
  var d=document.createElement('div');d.className='pc';d.style.setProperty('--c',p.renk);
  function btn(v,s,lab){return '<a href="'+p.onek+'-'+v+'-Pano-'+s+'.pdf" download>⬇ '+lab+'<small>'+p.sayfa[s]+' sayfa · PDF</small></a>';}

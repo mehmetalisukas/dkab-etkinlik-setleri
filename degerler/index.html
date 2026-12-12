@@ -126,12 +126,12 @@ function lt(c){return c+'1f';}
 function route(){
  var k=location.hash.slice(1),v=DEGERLER.filter(function(x){return x.k===k})[0];
  L.innerHTML='';window.scrollTo(0,0);
- if(!v){BC.style.setProperty('--c','#1f2a44');BC.innerHTML='<a class="gb" href="../">← Geri</a><a href="../">⌂ Ana sayfa</a><span class="s">›</span><b>Değerler Eğitimi</b>';
+ if(!v){BC.style.setProperty('--c','#1f2a44');BC.innerHTML='<a class="gb" href="../">← Geri</a><a href="https://mehmetalisukas.github.io/dkab/">⌂ Ana sayfa</a><span class="s">›</span><a href="../">Panolar ve Etkinlikler</a><span class="s">›</span><b>Değerler Eğitimi</b>';
   var g=document.createElement('div');g.className='gr';
   DEGERLER.forEach(function(d){var n=(d.p||[]).length+d.e.length+(d.dp?1:0),a=document.createElement('a');a.className='gc vc';a.href='#'+d.k;a.style.setProperty('--c',d.c);a.style.setProperty('--l',lt(d.c));
    a.innerHTML='<div class="ic">'+d.ic+'</div><h4>'+d.ad+'</h4><div class="vk">'+(d.dp?'✅ Pano hazır · ':'')+(n?n+' materyal':'Hazırlanıyor')+'</div><span class="go">Aç →</span>';g.appendChild(a);});
   L.appendChild(g);return;}
- BC.style.setProperty('--c',v.c);BC.innerHTML='<a class="gb" href="#">← Geri</a><a href="../">⌂ Ana sayfa</a><span class="s">›</span><a href="#">Değerler Eğitimi</a><span class="s">›</span><b>'+v.ad+'</b>';
+ BC.style.setProperty('--c',v.c);BC.innerHTML='<a class="gb" href="#">← Geri</a><a href="https://mehmetalisukas.github.io/dkab/">⌂ Ana sayfa</a><span class="s">›</span><a href="../">Panolar ve Etkinlikler</a><span class="s">›</span><a href="#">Değerler Eğitimi</a><span class="s">›</span><b>'+v.ad+'</b>';
  var d=document.createElement('div');d.className='vd';d.style.setProperty('--c',v.c);d.style.setProperty('--l',lt(v.c));
  var h='<div class="ic">'+v.ic+'</div><h3>'+v.ad+'</h3><p class="tn">'+v.t+'</p>';
  if(v.dp){var dp=v.dp;function btn(c,z,lab){return '<a href="'+dp.onek+'-'+c+'-Pano-'+z+'.pdf" download>⬇ '+lab+'<small>'+dp.sayfa[z]+' sayfa · PDF</small></a>';}
