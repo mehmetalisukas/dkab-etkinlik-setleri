@@ -149,6 +149,7 @@ Ramazan, bayramlar ve millî günler için pasif panolar ([ozelgun/](ozelgun/)).
 | Türkiye 1 | Süleymaniye Camii | ★★★★★ | [PDF](turk-islam/Turkiye-01-Suleymaniye-Camii-Maketi.pdf) · [Yapılış](maket/suleymaniye-camii.html) |
 | Türkiye 2 | Selimiye Camii | ★★★★★ | [PDF](turk-islam/Turkiye-02-Selimiye-Camii-Edirne-Maketi.pdf) · [Yapılış](maket/selimiye-camii-edirne.html) |
 | Türkiye 3 | Sultanahmet Camii | ★★★★★ | [PDF](turk-islam/Turkiye-03-Sultanahmet-Camii-Maketi.pdf) · [Yapılış](maket/sultanahmet-camii.html) |
+| Türkiye 4 | Ayasofya-i Kebir Camii | ★★★★ | [PDF](turk-islam/Turkiye-04-Ayasofya-I-Kebir-Camii-Maketi.pdf) · [Yapılış](maket/ayasofya-i-kebir-camii.html) |
 
 ## Takip Çizelgeleri ve Evraklar
 
