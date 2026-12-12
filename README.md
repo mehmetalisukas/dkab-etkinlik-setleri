@@ -166,3 +166,4 @@ Ramazan, bayramlar ve millî günler için pasif panolar ([ozelgun/](ozelgun/)).
 | Türkiye 17 | III. Ahmed Çeşmesi | ★★★ | [PDF](turk-islam/Turkiye-17-Ucuncu-Ahmed-Cesmesi-Maketi.pdf) · [Yapılış](maket/ucuncu-ahmed-cesmesi.html) |
 | Türkiye 18 | İshak Paşa Sarayı | ★★★★ | [PDF](turk-islam/Turkiye-18-Ishak-Pasa-Sarayi-Maketi.pdf) · [Yapılış](maket/ishak-pasa-sarayi.html) |
 | Türkiye 19 | Zeynel Bey Türbesi | ★★★ | [PDF](turk-islam/Turkiye-19-Zeynel-Bey-Turbesi-Maketi.pdf) · [Yapılış](maket/zeynel-bey-turbesi.html) |
+| Türkiye 20 | Hacı Bayram-ı Veli Camii ve Türbesi | ★★★ | [PDF](turk-islam/Turkiye-20-Haci-Bayram-Veli-Camii-Maketi.pdf) · [Yapılış](maket/haci-bayram-veli-camii.html) |
