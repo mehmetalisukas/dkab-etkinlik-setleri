@@ -140,7 +140,10 @@ const PANOLAR = [
   aciklama:"Ortada dinlerin doğduğu toprakları gösteren dünya atlası (Kâfirûn 6), solda vahye dayanan dinler posta pulu kartlarında, sağda Hint ve Çin kökenli dinler bavul etiketlerinde, altta ortak yönler ve Hucurât 13 biletleri. Hiçbir dinin sembolü yok."},
  {sinif:8, unite:5, ad:"Kur’an-ı Kerim ve Özellikleri", baslik:"Kur’an Bahçesi", renk:"#1D6A7A",
   onek:"8-Sinif-Kuran-i-Kerim-ve-Ozellikleri-Kuran-Bahcesi", gorsel:"8-5", sayfa:{"170x85":29,"120x60":19},
-  aciklama:"Ortada lale levha: Sayılarla Kur'an (114 sure, 6236 ayet, 30 cüz, 604 sayfa), Hicr 9, meal ve tefsir. İki yanda ayraç kartlarında ana konular, koltuk kartlarında temel özellikler ve Biliyor muydun? bilgileri."}
+  aciklama:"Ortada lale levha: Sayılarla Kur'an (114 sure, 6236 ayet, 30 cüz, 604 sayfa), Hicr 9, meal ve tefsir. İki yanda ayraç kartlarında ana konular, koltuk kartlarında temel özellikler ve Biliyor muydun? bilgileri."},
+ {sinif:7, unite:2, ad:"Hac, Umre ve Kurban", baslik:"Kurban İbadeti", renk:"#C8783A",
+  onek:"7-Sinif-Hac-Umre-ve-Kurban-Kurban-Ibadeti", gorsel:"7-2b", sayfa:{"170x85":29,"120x60":18},
+  aciklama:"Ünitenin ikinci panosu. Ortada bakır sini (kurb: yakınlık, etin üç payı, Kevser 2); sahan kartlarında kurban nedir, kimler keser, ne zaman, hangi hayvanlar, eti ve derisi, Hz. İbrâhim’in teslimiyeti (Sâffât 107); nar kartlarında kurban çeşitleri."}
 ];
 const DKAB = {
   4:["Günlük Hayattaki Dinî İfadeler","İslam’ı Tanıyalım","Güzel Ahlak","Hz. Muhammed’i Tanıyalım","Din ve Temizlik"],
@@ -150,7 +153,7 @@ const DKAB = {
   8:["Kader İnancı","Zekât ve Sadaka","Din ve Hayat","Hz. Muhammed’in Örnekliği","Kur’an-ı Kerim ve Özellikleri"]
 };
 const SR={4:'#0e8a8f',5:'#2f7a57',6:'#d06a17',7:'#b4235f',8:'#2f4cb8'};
-const BUL={};PANOLAR.forEach(function(p){BUL[p.sinif+'-'+p.unite]=p;});
+const BUL={},ALL={};PANOLAR.forEach(function(p){var k=p.sinif+'-'+p.unite;if(!BUL[k])BUL[k]=p;(ALL[k]=ALL[k]||[]).push(p);});
 const L=document.getElementById('list'),BC=document.getElementById('bc');
 function hazir(s){return PANOLAR.filter(function(p){return p.sinif==s}).length;}
 function crumbs(parts){var up=parts.length>1?parts[parts.length-2][1]:'../';if(up==='#')up='#';BC.innerHTML='<a class="gb" href="'+up+'">← Geri</a><a href="https://mehmetalisukas.github.io/dkab/">⌂ Ana sayfa</a><span class="s">›</span><a href="../">Panolar ve Etkinlikler</a>'+parts.map(function(x,i){return '<span class="s">›</span>'+(i<parts.length-1?'<a href="'+x[1]+'">'+x[0]+'</a>':'<b>'+x[0]+'</b>');}).join('');}
@@ -179,11 +182,11 @@ function route(){
   var g=document.createElement('div');g.className='gr';
   DKAB[s].forEach(function(ad,i){var p=BUL[s+'-'+(i+1)],a=document.createElement(p?'a':'div');a.className='gc uc'+(p?'':' yk');a.style.setProperty('--c',p?p.renk:SR[s]);
    if(p)a.href='#'+s+'-'+(i+1);
-   a.innerHTML='<div class="no">'+(i+1)+'</div><div class="vk">'+(i+1)+'. Ünite</div><h4>'+ad+'</h4>'+(p?'<img alt="" src="onizleme/'+p.gorsel+'-bordo.jpg" loading="lazy"><div class="vk">Pano: <b>'+p.baslik+'</b></div><span class="go">Panoyu Aç →</span>':'<div class="ph">Hazırlanıyor</div>');
+   a.innerHTML='<div class="no">'+(i+1)+'</div><div class="vk">'+(i+1)+'. Ünite</div><h4>'+ad+'</h4>'+(p?'<img alt="" src="onizleme/'+p.gorsel+'-bordo.jpg" loading="lazy"><div class="vk">Pano: <b>'+ALL[s+'-'+(i+1)].map(function(q){return q.baslik}).join(' + ')+'</b></div><span class="go">Panoyu Aç →</span>':'<div class="ph">Hazırlanıyor</div>');
    g.appendChild(a);});
   L.appendChild(g);return;}
  var p=BUL[s+'-'+u];
  crumbs([['Sınıf Panoları','#'],[s+'. Sınıf','#'+s],[u+'. Ünite','#'+s+'-'+u]]);
- if(p)L.appendChild(detay(p));else L.innerHTML='<p class="hz">Bu ünitenin panosu hazırlanıyor.</p>';}
+ if(p)ALL[s+'-'+u].forEach(function(q){L.appendChild(detay(q));});else L.innerHTML='<p class="hz">Bu ünitenin panosu hazırlanıyor.</p>';}
 window.addEventListener('hashchange',route);route();
 </script></body></html>
