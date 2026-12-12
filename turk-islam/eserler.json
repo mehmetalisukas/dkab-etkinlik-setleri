@@ -138,5 +138,15 @@
   "yildiz": 2,
   "sayfa": 3,
   "aciklama": "Çelebi Mehmed’in türbesi. Turkuaz çinilerle kaplı sekizgen gövde, iki sıra pencere, kubbe ve taş seki."
+ },
+ {
+  "bolge": "Turkiye",
+  "no": 15,
+  "ad": "Rumeli Hisarı",
+  "slug": "rumeli-hisari",
+  "pdf": "Turkiye-15-Rumeli-Hisari-Maketi.pdf",
+  "yildiz": 4,
+  "sayfa": 4,
+  "aciklama": "İstanbul’un fethine hazırlık. Saruca Paşa, Halil Paşa ve Zağanos Paşa kuleleri, küçük burçlar ve mazgallı surlar; önünde İstanbul Boğazı."
  }
 ]
