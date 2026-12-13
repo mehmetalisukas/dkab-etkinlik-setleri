@@ -32,7 +32,7 @@ function sheet(d){
   sh.addEventListener('click',function(e){if(e.target===sh||e.target.classList.contains('x'))sh.classList.remove('on');});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')sh.classList.remove('on');});}
  sh.querySelector('h5').textContent=d.title;sh.querySelector('p').textContent=d.url;
- sh.querySelector('.wa').href='https://wa.me/?text='+encodeURIComponent(d.text+'\n'+d.url);
+ sh.querySelector('.wa').href='https://wa.me/?text='+encodeURIComponent(d.url);
  var cp=sh.querySelector('.cp');cp.innerHTML='🔗 Bağlantıyı kopyala';
  cp.onclick=function(){function ok(){cp.textContent='✓ Kopyalandı';}
   if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(d.url).then(ok,function(){prompt('Bağlantı:',d.url);});
@@ -40,13 +40,12 @@ function sheet(d){
  sh.classList.add('on');}
 
 function share(d){
- if(navigator.share){navigator.share({title:d.title,text:d.text,url:d.url}).catch(function(e){if(e&&e.name!=='AbortError')sheet(d);});}
+ if(navigator.share){navigator.share({url:d.url}).catch(function(e){if(e&&e.name!=='AbortError')sheet(d);});}
  else sheet(d);}
 
 function btn(get,cls){var b=document.createElement('button');b.type='button';b.className='pyl'+(cls?' '+cls:'');b.innerHTML=IC+'<span>Paylaş</span>';
  b.setAttribute('aria-label','Bu materyali paylaş');
- b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var d=get();
-  d.text=SEC+' '+d.title+(d.sub?' · '+d.sub:'')+'\nDKAB Materyalleri · Mehmet Ali Sukas';share(d);});
+ b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();share(get());});
  return b;}
 function row(b){var r=document.createElement('div');r.className='pyr';r.appendChild(b);return r;}
 function after(el,node){el.parentNode.insertBefore(node,el.nextSibling);}
