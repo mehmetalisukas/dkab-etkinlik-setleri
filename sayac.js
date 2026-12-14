@@ -1,28 +1,53 @@
-/* İndirme sayacı: her PDF/ZIP indirme bağlantısının yanında "X indirme" gösterir, tıklanınca sayacı bir artırır.
-   Sayaç servisi: abacus.jasoncameron.dev (ücretsiz, hesapsız). Servis yanıt vermezse sayfa normal çalışır, sayı görünmez. */
+/* İndirme ve açılma sayacı (sürüm 2)
+   Sitedeki her dosya bağlantısının (PDF, ZIP, Word, Excel, PowerPoint ve "download" işaretli HTML) yanında
+   kendi sayısını gösterir: "N indirme" / "N açılma". Tıklanınca o dosyanın sayacı bir artar.
+   - Aynı dosyanın hem "Aç" hem "İndir" düğmesi varsa ikisi ayrı sayılır (açılma ayrı, indirme ayrı).
+   - Yalnız resimden oluşan bağlantılar sayılır ama yazı eklenmez.
+   - Başka sitelere giden bağlantılara dokunulmaz.
+   - Bağlantıya data-sayac="ac" | "indir" | "yok" yazılarak davranış elle seçilebilir.
+   - Sayılar yalnız ekranda görünen düğmeler için ve sırayla istenir (servis sınırı: 10 sn'de 30 istek).
+   Sayaç servisi: abacus.jasoncameron.dev (ücretsiz, hesapsız). Servis yanıt vermezse sayfa normal çalışır, sayı görünmez.
+   Diğer siteler (Ders Özetleri, Çizelgeler, Oyun Atölyesi) bu dosyayı /dkab-etkinlik-setleri/sayac.js adresinden yükler. */
 (function(){
+if(window.__sayac2)return;window.__sayac2=1;
 var NS='mehmetalisukas-dkab',API='https://abacus.jasoncameron.dev/';
+var EXT=/\.(pdf|zip|docx?|xlsx?|pptx?)$/i;
 function fnv(s){var h=0x811c9dc5;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,0x01000193)>>>0;}return ('0000000'+h.toString(16)).slice(-8);}
-function key(href){var f=decodeURIComponent(href.split('#')[0].split('?')[0]).split('/').pop().replace(/\.(pdf|zip)$/i,'');
+function dosya(u){return decodeURIComponent(u.pathname).split('/').pop();}
+function key(f){f=f.replace(/\.(pdf|zip)$/i,'');
  var a=f.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ı/g,'i').replace(/İ/g,'I').replace(/[^A-Za-z0-9_.-]+/g,'-').replace(/-+/g,'-').replace(/^-|-$/g,'');
  return (a.slice(0,40)+'-'+fnv(f)).replace(/^[-.]+/,'');}
-var cache={},waits={},q=[],busy=false;
+function url(a){try{return new URL(a.getAttribute('href'),location.href);}catch(_){return null;}}
+function tur(a){var o=a.getAttribute('data-sayac');if(o)return o;
+ var u=url(a);if(!u||u.host!==location.host)return 'yok';var f=dosya(u),dl=a.hasAttribute('download');
+ if(!EXT.test(f)&&!(/\.html?$/i.test(f)&&(dl||ikiz(a,u))))return 'yok';
+ if(dl)return 'indir';
+ return ikiz(a,u)?'ac':'tek';}
+function ikiz(a,u){var h=u.href.split('#')[0],L=document.querySelectorAll('a[download]');
+ for(var i=0;i<L.length;i++){if(L[i]!==a){var v=url(L[i]);if(v&&v.href.split('#')[0]===h)return true;}}return false;}
+var LS='sayac2:',TTL=5*60*1000;
+function oku(k){try{var j=JSON.parse(sessionStorage.getItem(LS+k));if(j&&Date.now()-j.t<TTL)return j.v;}catch(_){}return null;}
+function yaz(k,v){try{sessionStorage.setItem(LS+k,JSON.stringify({v:v,t:Date.now()}));}catch(_){}}
+var cache={},waits={},q=[],asked={},busy=false;
 function pump(){if(busy||!q.length)return;busy=true;var k=q.shift();
  fetch(API+'get/'+NS+'/'+k).then(function(r){return r.status==404?{value:0}:(r.ok?r.json():null);})
- .then(function(j){if(j)set(k,j.value);}).catch(function(){}).then(function(){setTimeout(function(){busy=false;pump();},400);});}
-function set(k,v){cache[k]=v;(waits[k]||[]).forEach(function(el){el.textContent=lab(v);el.style.display='';});}
-function lab(v){return v>0?(v.toLocaleString('tr-TR')+' indirme'):'Henüz indirilmedi';}
-function deco(a){if(a.dataset.sy)return;var h=a.getAttribute('href')||'';if(!/\.(pdf|zip)(\?|#|$)/i.test(h))return;
- a.dataset.sy=1;var k=key(a.href);a.dataset.syk=k;
- var par=a.parentElement;if(par&&par.querySelector('a[data-syl="'+k+'"]'))return;a.dataset.syl=k;
- var el=document.createElement('span');el.className='sy';el.style.display='none';
+ .then(function(j){if(j){yaz(k,j.value);set(k,j.value);}}).catch(function(){}).then(function(){setTimeout(function(){busy=false;pump();},400);});}
+function iste(k){if(asked[k])return;asked[k]=1;var c=oku(k);if(c!==null){set(k,c);return;}q.push(k);pump();}
+function set(k,v){cache[k]=v;(waits[k]||[]).forEach(function(el){el.textContent=lab(v,el.getAttribute('data-m'));el.style.display='';});}
+function lab(v,m){var ac=m==='ac';return v>0?(v.toLocaleString('tr-TR')+(ac?' açılma':' indirme')):(ac?'Henüz açılmadı':'Henüz indirilmedi');}
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);iste(e.target.getAttribute('data-k'));}});},{rootMargin:'300px'}):null;
+function deco(a){if(a.dataset.sy)return;var m=tur(a);if(m==='yok')return;
+ a.dataset.sy=1;var u=url(a),k=key(dosya(u));if(m==='ac')k='ac-'+k;a.dataset.syk=k;
+ if(!(a.textContent||'').trim())return;
+ var par=a.parentElement;if(par&&par.querySelector('[data-syl="'+k+'"]'))return;a.dataset.syl=k;
+ var el=document.createElement('span');el.className='sy';el.style.display='none';el.setAttribute('data-k',k);el.setAttribute('data-m',m==='ac'?'ac':'indir');
  var sm=a.querySelector('small');if(sm){sm.appendChild(document.createTextNode(' · '));sm.appendChild(el);}else{el.className='sy syb';a.appendChild(el);}
  (waits[k]=waits[k]||[]).push(el);
- if(k in cache)set(k,cache[k]);else if((waits[k]||[]).length==1){q.push(k);pump();}}
+ if(k in cache)set(k,cache[k]);else if(io){a.setAttribute('data-k',k);io.observe(a);}else iste(k);}
 function scan(){document.querySelectorAll('a[href]').forEach(deco);}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-syk]');if(!a)return;var k=a.dataset.syk;
- try{fetch(API+'hit/'+NS+'/'+k,{keepalive:true}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j)set(k,j.value);}).catch(function(){});}catch(_){}} ,true);
-var st=document.createElement('style');st.textContent='.sy{white-space:nowrap}.syb{display:block;font-size:.78em;font-weight:600;opacity:.75;margin-top:2px}';document.head.appendChild(st);
+ try{fetch(API+'hit/'+NS+'/'+k,{keepalive:true}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j){yaz(k,j.value);set(k,j.value);}}).catch(function(){});}catch(_){}} ,true);
+var st=document.createElement('style');st.textContent='.sy{white-space:nowrap}.syb{display:block;font-size:.72em;font-weight:600;opacity:.8;margin-top:2px;line-height:1.2}';document.head.appendChild(st);
 var t=null;function later(){clearTimeout(t);t=setTimeout(scan,150);}
 function go(){scan();new MutationObserver(later).observe(document.body,{childList:true,subtree:true});}
 if(document.readyState=='loading')document.addEventListener('DOMContentLoaded',go);else go();
