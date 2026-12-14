@@ -29,9 +29,11 @@ var LS='sayac2:',TTL=5*60*1000;
 function oku(k){try{var j=JSON.parse(sessionStorage.getItem(LS+k));if(j&&Date.now()-j.t<TTL)return j.v;}catch(_){}return null;}
 function yaz(k,v){try{sessionStorage.setItem(LS+k,JSON.stringify({v:v,t:Date.now()}));}catch(_){}}
 var cache={},waits={},q=[],asked={},busy=false;
-function pump(){if(busy||!q.length)return;busy=true;var k=q.shift();
+var tekrar={};
+function pump(){if(busy||!q.length)return;busy=true;var k=q.shift(),bek=400;
+ function hata(){tekrar[k]=(tekrar[k]||0)+1;if(tekrar[k]<5){q.push(k);bek=2500;}}
  fetch(API+'get/'+NS+'/'+k).then(function(r){return r.status==404?{value:0}:(r.ok?r.json():null);})
- .then(function(j){if(j){yaz(k,j.value);set(k,j.value);}}).catch(function(){}).then(function(){setTimeout(function(){busy=false;pump();},400);});}
+ .then(function(j){if(j){yaz(k,j.value);set(k,j.value);}else hata();},hata).then(function(){setTimeout(function(){busy=false;pump();},bek);});}
 function iste(k){if(asked[k])return;asked[k]=1;var c=oku(k);if(c!==null){set(k,c);return;}q.push(k);pump();}
 function set(k,v){cache[k]=v;(waits[k]||[]).forEach(function(el){el.textContent=lab(v,el.getAttribute('data-m'));el.style.display='';});}
 function lab(v,m){var ac=m==='ac';return v>0?(v.toLocaleString('tr-TR')+(ac?' açılma':' indirme')):(ac?'Henüz açılmadı':'Henüz indirilmedi');}
