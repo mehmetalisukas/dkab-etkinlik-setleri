@@ -4,6 +4,7 @@
    - Aynı dosyanın hem "Aç" hem "İndir" düğmesi varsa ikisi ayrı sayılır (açılma ayrı, indirme ayrı).
    - Yalnız resimden oluşan bağlantılar sayılır ama yazı eklenmez.
    - Başka sitelere giden bağlantılara dokunulmaz.
+   - data-toplam="a.pdf|b.pdf" taşıyan öğeye o dosyaların toplam indirme sayısı yazılır (ör. ünite kartları).
    - Bağlantıya data-sayac="ac" | "indir" | "yok" yazılarak davranış elle seçilebilir.
    - Sayılar yalnız ekranda görünen düğmeler için ve sırayla istenir (servis sınırı: 10 sn'de 30 istek).
    Sayaç servisi: abacus.jasoncameron.dev (ücretsiz, hesapsız). Servis yanıt vermezse sayfa normal çalışır, sayı görünmez.
@@ -35,7 +36,8 @@ function pump(){if(busy||!q.length)return;busy=true;var k=q.shift(),bek=400;
  fetch(API+'get/'+NS+'/'+k).then(function(r){return r.status==404?{value:0}:(r.ok?r.json():null);})
  .then(function(j){if(j){yaz(k,j.value);set(k,j.value);}else hata();},hata).then(function(){setTimeout(function(){busy=false;pump();},bek);});}
 function iste(k){if(asked[k])return;asked[k]=1;var c=oku(k);if(c!==null){set(k,c);return;}q.push(k);pump();}
-function set(k,v){cache[k]=v;(waits[k]||[]).forEach(function(el){el.textContent=lab(v,el.getAttribute('data-m'));el.style.display='';});}
+var dinle={};
+function set(k,v){cache[k]=v;(dinle[k]||[]).forEach(function(f){f();});(waits[k]||[]).forEach(function(el){el.textContent=lab(v,el.getAttribute('data-m'));el.style.display='';});}
 function lab(v,m){var ac=m==='ac';return v>0?(v.toLocaleString('tr-TR')+(ac?' açılma':' indirme')):(ac?'Henüz açılmadı':'Henüz indirilmedi');}
 var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);iste(e.target.getAttribute('data-k'));}});},{rootMargin:'300px'}):null;
 function deco(a){if(a.dataset.sy)return;var m=tur(a);if(m==='yok')return;
@@ -46,7 +48,14 @@ function deco(a){if(a.dataset.sy)return;var m=tur(a);if(m==='yok')return;
  var sm=a.querySelector('small');if(sm){sm.appendChild(document.createTextNode(' · '));sm.appendChild(el);}else{el.className='sy syb';a.appendChild(el);}
  (waits[k]=waits[k]||[]).push(el);
  if(k in cache)set(k,cache[k]);else if(io){a.setAttribute('data-k',k);io.observe(a);}else iste(k);}
-function scan(){document.querySelectorAll('a[href]').forEach(deco);}
+/* Toplam kutusu: <span data-toplam="a.pdf|b.pdf"> -> dosyaların indirme sayılarının toplamını yazar. */
+function topla(el){if(el.dataset.syt)return;el.dataset.syt=1;var ks=el.getAttribute('data-toplam').split('|').filter(Boolean).map(key);
+ function yenile(){var t=0;for(var i=0;i<ks.length;i++){if(!(ks[i] in cache))return;t+=cache[ks[i]];}
+  el.textContent=t>0?(t.toLocaleString('tr-TR')+' indirme'):'Henüz indirilmedi';el.style.display='';}
+ ks.forEach(function(k){(dinle[k]=dinle[k]||[]).push(yenile);});
+ function basla(){ks.forEach(function(k){if(k in cache)yenile();else iste(k);});}
+ if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting;})){o.disconnect();basla();}},{rootMargin:'300px'});o.observe(el.parentElement||el);}else basla();}
+function scan(){document.querySelectorAll('a[href]').forEach(deco);document.querySelectorAll('[data-toplam]').forEach(topla);}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-syk]');if(!a)return;var k=a.dataset.syk;
  try{fetch(API+'hit/'+NS+'/'+k,{keepalive:true}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j){yaz(k,j.value);set(k,j.value);}}).catch(function(){});}catch(_){}} ,true);
 var st=document.createElement('style');st.textContent='.sy{white-space:nowrap}.syb{display:block;font-size:.72em;font-weight:600;opacity:.8;margin-top:2px;line-height:1.2}';document.head.appendChild(st);

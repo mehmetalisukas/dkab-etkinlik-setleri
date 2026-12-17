@@ -46,6 +46,7 @@ main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:28px 16px 40px}
 .uc img{width:100%;border-radius:10px;border:1px solid var(--line);aspect-ratio:2/1;object-fit:cover;background:#f3f0ea}
 .uc .no{width:42px;height:42px;border-radius:50%;background:var(--c);color:#fff;font-weight:900;font-size:1.2rem;display:grid;place-items:center}
 .uc.yk{opacity:.6;cursor:default}.uc.yk:hover{transform:none;box-shadow:0 3px 10px rgba(20,30,50,.06)}
+.uc .tp{font-size:.88rem;font-weight:800;color:var(--c);background:#f6f3ee;border:1px solid var(--line);border-radius:999px;padding:4px 14px}.uc .tp::before{content:'⬇ Toplam '}
 .uc .ph{width:100%;aspect-ratio:2/1;border-radius:10px;border:2px dashed #cfc8ba;display:grid;place-items:center;color:#9a9284;font-weight:800;font-size:.9rem}
 footer{text-align:center;color:var(--mut);font-size:.85rem;padding:18px 12px 24px;border-top:1px solid var(--line);background:#fbfaf7}
 footer b{color:var(--ink)}
@@ -194,7 +195,7 @@ function route(){
   var g=document.createElement('div');g.className='gr';
   DKAB[s].forEach(function(ad,i){var p=BUL[s+'-'+(i+1)],a=document.createElement(p?'a':'div');a.className='gc uc'+(p?'':' yk');a.style.setProperty('--c',p?p.renk:SR[s]);
    if(p)a.href='#'+s+'-'+(i+1);
-   a.innerHTML='<div class="no">'+(i+1)+'</div><div class="vk">'+(i+1)+'. Ünite</div><h4>'+ad+'</h4>'+(p?'<img alt="" src="onizleme/'+p.gorsel+'-bordo.jpg" loading="lazy"><div class="vk">Pano: <b>'+ALL[s+'-'+(i+1)].map(function(q){return q.baslik}).join(' + ')+'</b></div><span class="go">Panoyu Aç →</span>':'<div class="ph">Hazırlanıyor</div>');
+   a.innerHTML='<div class="no">'+(i+1)+'</div><div class="vk">'+(i+1)+'. Ünite</div><h4>'+ad+'</h4>'+(p?'<img alt="" src="onizleme/'+p.gorsel+'-bordo.jpg" loading="lazy"><div class="vk">Pano: <b>'+ALL[s+'-'+(i+1)].map(function(q){return q.baslik}).join(' + ')+'</b></div><span class="tp" style="display:none" data-toplam="'+ALL[s+'-'+(i+1)].map(function(q){return ['Bordo','Mavi'].map(function(v){return ['170x85','120x60'].map(function(z){return q.onek+'-'+v+'-Pano-'+z+'.pdf';}).join('|');}).join('|');}).join('|')+'"></span><span class="go">Panoyu Aç →</span>':'<div class="ph">Hazırlanıyor</div>');
    g.appendChild(a);});
   L.appendChild(g);return;}
  var p=BUL[s+'-'+u];
