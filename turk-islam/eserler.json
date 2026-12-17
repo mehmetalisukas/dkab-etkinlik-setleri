@@ -366,12 +366,12 @@
   "bolge": "Dunya",
   "no": 14,
   "ad": "Kâbe-i Muazzama",
-  "slug": "kabe-i-muazzama",
-  "pdf": "Dunya-14-Kabe-I-Muazzama-Maketi.pdf",
-  "yildiz": 4,
-  "sayfa": 4,
-  "aciklama": "Örtüsü, altın yazılı kuşağı, kapı örtüsü, Hacerü’l-Esved’i, Altın Oluk’u, Hatîm’i ve Makam-ı İbrahim’iyle ayrıntılı Kâbe.",
-  "pdf_a3": "Dunya-14-Kabe-I-Muazzama-Maketi-A3.pdf"
+  "slug": "kabe-i-muazzama-ayrintili",
+  "pdf": "Dunya-14-Kabe-I-Muazzama-Ayrintili-Maketi.pdf",
+  "yildiz": 5,
+  "sayfa": 5,
+  "aciklama": "Kâbe'yi yakından: Hacerü'l-Esved, Mültezem, kapı, Altın Oluk, Hicr-i İsmâil, Makam-ı İbrahim; gerçek ölçüye göre 1:150",
+  "pdf_a3": "Dunya-14-Kabe-I-Muazzama-Ayrintili-Maketi-A3.pdf"
  },
  {
   "bolge": "Dunya",
@@ -394,16 +394,5 @@
   "sayfa": 6,
   "aciklama": "Sultan Abdülmecid’in yaptırdığı Mescid-i Nebevî gerçek oranlarıyla: kıble duvarı 86,25 m, boyu 116,25 m; Yeşil Kubbe, Ravza’nın yeri ve beş minare.",
   "pdf_a3": "Dunya-16-Mescid-I-Nebevi-Osmanli-Maketi-A3.pdf"
- },
- {
-  "bolge": "Dunya",
-  "no": 17,
-  "ad": "Kâbe-i Muazzama (Ayrıntılı)",
-  "slug": "kabe-i-muazzama-ayrintili",
-  "pdf": "Dunya-17-Kabe-I-Muazzama-Ayrintili-Maketi.pdf",
-  "yildiz": 5,
-  "sayfa": 5,
-  "aciklama": "Kâbe'yi yakından: Hacerü'l-Esved, Mültezem, kapı, Altın Oluk, Hicr-i İsmâil, Makam-ı İbrahim; gerçek ölçüye göre 1:150",
-  "pdf_a3": "Dunya-17-Kabe-I-Muazzama-Ayrintili-Maketi-A3.pdf"
  }
 ]
