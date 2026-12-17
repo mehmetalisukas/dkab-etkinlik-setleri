@@ -191,3 +191,4 @@ Ramazan, bayramlar ve millî günler için pasif panolar ([ozelgun/](ozelgun/)).
 | Dünya 14 | Kâbe-i Muazzama | ★★★★ | [PDF](turk-islam/Dunya-14-Kabe-I-Muazzama-Maketi.pdf) · [A3](turk-islam/Dunya-14-Kabe-I-Muazzama-Maketi-A3.pdf) · [Yapılış](maket/kabe-i-muazzama.html) |
 | Dünya 15 | Mescid-i Haram | ★★★★★ | [PDF](turk-islam/Dunya-15-Mescid-I-Haram-Osmanli-Maketi.pdf) · [A3](turk-islam/Dunya-15-Mescid-I-Haram-Osmanli-Maketi-A3.pdf) · [Yapılış](maket/mescid-i-haram-osmanli.html) |
 | Dünya 16 | Mescid-i Nebevî | ★★★★★ | [PDF](turk-islam/Dunya-16-Mescid-I-Nebevi-Osmanli-Maketi.pdf) · [A3](turk-islam/Dunya-16-Mescid-I-Nebevi-Osmanli-Maketi-A3.pdf) · [Yapılış](maket/mescid-i-nebevi-osmanli.html) |
+| Dünya 17 | Kâbe-i Muazzama (Ayrıntılı) | ★★★★★ | [PDF](turk-islam/Dunya-17-Kabe-I-Muazzama-Ayrintili-Maketi.pdf) · [A3](turk-islam/Dunya-17-Kabe-I-Muazzama-Ayrintili-Maketi-A3.pdf) · [Yapılış](maket/kabe-i-muazzama-ayrintili.html) |
