@@ -155,38 +155,38 @@ Ramazan, bayramlar ve millî günler için pasif panolar ([ozelgun/](ozelgun/)).
 
 | Sıra | Eser | Zorluk | Dosyalar |
 |---|---|---|---|
-| Türkiye 1 | Süleymaniye Camii | ★★★★★ | [PDF](turk-islam/Turkiye-01-Suleymaniye-Camii-Maketi.pdf) · [Yapılış](maket/suleymaniye-camii.html) |
-| Türkiye 2 | Selimiye Camii | ★★★★★ | [PDF](turk-islam/Turkiye-02-Selimiye-Camii-Edirne-Maketi.pdf) · [Yapılış](maket/selimiye-camii-edirne.html) |
-| Türkiye 3 | Sultanahmet Camii | ★★★★★ | [PDF](turk-islam/Turkiye-03-Sultanahmet-Camii-Maketi.pdf) · [Yapılış](maket/sultanahmet-camii.html) |
-| Türkiye 4 | Ayasofya-i Kebir Camii | ★★★★ | [PDF](turk-islam/Turkiye-04-Ayasofya-I-Kebir-Camii-Maketi.pdf) · [Yapılış](maket/ayasofya-i-kebir-camii.html) |
-| Türkiye 5 | Divriği Ulu Camii ve Darüşşifası | ★★★ | [PDF](turk-islam/Turkiye-05-Divrigi-Ulu-Camii-Maketi.pdf) · [Yapılış](maket/divrigi-ulu-camii.html) |
-| Türkiye 6 | Mevlânâ Türbesi | ★★★ | [PDF](turk-islam/Turkiye-06-Mevlana-Turbesi-Maketi.pdf) · [Yapılış](maket/mevlana-turbesi.html) |
-| Türkiye 7 | Bursa Ulu Camii | ★★★★ | [PDF](turk-islam/Turkiye-07-Bursa-Ulu-Camii-Maketi.pdf) · [Yapılış](maket/bursa-ulu-camii.html) |
-| Türkiye 8 | Topkapı Sarayı Bâbüsselâm ve Adalet Kulesi | ★★★★ | [PDF](turk-islam/Turkiye-08-Topkapi-Babusselam-Maketi.pdf) · [Yapılış](maket/topkapi-babusselam.html) |
-| Türkiye 9 | Sultanhanı Kervansarayı | ★★★ | [PDF](turk-islam/Turkiye-09-Sultanhani-Kervansarayi-Maketi.pdf) · [Yapılış](maket/sultanhani-kervansarayi.html) |
-| Türkiye 10 | Erzurum Çifte Minareli Medrese | ★★★ | [PDF](turk-islam/Turkiye-10-Cifte-Minareli-Medrese-Maketi.pdf) · [Yapılış](maket/cifte-minareli-medrese.html) |
-| Türkiye 11 | Döner Kümbet | ★★ | [PDF](turk-islam/Turkiye-11-Doner-Kumbet-Maketi.pdf) · [Yapılış](maket/doner-kumbet.html) |
-| Türkiye 12 | Ahlat Ulu Kümbet | ★★ | [PDF](turk-islam/Turkiye-12-Ahlat-Ulu-Kumbet-Maketi.pdf) · [Yapılış](maket/ahlat-ulu-kumbet.html) |
-| Türkiye 13 | Üç Şerefeli Camii | ★★★★ | [PDF](turk-islam/Turkiye-13-Uc-Serefeli-Camii-Maketi.pdf) · [Yapılış](maket/uc-serefeli-camii.html) |
-| Türkiye 14 | Yeşil Türbe | ★★ | [PDF](turk-islam/Turkiye-14-Yesil-Turbe-Maketi.pdf) · [Yapılış](maket/yesil-turbe.html) |
-| Türkiye 15 | Rumeli Hisarı | ★★★★ | [PDF](turk-islam/Turkiye-15-Rumeli-Hisari-Maketi.pdf) · [Yapılış](maket/rumeli-hisari.html) |
-| Türkiye 16 | İnce Minareli Medrese | ★★★ | [PDF](turk-islam/Turkiye-16-Ince-Minareli-Medrese-Maketi.pdf) · [Yapılış](maket/ince-minareli-medrese.html) |
-| Türkiye 17 | III. Ahmed Çeşmesi | ★★★ | [PDF](turk-islam/Turkiye-17-Ucuncu-Ahmed-Cesmesi-Maketi.pdf) · [Yapılış](maket/ucuncu-ahmed-cesmesi.html) |
-| Türkiye 18 | İshak Paşa Sarayı | ★★★★ | [PDF](turk-islam/Turkiye-18-Ishak-Pasa-Sarayi-Maketi.pdf) · [Yapılış](maket/ishak-pasa-sarayi.html) |
-| Türkiye 19 | Zeynel Bey Türbesi | ★★★ | [PDF](turk-islam/Turkiye-19-Zeynel-Bey-Turbesi-Maketi.pdf) · [Yapılış](maket/zeynel-bey-turbesi.html) |
-| Türkiye 20 | Hacı Bayram-ı Veli Camii ve Türbesi | ★★★ | [PDF](turk-islam/Turkiye-20-Haci-Bayram-Veli-Camii-Maketi.pdf) · [Yapılış](maket/haci-bayram-veli-camii.html) |
-| Dünya 1 | Kubbetü’s-Sahra ve Mescid-i Aksa | ★★★★ | [PDF](turk-islam/Dunya-01-Kubbetus-Sahra-Mescid-I-Aksa-Maketi.pdf) · [Yapılış](maket/kubbetus-sahra-mescid-i-aksa.html) |
-| Dünya 2 | Sultan Sencer Türbesi | ★★★ | [PDF](turk-islam/Dunya-02-Sultan-Sencer-Turbesi-Maketi.pdf) · [Yapılış](maket/sultan-sencer-turbesi.html) |
-| Dünya 3 | Registan Meydanı | ★★★★ | [PDF](turk-islam/Dunya-03-Registan-Meydani-Maketi.pdf) · [Yapılış](maket/registan-meydani.html) |
-| Dünya 4 | Gûr-i Emir Türbesi | ★★★ | [PDF](turk-islam/Dunya-04-Gur-I-Emir-Turbesi-Maketi.pdf) · [Yapılış](maket/gur-i-emir-turbesi.html) |
-| Dünya 5 | Tac Mahal | ★★★★ | [PDF](turk-islam/Dunya-05-Tac-Mahal-Maketi.pdf) · [Yapılış](maket/tac-mahal.html) |
-| Dünya 6 | Mostar Köprüsü | ★★★★ | [PDF](turk-islam/Dunya-06-Mostar-Koprusu-Maketi.pdf) · [Yapılış](maket/mostar-koprusu.html) |
-| Dünya 7 | Sokullu Mehmed Paşa Köprüsü | ★★★ | [PDF](turk-islam/Dunya-07-Sokullu-Mehmed-Pasa-Koprusu-Maketi.pdf) · [Yapılış](maket/sokullu-mehmed-pasa-koprusu.html) |
-| Dünya 8 | Kalyan Minaresi ve Camii | ★★★ | [PDF](turk-islam/Dunya-08-Kalyan-Minaresi-Maketi.pdf) · [Yapılış](maket/kalyan-minaresi.html) |
-| Dünya 9 | Kutub Minar | ★★★ | [PDF](turk-islam/Dunya-09-Kutub-Minar-Maketi.pdf) · [Yapılış](maket/kutub-minar.html) |
-| Dünya 10 | Gazi Hüsrev Bey Camii | ★★★ | [PDF](turk-islam/Dunya-10-Gazi-Husrev-Bey-Camii-Maketi.pdf) · [Yapılış](maket/gazi-husrev-bey-camii.html) |
-| Dünya 11 | Mehmed Ali Paşa Camii | ★★★★ | [PDF](turk-islam/Dunya-11-Mehmed-Ali-Pasa-Camii-Maketi.pdf) · [Yapılış](maket/mehmed-ali-pasa-camii.html) |
-| Dünya 12 | Gül Baba Türbesi | ★★ | [PDF](turk-islam/Dunya-12-Gul-Baba-Turbesi-Maketi.pdf) · [Yapılış](maket/gul-baba-turbesi.html) |
-| Dünya 13 | Hoca Ahmed Yesevi Türbesi | ★★★★★ | [PDF](turk-islam/Dunya-13-Yesevi-Turbesi-Turkistan-Maketi.pdf) · [Yapılış](maket/yesevi-turbesi-turkistan.html) |
-| Dünya 14 | Kâbe-i Muazzama | ★★★★ | [PDF](turk-islam/Dunya-14-Kabe-I-Muazzama-Maketi.pdf) · [Yapılış](maket/kabe-i-muazzama.html) |
-| Dünya 15 | Mescid-i Haram | ★★★★★ | [PDF](turk-islam/Dunya-15-Mescid-I-Haram-Osmanli-Maketi.pdf) · [Yapılış](maket/mescid-i-haram-osmanli.html) |
+| Türkiye 1 | Süleymaniye Camii | ★★★★★ | [PDF](turk-islam/Turkiye-01-Suleymaniye-Camii-Maketi.pdf) · [A3](turk-islam/Turkiye-01-Suleymaniye-Camii-Maketi-A3.pdf) · [Yapılış](maket/suleymaniye-camii.html) |
+| Türkiye 2 | Selimiye Camii | ★★★★★ | [PDF](turk-islam/Turkiye-02-Selimiye-Camii-Edirne-Maketi.pdf) · [A3](turk-islam/Turkiye-02-Selimiye-Camii-Edirne-Maketi-A3.pdf) · [Yapılış](maket/selimiye-camii-edirne.html) |
+| Türkiye 3 | Sultanahmet Camii | ★★★★★ | [PDF](turk-islam/Turkiye-03-Sultanahmet-Camii-Maketi.pdf) · [A3](turk-islam/Turkiye-03-Sultanahmet-Camii-Maketi-A3.pdf) · [Yapılış](maket/sultanahmet-camii.html) |
+| Türkiye 4 | Ayasofya-i Kebir Camii | ★★★★ | [PDF](turk-islam/Turkiye-04-Ayasofya-I-Kebir-Camii-Maketi.pdf) · [A3](turk-islam/Turkiye-04-Ayasofya-I-Kebir-Camii-Maketi-A3.pdf) · [Yapılış](maket/ayasofya-i-kebir-camii.html) |
+| Türkiye 5 | Divriği Ulu Camii ve Darüşşifası | ★★★ | [PDF](turk-islam/Turkiye-05-Divrigi-Ulu-Camii-Maketi.pdf) · [A3](turk-islam/Turkiye-05-Divrigi-Ulu-Camii-Maketi-A3.pdf) · [Yapılış](maket/divrigi-ulu-camii.html) |
+| Türkiye 6 | Mevlânâ Türbesi | ★★★ | [PDF](turk-islam/Turkiye-06-Mevlana-Turbesi-Maketi.pdf) · [A3](turk-islam/Turkiye-06-Mevlana-Turbesi-Maketi-A3.pdf) · [Yapılış](maket/mevlana-turbesi.html) |
+| Türkiye 7 | Bursa Ulu Camii | ★★★★ | [PDF](turk-islam/Turkiye-07-Bursa-Ulu-Camii-Maketi.pdf) · [A3](turk-islam/Turkiye-07-Bursa-Ulu-Camii-Maketi-A3.pdf) · [Yapılış](maket/bursa-ulu-camii.html) |
+| Türkiye 8 | Topkapı Sarayı Bâbüsselâm ve Adalet Kulesi | ★★★★ | [PDF](turk-islam/Turkiye-08-Topkapi-Babusselam-Maketi.pdf) · [A3](turk-islam/Turkiye-08-Topkapi-Babusselam-Maketi-A3.pdf) · [Yapılış](maket/topkapi-babusselam.html) |
+| Türkiye 9 | Sultanhanı Kervansarayı | ★★★ | [PDF](turk-islam/Turkiye-09-Sultanhani-Kervansarayi-Maketi.pdf) · [A3](turk-islam/Turkiye-09-Sultanhani-Kervansarayi-Maketi-A3.pdf) · [Yapılış](maket/sultanhani-kervansarayi.html) |
+| Türkiye 10 | Erzurum Çifte Minareli Medrese | ★★★ | [PDF](turk-islam/Turkiye-10-Cifte-Minareli-Medrese-Maketi.pdf) · [A3](turk-islam/Turkiye-10-Cifte-Minareli-Medrese-Maketi-A3.pdf) · [Yapılış](maket/cifte-minareli-medrese.html) |
+| Türkiye 11 | Döner Kümbet | ★★ | [PDF](turk-islam/Turkiye-11-Doner-Kumbet-Maketi.pdf) · [A3](turk-islam/Turkiye-11-Doner-Kumbet-Maketi-A3.pdf) · [Yapılış](maket/doner-kumbet.html) |
+| Türkiye 12 | Ahlat Ulu Kümbet | ★★ | [PDF](turk-islam/Turkiye-12-Ahlat-Ulu-Kumbet-Maketi.pdf) · [A3](turk-islam/Turkiye-12-Ahlat-Ulu-Kumbet-Maketi-A3.pdf) · [Yapılış](maket/ahlat-ulu-kumbet.html) |
+| Türkiye 13 | Üç Şerefeli Camii | ★★★★ | [PDF](turk-islam/Turkiye-13-Uc-Serefeli-Camii-Maketi.pdf) · [A3](turk-islam/Turkiye-13-Uc-Serefeli-Camii-Maketi-A3.pdf) · [Yapılış](maket/uc-serefeli-camii.html) |
+| Türkiye 14 | Yeşil Türbe | ★★ | [PDF](turk-islam/Turkiye-14-Yesil-Turbe-Maketi.pdf) · [A3](turk-islam/Turkiye-14-Yesil-Turbe-Maketi-A3.pdf) · [Yapılış](maket/yesil-turbe.html) |
+| Türkiye 15 | Rumeli Hisarı | ★★★★ | [PDF](turk-islam/Turkiye-15-Rumeli-Hisari-Maketi.pdf) · [A3](turk-islam/Turkiye-15-Rumeli-Hisari-Maketi-A3.pdf) · [Yapılış](maket/rumeli-hisari.html) |
+| Türkiye 16 | İnce Minareli Medrese | ★★★ | [PDF](turk-islam/Turkiye-16-Ince-Minareli-Medrese-Maketi.pdf) · [A3](turk-islam/Turkiye-16-Ince-Minareli-Medrese-Maketi-A3.pdf) · [Yapılış](maket/ince-minareli-medrese.html) |
+| Türkiye 17 | III. Ahmed Çeşmesi | ★★★ | [PDF](turk-islam/Turkiye-17-Ucuncu-Ahmed-Cesmesi-Maketi.pdf) · [A3](turk-islam/Turkiye-17-Ucuncu-Ahmed-Cesmesi-Maketi-A3.pdf) · [Yapılış](maket/ucuncu-ahmed-cesmesi.html) |
+| Türkiye 18 | İshak Paşa Sarayı | ★★★★ | [PDF](turk-islam/Turkiye-18-Ishak-Pasa-Sarayi-Maketi.pdf) · [A3](turk-islam/Turkiye-18-Ishak-Pasa-Sarayi-Maketi-A3.pdf) · [Yapılış](maket/ishak-pasa-sarayi.html) |
+| Türkiye 19 | Zeynel Bey Türbesi | ★★★ | [PDF](turk-islam/Turkiye-19-Zeynel-Bey-Turbesi-Maketi.pdf) · [A3](turk-islam/Turkiye-19-Zeynel-Bey-Turbesi-Maketi-A3.pdf) · [Yapılış](maket/zeynel-bey-turbesi.html) |
+| Türkiye 20 | Hacı Bayram-ı Veli Camii ve Türbesi | ★★★ | [PDF](turk-islam/Turkiye-20-Haci-Bayram-Veli-Camii-Maketi.pdf) · [A3](turk-islam/Turkiye-20-Haci-Bayram-Veli-Camii-Maketi-A3.pdf) · [Yapılış](maket/haci-bayram-veli-camii.html) |
+| Dünya 1 | Kubbetü’s-Sahra ve Mescid-i Aksa | ★★★★ | [PDF](turk-islam/Dunya-01-Kubbetus-Sahra-Mescid-I-Aksa-Maketi.pdf) · [A3](turk-islam/Dunya-01-Kubbetus-Sahra-Mescid-I-Aksa-Maketi-A3.pdf) · [Yapılış](maket/kubbetus-sahra-mescid-i-aksa.html) |
+| Dünya 2 | Sultan Sencer Türbesi | ★★★ | [PDF](turk-islam/Dunya-02-Sultan-Sencer-Turbesi-Maketi.pdf) · [A3](turk-islam/Dunya-02-Sultan-Sencer-Turbesi-Maketi-A3.pdf) · [Yapılış](maket/sultan-sencer-turbesi.html) |
+| Dünya 3 | Registan Meydanı | ★★★★ | [PDF](turk-islam/Dunya-03-Registan-Meydani-Maketi.pdf) · [A3](turk-islam/Dunya-03-Registan-Meydani-Maketi-A3.pdf) · [Yapılış](maket/registan-meydani.html) |
+| Dünya 4 | Gûr-i Emir Türbesi | ★★★ | [PDF](turk-islam/Dunya-04-Gur-I-Emir-Turbesi-Maketi.pdf) · [A3](turk-islam/Dunya-04-Gur-I-Emir-Turbesi-Maketi-A3.pdf) · [Yapılış](maket/gur-i-emir-turbesi.html) |
+| Dünya 5 | Tac Mahal | ★★★★ | [PDF](turk-islam/Dunya-05-Tac-Mahal-Maketi.pdf) · [A3](turk-islam/Dunya-05-Tac-Mahal-Maketi-A3.pdf) · [Yapılış](maket/tac-mahal.html) |
+| Dünya 6 | Mostar Köprüsü | ★★★★ | [PDF](turk-islam/Dunya-06-Mostar-Koprusu-Maketi.pdf) · [A3](turk-islam/Dunya-06-Mostar-Koprusu-Maketi-A3.pdf) · [Yapılış](maket/mostar-koprusu.html) |
+| Dünya 7 | Sokullu Mehmed Paşa Köprüsü | ★★★ | [PDF](turk-islam/Dunya-07-Sokullu-Mehmed-Pasa-Koprusu-Maketi.pdf) · [A3](turk-islam/Dunya-07-Sokullu-Mehmed-Pasa-Koprusu-Maketi-A3.pdf) · [Yapılış](maket/sokullu-mehmed-pasa-koprusu.html) |
+| Dünya 8 | Kalyan Minaresi ve Camii | ★★★ | [PDF](turk-islam/Dunya-08-Kalyan-Minaresi-Maketi.pdf) · [A3](turk-islam/Dunya-08-Kalyan-Minaresi-Maketi-A3.pdf) · [Yapılış](maket/kalyan-minaresi.html) |
+| Dünya 9 | Kutub Minar | ★★★ | [PDF](turk-islam/Dunya-09-Kutub-Minar-Maketi.pdf) · [A3](turk-islam/Dunya-09-Kutub-Minar-Maketi-A3.pdf) · [Yapılış](maket/kutub-minar.html) |
+| Dünya 10 | Gazi Hüsrev Bey Camii | ★★★ | [PDF](turk-islam/Dunya-10-Gazi-Husrev-Bey-Camii-Maketi.pdf) · [A3](turk-islam/Dunya-10-Gazi-Husrev-Bey-Camii-Maketi-A3.pdf) · [Yapılış](maket/gazi-husrev-bey-camii.html) |
+| Dünya 11 | Mehmed Ali Paşa Camii | ★★★★ | [PDF](turk-islam/Dunya-11-Mehmed-Ali-Pasa-Camii-Maketi.pdf) · [A3](turk-islam/Dunya-11-Mehmed-Ali-Pasa-Camii-Maketi-A3.pdf) · [Yapılış](maket/mehmed-ali-pasa-camii.html) |
+| Dünya 12 | Gül Baba Türbesi | ★★ | [PDF](turk-islam/Dunya-12-Gul-Baba-Turbesi-Maketi.pdf) · [A3](turk-islam/Dunya-12-Gul-Baba-Turbesi-Maketi-A3.pdf) · [Yapılış](maket/gul-baba-turbesi.html) |
+| Dünya 13 | Hoca Ahmed Yesevi Türbesi | ★★★★★ | [PDF](turk-islam/Dunya-13-Yesevi-Turbesi-Turkistan-Maketi.pdf) · [A3](turk-islam/Dunya-13-Yesevi-Turbesi-Turkistan-Maketi-A3.pdf) · [Yapılış](maket/yesevi-turbesi-turkistan.html) |
+| Dünya 14 | Kâbe-i Muazzama | ★★★★ | [PDF](turk-islam/Dunya-14-Kabe-I-Muazzama-Maketi.pdf) · [A3](turk-islam/Dunya-14-Kabe-I-Muazzama-Maketi-A3.pdf) · [Yapılış](maket/kabe-i-muazzama.html) |
+| Dünya 15 | Mescid-i Haram | ★★★★★ | [PDF](turk-islam/Dunya-15-Mescid-I-Haram-Osmanli-Maketi.pdf) · [A3](turk-islam/Dunya-15-Mescid-I-Haram-Osmanli-Maketi-A3.pdf) · [Yapılış](maket/mescid-i-haram-osmanli.html) |
