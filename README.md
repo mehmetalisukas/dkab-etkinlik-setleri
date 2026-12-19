@@ -131,6 +131,29 @@ Her kandil için ayrı pasif pano ([kandil/](kandil/)). Her pano 4 PDF: Bordo/Ma
 | Berat Kandili (Lise) | Aklanma Gecesi | [Bordo](kandil/Kandil-Panolari-Berat-Kandili-Aklanma-Gecesi-Lise-Bordo-Pano-170x85.pdf) · [Mavi](kandil/Kandil-Panolari-Berat-Kandili-Aklanma-Gecesi-Lise-Mavi-Pano-170x85.pdf) | [Bordo](kandil/Kandil-Panolari-Berat-Kandili-Aklanma-Gecesi-Lise-Bordo-Pano-120x60.pdf) · [Mavi](kandil/Kandil-Panolari-Berat-Kandili-Aklanma-Gecesi-Lise-Mavi-Pano-120x60.pdf) |
 | Kadir Gecesi (Lise) | Kur’an’ın İndiği Gece | [Bordo](kandil/Kandil-Panolari-Kadir-Gecesi-Kurani-Indigi-Gece-Lise-Bordo-Pano-170x85.pdf) · [Mavi](kandil/Kandil-Panolari-Kadir-Gecesi-Kurani-Indigi-Gece-Lise-Mavi-Pano-170x85.pdf) | [Bordo](kandil/Kandil-Panolari-Kadir-Gecesi-Kurani-Indigi-Gece-Lise-Bordo-Pano-120x60.pdf) · [Mavi](kandil/Kandil-Panolari-Kadir-Gecesi-Kurani-Indigi-Gece-Lise-Mavi-Pano-120x60.pdf) |
 
+## On Bir Ayın Sultanı Sokağı
+
+Okul koridoru için pasif Ramazan sokağı ([ramazan-sokagi/](ramazan-sokagi/)). Her parça normal A4 kâğıda basılır.
+
+| Parça | Dosya |
+|---|---|
+| Hilal Kapısı | [PDF](ramazan-sokagi/Ramazan-Sokagi-Hilal-Kapisi.pdf) |
+| Bayram Kapısı | [PDF](ramazan-sokagi/Ramazan-Sokagi-Bayram-Kapisi.pdf) |
+| Sabit Mahya: Hoş Geldin Ramazan | [PDF](ramazan-sokagi/Ramazan-Sokagi-Sabit-Mahya-Harfleri.pdf) |
+| Mahyanın Hikâyesi | [PDF](ramazan-sokagi/Ramazan-Sokagi-Mahyanin-Hikayesi.pdf) |
+| Davulcu Manileri | [PDF](ramazan-sokagi/Ramazan-Sokagi-Davulcu-Manileri.pdf) |
+| Hayal Perdesi | [PDF](ramazan-sokagi/Ramazan-Sokagi-Hayal-Perdesi.pdf) |
+| Zimem Defteri | [PDF](ramazan-sokagi/Ramazan-Sokagi-Zimem-Defteri.pdf) |
+| Pencere 1: Cape Town | [PDF](ramazan-sokagi/Ramazan-Sokagi-Pencere-1-Cape-Town.pdf) |
+| Pencere 2: Mısır ve Fas | [PDF](ramazan-sokagi/Ramazan-Sokagi-Pencere-2-Misir-ve-Fas.pdf) |
+| Pencere 3: Saraybosna | [PDF](ramazan-sokagi/Ramazan-Sokagi-Pencere-3-Saraybosna.pdf) |
+| Pencere 4: Kahire | [PDF](ramazan-sokagi/Ramazan-Sokagi-Pencere-4-Kahire.pdf) |
+| Pencere 5: Dubai | [PDF](ramazan-sokagi/Ramazan-Sokagi-Pencere-5-Dubai.pdf) |
+| Pencere 6: Körfez | [PDF](ramazan-sokagi/Ramazan-Sokagi-Pencere-6-Korfez.pdf) |
+| Pencere 7: Güney Asya (Çand Rat) | [PDF](ramazan-sokagi/Ramazan-Sokagi-Pencere-7-Guney-Asya-Cand-Rat.pdf) |
+| Hazır Fenerler | [PDF](ramazan-sokagi/Ramazan-Sokagi-Hazir-Fenerler.pdf) |
+| Ay Yolu Frizi | [PDF](ramazan-sokagi/Ramazan-Sokagi-Ay-Yolu-Frizi.pdf) |
+
 ## Özel Gün Panoları
 
 Ramazan, bayramlar ve millî günler için pasif panolar ([ozelgun/](ozelgun/)). Her pano 4 PDF: Bordo/Mavi × 170×85/120×60 cm. Tarihler her yıl Diyanet takvimine göre güncellenir.
