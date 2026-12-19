@@ -20,7 +20,7 @@ var css='.pyl{display:inline-flex;align-items:center;justify-content:center;gap:
 var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
 
 var BASE=location.origin+location.pathname,P=location.pathname;
-var SEC=/\/pano\//.test(P)?'📌':/\/etkinlik\//.test(P)?'✂️':/\/hikaye\//.test(P)?'📖':/\/kandil\//.test(P)?'🪔':/\/ozelgun\//.test(P)?'🥁':/\/degerler\//.test(P)?'🌱':/\/turk-islam\//.test(P)?'🕌':'🧩';
+var SEC=/\/pano\//.test(P)?'📌':/\/etkinlik\//.test(P)?'✂️':/\/kandil\//.test(P)?'🪔':/\/ozelgun\//.test(P)?'🥁':/\/degerler\//.test(P)?'🌱':/\/turk-islam\//.test(P)?'🕌':'🧩';
 function tx(e){return e?e.textContent.replace(/\s+/g,' ').trim():'';}
 function slug(h){return (h||'').split('/').pop().replace(/\.(html|pdf)$/,'');}
 
@@ -60,10 +60,6 @@ function scan(){
  document.querySelectorAll('#setler > .g').forEach(function(c){if(c.dataset.py)return;c.dataset.py=1;
   var u=tx(c.querySelector('.no')),h=c.querySelector('h4');c.id='u'+u;
   after(h,row(btn(function(){return {title:s+'. Sınıf '+u+'. Ünite: '+tx(h),sub:'Etkinlik ve Maket Seti',url:BASE+'#'+s+'-'+u};})));});
- // Hikâyeler.
- document.querySelectorAll('.hk').forEach(function(c){if(c.dataset.py)return;c.dataset.py=1;
-  var a=c.querySelector('a.ac'),h=c.querySelector('h4');if(!a)return;c.id=slug(a.getAttribute('href'));
-  after(h,row(btn(function(){return {title:tx(h),sub:tx(c.querySelector('.sn'))+' Değerler Eğitimi Hikâyesi',url:BASE+'#'+c.id};})));});
  // Türk-İslam maketleri.
  if(/\/turk-islam\//.test(P))document.querySelectorAll('.pc').forEach(function(c){if(c.dataset.py)return;c.dataset.py=1;
   var a=c.querySelector('a[href*="maket/"]'),h=c.querySelector('h3');if(!a)return;var et=c.querySelector('.et');if(et)c.style.setProperty('--c',getComputedStyle(et).color);c.id=slug(a.getAttribute('href'));
