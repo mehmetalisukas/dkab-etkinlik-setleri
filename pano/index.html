@@ -48,6 +48,7 @@ main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:28px 16px 40px}
 .uc.yk{opacity:.6;cursor:default}.uc.yk:hover{transform:none;box-shadow:0 3px 10px rgba(20,30,50,.06)}
 .uc .tp{font-size:.88rem;font-weight:800;color:var(--c);background:#f6f3ee;border:1px solid var(--line);border-radius:999px;padding:4px 14px}.uc .tp::before{content:'⬇ Toplam '}
 .uc .ph{width:100%;aspect-ratio:2/1;border-radius:10px;border:2px dashed #cfc8ba;display:grid;place-items:center;color:#9a9284;font-weight:800;font-size:.9rem}
+h2.kd{text-align:center;margin:26px 0 14px;font-size:1.35rem;color:#1f2a44}h2.kd:first-child{margin-top:0}
 footer{text-align:center;color:var(--mut);font-size:.85rem;padding:18px 12px 24px;border-top:1px solid var(--line);background:#fbfaf7}
 footer b{color:var(--ink)}
 @media (max-width:640px){.dl{grid-template-columns:1fr}}
@@ -156,16 +157,29 @@ const PANOLAR = [
   aciklama:"Ünitenin ek panosu. Ortada şadırvan levhası (abdestin 4 farzı, Mâide 6); lüle kartlarında çocuk figürlü lavabo sahneleriyle abdestin 8 adımı; sabun kartlarında sünnetler, edepler, abdesti bozanlar, gusül, teyemmüm ve mest üzerine mesh."},
  {sinif:5, unite:2, ad:"Namaz", baslik:"Namaz Çeşitleri", renk:"#6A4C93",
   onek:"5-Sinif-Namaz-Namaz-Cesitleri", gorsel:"5-2d", sayfa:{"170x85":30,"120x60":24},
-  aciklama:"Ünitenin ek panosu. Ortada Cuma namazı levhası (4 sünnet, hutbe, 2 farz, 4 sünnet; Cuma 9); kitabe kartlarında farz-ı ayn, farz-ı kifâye, vacip, sünnet ve nafile; revzen kartlarında bayram, cenaze, teravih, yolculukta ve cemaatle namaz."}
+  aciklama:"Ünitenin ek panosu. Ortada Cuma namazı levhası (4 sünnet, hutbe, 2 farz, 4 sünnet; Cuma 9); kitabe kartlarında farz-ı ayn, farz-ı kifâye, vacip, sünnet ve nafile; revzen kartlarında bayram, cenaze, teravih, yolculukta ve cemaatle namaz."},
+ {sinif:9, unite:1, ad:"Allah-İnsan İlişkisi", baslik:"Elest Sözü", renk:"#1F6FA8",
+  onek:"9-Sinif-Allah-Insan-Iliskisi-Elest-Sozu", gorsel:"9-1", sayfa:{"170x85":29,"120x60":20},
+  aciklama:"Lise panosu. Ortada Osmanlı armudi mühür levhası (A’râf 172, Elest Bezmi, fıtrat); mühür kaşı kartlarında en güzel biçim, mükellef insan, fıtrat, marifet, kulluk, dua ve tövbe; revak kartlarında Rûm 17-22 mesajları, Biliyor muydun? ve Düşün ve Tartış."},
+ {sinif:10, unite:1, ad:"İslam’da Varlık ve Bilgi", baslik:"Bilginin Kapıları", renk:"#2E8A5A",
+  onek:"10-Sinif-Islamda-Varlik-ve-Bilgi-Bilginin-Kapilari", gorsel:"10-1", sayfa:{"170x85":36,"120x60":27},
+  aciklama:"Lise panosu. Ortada kubbeli kütüphane cephesi (İsrâ 36, bilginin üç yolu: akıl, duyular, sadık haber); raflarda 12 miklepli kitap kartı: bilgi, akıl, duyular, sadık haber, bilgi ahlakı, gayb ve şehadet, varlık, âlemdeki âyetler, Mülk 23, ilim yolculuğu."},
+ {sinif:11, unite:1, ad:"Kader, İrade ve Sorumluluk", baslik:"Yol ve Yolcu", renk:"#6A4EA0",
+  onek:"11-Sinif-Kader-Irade-ve-Sorumluluk-Yol-ve-Yolcu", gorsel:"11-1", sayfa:{"170x85":29,"120x60":21},
+  aciklama:"Lise panosu. Ortada yol sahnesi (yol: sünnetullah, yolcu: insan) ve Bakara 286 kitabesi; kapı tokmağı kartlarında kader, kaza, irade ve sorumluluk; yol çeşmesi kartlarında sünnetullah, ecel ve rızık, tevekkül, özgürlük, kesb ve Düşün ve Tartış."}
 ];
 const DKAB = {
   4:["Günlük Hayattaki Dinî İfadeler","İslam’ı Tanıyalım","Güzel Ahlak","Hz. Muhammed’i Tanıyalım","Din ve Temizlik"],
   5:["Allah İnancı","Namaz","Kur’an-ı Kerim","Peygamber Kıssaları","Mimarimizde Dinî Motifler"],
   6:["Peygamber ve İlahi Kitap İnancı","Ramazan ve Oruç","Ahlaki Davranışlar","Peygamberliğinden Önce Hz. Muhammed","Kültürümüzdeki Dinî Motifler"],
   7:["Melek ve Ahiret İnancı","Hac, Umre ve Kurban","İslam Düşüncesinde Yorumlar","Peygamber Olarak Hz. Muhammed","Yaşayan Dünya Dinleri"],
-  8:["Kader İnancı","Zekât ve Sadaka","Din ve Hayat","Hz. Muhammed’in Örnekliği","Kur’an-ı Kerim ve Özellikleri"]
+  8:["Kader İnancı","Zekât ve Sadaka","Din ve Hayat","Hz. Muhammed’in Örnekliği","Kur’an-ı Kerim ve Özellikleri"],
+  9:["Allah-İnsan İlişkisi","İslam’da İnanç Esasları","İslam’da İbadetler","İslam’da Ahlak İlkeleri","Kur’an’a Göre Hz. Muhammed"],
+  10:["İslam’da Varlık ve Bilgi","Allah’ı Tanımak","İslam’ın Evrensel Mesajları","Din, Çevre ve Teknoloji","İslam Düşüncesinde İtikadi-Siyasi ve Fıkhi Yorumlar"],
+  11:["Kader, İrade ve Sorumluluk","Din, Felsefe, Bilim ve Sanat","İslam Medeniyeti ve Gönül Coğrafyamız","İnançla İlgili Meseleler","Yahudilik ve Hristiyanlık"],
+  12:["Kur’an-ı Kerim","Din ve Aile","Güncel Dinî Meseleler","İslam Düşüncesinde Tasavvufi Yorumlar","Hint ve Çin Dinleri"]
 };
-const SR={4:'#0e8a8f',5:'#2f7a57',6:'#d06a17',7:'#b4235f',8:'#2f4cb8'};
+const SR={4:'#0e8a8f',5:'#2f7a57',6:'#d06a17',7:'#b4235f',8:'#2f4cb8',9:'#7a1a30',10:'#1f6f8b',11:'#6a4c93',12:'#9a6a1a'};
 const BUL={},ALL={};PANOLAR.forEach(function(p){var k=p.sinif+'-'+p.unite;if(!BUL[k])BUL[k]=p;(ALL[k]=ALL[k]||[]).push(p);});
 const L=document.getElementById('list'),BC=document.getElementById('bc');
 function hazir(s){return PANOLAR.filter(function(p){return p.sinif==s}).length;}
@@ -187,10 +201,12 @@ function route(){
  if(!DKAB[s])s=0; if(!s||!DKAB[s][u-1])u=0;
  L.innerHTML='';window.scrollTo(0,0);
  if(!s){crumbs([['Sınıf Panoları','#']]);
+  [['İlkokul ve Ortaokul',[4,5,6,7,8]],['Lise',[9,10,11,12]]].forEach(function(gr){
+  var hh=document.createElement('h2');hh.className='kd';hh.textContent=gr[0];L.appendChild(hh);
   var g=document.createElement('div');g.className='gr';
-  [4,5,6,7,8].forEach(function(k){var n=hazir(k),a=document.createElement('a');a.className='gc';a.href='#'+k;a.style.setProperty('--c',SR[k]);
+  gr[1].forEach(function(k){var n=hazir(k),a=document.createElement('a');a.className='gc';a.href='#'+k;a.style.setProperty('--c',SR[k]);
    a.innerHTML='<div class="n">'+k+'</div><h4>'+k+'. Sınıf</h4><div class="vk">'+(n?n+' pano hazır':'Hazırlanıyor')+'</div><span class="go">Üniteleri Aç →</span>';g.appendChild(a);});
-  L.appendChild(g);return;}
+  L.appendChild(g);});return;}
  if(!u){crumbs([['Sınıf Panoları','#'],[s+'. Sınıf','#'+s]]);
   var g=document.createElement('div');g.className='gr';
   DKAB[s].forEach(function(ad,i){var p=BUL[s+'-'+(i+1)],a=document.createElement(p?'a':'div');a.className='gc uc'+(p?'':' yk');a.style.setProperty('--c',p?p.renk:SR[s]);
