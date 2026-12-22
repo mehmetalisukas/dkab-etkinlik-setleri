@@ -151,12 +151,12 @@ function detay(q){var p=q.pano;
  function btn(v,s,lab){return '<a href="'+p.onek+'-'+v+'-Pano-'+s+'.pdf" download>⬇ '+lab+'<small>'+p.sayfa[s]+' sayfa · PDF</small></a>';}
  d.innerHTML='<div class="et">'+q.ad+' · '+q.ay+'</div><h3>'+p.baslik+'</h3><p class="ds">'+p.aciklama+'</p>'+
   '<div class="tg"><button class="b on" type="button">Bordo pano</button><button class="m" type="button">Mavi pano</button></div>'+
-  '<a href="onizleme/'+q.k+'-bordo.jpg?v=2" target="_blank" rel="noopener"><img class="pv" alt="Bitmiş pano görünümü" src="onizleme/'+q.k+'-bordo.jpg?v=2"></a>'+
+  '<a href="onizleme/'+q.k+'-bordo.jpg?v=3" target="_blank" rel="noopener"><img class="pv" alt="Bitmiş pano görünümü" src="onizleme/'+q.k+'-bordo.jpg?v=3"></a>'+
   '<div class="dl"><div class="col b"><h4>Bordo panolar için</h4>'+btn('Bordo','170x85','170 × 85 cm')+btn('Bordo','120x60','120 × 60 cm')+'</div>'+
   '<div class="col m"><h4>Mavi panolar için</h4>'+btn('Mavi','170x85','170 × 85 cm')+btn('Mavi','120x60','120 × 60 cm')+'</div></div>';
  var bs=d.querySelectorAll('.tg button'),img=d.querySelector('.pv'),a=img.parentNode;
  bs.forEach(function(b){b.onclick=function(){bs.forEach(function(x){x.classList.remove('on')});b.classList.add('on');
-  var f='onizleme/'+q.k+'-'+(b.classList.contains('b')?'bordo':'mavi')+'.jpg?v=2';img.src=f;a.href=f;};});
+  var f='onizleme/'+q.k+'-'+(b.classList.contains('b')?'bordo':'mavi')+'.jpg?v=3';img.src=f;a.href=f;};});
  return d;}
 function route(){
  var h=location.hash.slice(1),q=OZELGUNLER.filter(function(x){return x.k===h})[0];
@@ -165,7 +165,7 @@ function route(){
   var g=document.createElement('div');g.className='gr';
   OZELGUNLER.forEach(function(x,i){var p=x.pano,a=document.createElement(p?'a':'div');a.className='gc uc'+(p?'':' yk');a.style.setProperty('--c',x.c);
    if(p)a.href='#'+x.k;
-   a.innerHTML='<div class="no">'+(i+1)+'</div><div class="vk">'+x.ay+'</div><h4>'+x.ad+'</h4>'+(p?'<img alt="" src="onizleme/'+x.k+'-bordo.jpg?v=2" loading="lazy"><div class="vk">Pano: <b>'+p.baslik+'</b></div><span class="go">Panoyu Aç →</span>':'<div class="ph">Hazırlanıyor</div>');
+   a.innerHTML='<div class="no">'+(i+1)+'</div><div class="vk">'+x.ay+'</div><h4>'+x.ad+'</h4>'+(p?'<img alt="" src="onizleme/'+x.k+'-bordo.jpg?v=3" loading="lazy"><div class="vk">Pano: <b>'+p.baslik+'</b></div><span class="go">Panoyu Aç →</span>':'<div class="ph">Hazırlanıyor</div>');
    g.appendChild(a);});
   L.appendChild(g);return;}
  crumbs([['Özel Gün Panoları','#'],[q.ad,'#'+q.k]]);

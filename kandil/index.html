@@ -72,7 +72,7 @@ const KANDILLER = [
  {k:"regaip",ad:"Regaip Kandili",ay:"Recep ayının ilk cuma gecesi · Bu yıl: 2 Aralık 2027",c:"#674497",
   pano:{baslik:"Üç Ayların Müjdesi",onek:"Kandil-Panolari-Regaip-Kandili-Uc-Aylarin-Mujdesi",sayfa:{"170x85":25,"120x60":18},aciklama:"Ortada gece mihrabında zincirle asılı cam cami kandili, Recep-Şaban-Ramazan madalyonları ve Bakara 186; takvim yaprağı kartlarında kandilin anlamı, üç aylar, Tevbe 36, kandil adının kökeni, Recep duası; kandil simidi tabakları, kandil zinciri bordür."},lise:{baslik:"Rahmet Mevsimi",onek:"Kandil-Panolari-Regaip-Kandili-Rahmet-Mevsimi-Lise",sayfa:{"170x85":25,"120x60":19},aciklama:"Lise düzeyi: regâib kavramı, haram aylar (Tevbe 36), sağır ay Recep, Mü’min 60, kandil adının II. Selim dönemindeki kaynağı, İnşirâh 7-8, düşün-tartış."}},
  {k:"mirac",ad:"Miraç Kandili",ay:"27 Recep · Bu yıl: 4 Ocak 2027",c:"#274D83",
-  pano:{baslik:"Göğe Yükseliş",onek:"Kandil-Panolari-Mirac-Kandili-Goge-Yukselis",sayfa:{"170x85":23,"120x60":19},aciklama:"Ortada kubbeli gece göğü: yedi kat gök, Mekke'den Kudüs'e İsrâ yolu, Kubbetü's-Sahre'den yükselen Miraç ışığı ve İsrâ 1; basamak basamak yükselen revzen kartlarında İsrâ ve Miraç, Necm 18, Mescid-i Aksâ ve Miraç'ın üç hediyesi; gece bulutları, samanyolu bordür."},lise:{baslik:"Yücelişin Yolu",onek:"Kandil-Panolari-Mirac-Kandili-Yucelisin-Yolu-Lise",sayfa:{"170x85":24,"120x60":20},aciklama:"Lise düzeyi: İsrâ ve Miraç farkı, Hüzün Yılı bağlamı, Necm 13-18, Ebû Bekir es-Sıddîk, üç hediye (Ankebût 45, Bakara 286), Mescid-i Aksâ."}},
+  pano:{baslik:"Göğe Yükseliş",onek:"Kandil-Panolari-Mirac-Kandili-Goge-Yukselis",sayfa:{"170x85":24,"120x60":20},aciklama:"Ortada kubbeli gece göğü: yedi kat gök, suluboya Kubbetü's-Sahre, ondan yükselen Miraç ışığı ve İsrâ 1; basamak basamak yükselen revzen kartlarında İsrâ ve Miraç, Necm 18, Mescid-i Aksâ ve Miraç'ın üç hediyesi; gece bulutları, samanyolu bordür."},lise:{baslik:"Yücelişin Yolu",onek:"Kandil-Panolari-Mirac-Kandili-Yucelisin-Yolu-Lise",sayfa:{"170x85":24,"120x60":20},aciklama:"Lise düzeyi: İsrâ ve Miraç farkı, Hüzün Yılı bağlamı, Necm 13-18, Ebû Bekir es-Sıddîk, üç hediye (Ankebût 45, Bakara 286), Mescid-i Aksâ."}},
  {k:"berat",ad:"Berat Kandili",ay:"15 Şaban · Bu yıl: 22 Ocak 2027",c:"#A73061",
   pano:{baslik:"Affın Müjdesi",onek:"Kandil-Panolari-Berat-Kandili-Affin-Mujdesi",sayfa:{"170x85":23,"120x60":18},aciklama:"Ortada mühürlü Berat fermanı (Zümer 53), iki yanda ve altta mühürlü belge kartları: tövbe, helalleşme, Şaban orucu."},lise:{baslik:"Aklanma Gecesi",onek:"Kandil-Panolari-Berat-Kandili-Aklanma-Gecesi-Lise",sayfa:{"170x85":26,"120x60":19},aciklama:"Lise düzeyi: berâet kavramı, Duhân 3-4 tefsiri, tövbenin şartları, tevbe-i nasûh (Tahrîm 8), kıble değişimi (Bakara 144), Hûd 114, kul hakkı."}},
  {k:"kadir",ad:"Kadir Gecesi",ay:"27 Ramazan · Bu yıl: 5 Mart 2027",c:"#90692A",
@@ -85,12 +85,12 @@ function detay(q,L2){var p=L2?q.pano.lise:q.pano,kk=q.k+(L2?'l':'');
  function btn(v,s,lab){return '<a href="'+p.onek+'-'+v+'-Pano-'+s+'.pdf" download>⬇ '+lab+'<small>'+p.sayfa[s]+' sayfa · PDF</small></a>';}
  d.innerHTML='<div class="et">'+q.ad+(L2?' · Lise sürümü':' · '+q.ay)+'</div><h3>'+p.baslik+'</h3><p class="ds">'+p.aciklama+'</p>'+
   '<div class="tg"><button class="b on" type="button">Bordo pano</button><button class="m" type="button">Mavi pano</button></div>'+
-  '<a href="onizleme/'+q.k+'-bordo.jpg?v=2" target="_blank" rel="noopener"><img class="pv" alt="Bitmiş pano görünümü" src="onizleme/'+kk+'-bordo.jpg?v=2"></a>'+
+  '<a href="onizleme/'+q.k+'-bordo.jpg?v=3" target="_blank" rel="noopener"><img class="pv" alt="Bitmiş pano görünümü" src="onizleme/'+kk+'-bordo.jpg?v=3"></a>'+
   '<div class="dl"><div class="col b"><h4>Bordo panolar için</h4>'+btn('Bordo','170x85','170 × 85 cm')+btn('Bordo','120x60','120 × 60 cm')+'</div>'+
   '<div class="col m"><h4>Mavi panolar için</h4>'+btn('Mavi','170x85','170 × 85 cm')+btn('Mavi','120x60','120 × 60 cm')+'</div></div>';
  var bs=d.querySelectorAll('.tg button'),img=d.querySelector('.pv'),a=img.parentNode;
  bs.forEach(function(b){b.onclick=function(){bs.forEach(function(x){x.classList.remove('on')});b.classList.add('on');
-  var f='onizleme/'+kk+'-'+(b.classList.contains('b')?'bordo':'mavi')+'.jpg?v=2';img.src=f;a.href=f;};});
+  var f='onizleme/'+kk+'-'+(b.classList.contains('b')?'bordo':'mavi')+'.jpg?v=3';img.src=f;a.href=f;};});
  return d;}
 function route(){
  var h=location.hash.slice(1),q=KANDILLER.filter(function(x){return x.k===h})[0];
@@ -99,7 +99,7 @@ function route(){
   var g=document.createElement('div');g.className='gr';
   KANDILLER.forEach(function(x,i){var p=x.pano,a=document.createElement(p?'a':'div');a.className='gc uc'+(p?'':' yk');a.style.setProperty('--c',x.c);
    if(p)a.href='#'+x.k;
-   a.innerHTML='<div class="no">'+(i+1)+'</div><div class="vk">'+x.ay+'</div><h4>'+x.ad+'</h4>'+(p?'<img alt="" src="onizleme/'+x.k+'-bordo.jpg?v=2" loading="lazy"><div class="vk">Pano: <b>'+p.baslik+'</b></div>'+(p.lise?'<div class="vk">+ Lise sürümü: <b>'+p.lise.baslik+'</b></div>':'')+'<span class="go">Panoyu Aç →</span>':'<div class="ph">Hazırlanıyor</div>');
+   a.innerHTML='<div class="no">'+(i+1)+'</div><div class="vk">'+x.ay+'</div><h4>'+x.ad+'</h4>'+(p?'<img alt="" src="onizleme/'+x.k+'-bordo.jpg?v=3" loading="lazy"><div class="vk">Pano: <b>'+p.baslik+'</b></div>'+(p.lise?'<div class="vk">+ Lise sürümü: <b>'+p.lise.baslik+'</b></div>':'')+'<span class="go">Panoyu Aç →</span>':'<div class="ph">Hazırlanıyor</div>');
    g.appendChild(a);});
   L.appendChild(g);return;}
  crumbs([['Kandil Panoları','#'],[q.ad,'#'+q.k]]);
