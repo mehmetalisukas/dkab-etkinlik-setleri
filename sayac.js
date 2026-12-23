@@ -62,4 +62,6 @@ var st=document.createElement('style');st.textContent='.sy{white-space:nowrap}.s
 var t=null;function later(){clearTimeout(t);t=setTimeout(scan,150);}
 function go(){scan();new MutationObserver(later).observe(document.body,{childList:true,subtree:true});}
 if(document.readyState=='loading')document.addEventListener('DOMContentLoaded',go);else go();
+/* Dosya önizleme ve telefonda gerçek indirme: ortak menüsü olmayan sayfalarda (tekil maketler vb.) da çalışsın. */
+if(!window.__onizleme){var oj=document.createElement('script');oj.src='/dkab/ortak/onizleme.js';document.head.appendChild(oj);}
 })();
