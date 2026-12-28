@@ -140,6 +140,8 @@ Her kandil için ayrı pasif pano ([kandil/](kandil/)). Her pano 4 PDF: Bordo/Ma
 | Berat Kandili (Lise) | Aklanma Gecesi | [Bordo](kandil/Kandil-Panolari-Berat-Kandili-Aklanma-Gecesi-Lise-Bordo-Pano-170x85.pdf) · [Mavi](kandil/Kandil-Panolari-Berat-Kandili-Aklanma-Gecesi-Lise-Mavi-Pano-170x85.pdf) | [Bordo](kandil/Kandil-Panolari-Berat-Kandili-Aklanma-Gecesi-Lise-Bordo-Pano-120x60.pdf) · [Mavi](kandil/Kandil-Panolari-Berat-Kandili-Aklanma-Gecesi-Lise-Mavi-Pano-120x60.pdf) |
 | Kadir Gecesi (Lise) | Kur’an’ın İndiği Gece | [Bordo](kandil/Kandil-Panolari-Kadir-Gecesi-Kurani-Indigi-Gece-Lise-Bordo-Pano-170x85.pdf) · [Mavi](kandil/Kandil-Panolari-Kadir-Gecesi-Kurani-Indigi-Gece-Lise-Mavi-Pano-170x85.pdf) | [Bordo](kandil/Kandil-Panolari-Kadir-Gecesi-Kurani-Indigi-Gece-Lise-Bordo-Pano-120x60.pdf) · [Mavi](kandil/Kandil-Panolari-Kadir-Gecesi-Kurani-Indigi-Gece-Lise-Mavi-Pano-120x60.pdf) |
 
+Miraç Kandili sesli anlatım (6 dk 22 sn): [Video](kandil/Mirac-Goge-Yukselis-Sesli-Video.mp4) · [Akıllı tahta](kandil/Mirac-Goge-Yukselis-Akilli-Tahta.html)
+
 ## On Bir Ayın Sultanı Sokağı
 
 Okul koridoru için pasif Ramazan sokağı ([ramazan-sokagi/](ramazan-sokagi/)). Her parça normal A4 kâğıda basılır.
