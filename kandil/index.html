@@ -25,10 +25,10 @@ main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:28px 16px 40px}
 .dl .col h4{margin:0;font-size:1rem}
 .dl .col.b{background:#FBE2E7}.dl .col.b h4{color:#82263B}
 .dl .col.m{background:#DDE8FA}.dl .col.m h4{color:#284A80}
-.dl a{display:block;text-decoration:none;font-weight:800;font-size:1rem;color:#fff;border-radius:12px;padding:11px 8px}
-.dl .b a{background:#82263B}.dl .m a{background:#284A80}
-.dl a small{display:block;font-weight:600;font-size:.74rem;opacity:.9;margin-top:2px}
-.dl a:hover{filter:brightness(1.12)}
+.dl .vp{font:inherit;border:0;cursor:pointer;width:100%}.dl a,.dl .vp{display:block;text-decoration:none;font-weight:800;font-size:1rem;color:#fff;border-radius:12px;padding:11px 8px}
+.dl .b a{background:#82263B}.dl .m a,.dl .m .vp{background:#284A80}
+.dl a small,.dl .vp small{display:block;font-weight:600;font-size:.74rem;opacity:.9;margin-top:2px}
+.dl a:hover,.dl .vp:hover{filter:brightness(1.12)}
 .hz{text-align:center;color:var(--mut);font-weight:700;margin-top:26px}
 .bc{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin:0 auto 24px;font-weight:800;font-size:1.25rem}
 .bc a{color:#2B3346;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 20px;box-shadow:0 2px 6px rgba(20,30,50,.06)}
@@ -73,7 +73,7 @@ const KANDILLER = [
   pano:{baslik:"Üç Ayların Müjdesi",onek:"Kandil-Panolari-Regaip-Kandili-Uc-Aylarin-Mujdesi",sayfa:{"170x85":29,"120x60":20},aciklama:"Ortada gece mihrabında zincirle asılı cam cami kandili, hilal, Recep-Şaban-Ramazan etiketleri ve Bakara 186; takvim yaprağı kartlarında kandilin anlamı, üç aylar, Tevbe 36, kandil adının kökeni, Recep duası; kandil simidi tabakları, kandil zinciri bordür."},lise:{baslik:"Rahmet Mevsimi",onek:"Kandil-Panolari-Regaip-Kandili-Rahmet-Mevsimi-Lise",sayfa:{"170x85":29,"120x60":20},aciklama:"Lise düzeyi: regâib kavramı, haram aylar (Tevbe 36), sağır ay Recep, Mü’min 60, kandil adının II. Selim dönemindeki kaynağı, İnşirâh 7-8, düşün-tartış."}},
  {k:"mirac",ad:"Miraç Kandili",ay:"27 Recep · Bu yıl: 4 Ocak 2027",c:"#274D83",
   pano:{baslik:"Göğe Yükseliş",onek:"Kandil-Panolari-Mirac-Kandili-Goge-Yukselis",sayfa:{"170x85":41,"120x60":23},aciklama:"Ortada yedi kat gök (her katta karşılaşılan peygamber), Kubbetü’s-Sahra ve İsrâ 1; iki yanda 6 resimli vitray pencerede Hüzün Yılı’ndan kandil gecesine olayın akışı; Mekke-Kudüs haritası, beş vakit levhası, Miraç’ın üç hediyesi ve ellerinde kandil tutan çocuklar."},
-  video:{baslik:"Göğe Yükseliş: Sesli Anlatım",onek:"Mirac-Goge-Yukselis",kapak:"mirac-video.jpg",ad:"Miraç - Göğe Yükseliş",sure:"6 dk 22 sn",mb:{video:"55 MB",tahta:"18 MB"},aciklama:"Sınıfta izletmek için: Hüzün Yılı, haritada Mekke’den Kudüs’e İsrâ yolculuğu, Miraç ve üç hediyesi, Hz. Ebû Bekir’in tasdiki. Sonunda 25 saniye düşünme süreli üç soru var."},lise:{baslik:"Yücelişin Yolu",onek:"Kandil-Panolari-Mirac-Kandili-Yucelisin-Yolu-Lise",sayfa:{"170x85":28,"120x60":21},aciklama:"Lise düzeyi: İsrâ ve Miraç farkı, Hüzün Yılı bağlamı, Necm 13-18, Ebû Bekir es-Sıddîk, üç hediye (Ankebût 45, Bakara 286), Mescid-i Aksâ."}},
+  video:{baslik:"Göğe Yükseliş: Sesli Anlatım",onek:"Mirac-Goge-Yukselis",kapak:"mirac-video.jpg",ad:"Miraç - Göğe Yükseliş",sure:"6 dk 22 sn",mb:{video:"63 MB",tahta:"18 MB"},aciklama:"Sınıfta izletmek için: Hüzün Yılı, haritada Mekke’den Kudüs’e İsrâ yolculuğu, Miraç ve üç hediyesi, Hz. Ebû Bekir’in tasdiki. Sonunda 25 saniye düşünme süreli üç soru var."},lise:{baslik:"Yücelişin Yolu",onek:"Kandil-Panolari-Mirac-Kandili-Yucelisin-Yolu-Lise",sayfa:{"170x85":28,"120x60":21},aciklama:"Lise düzeyi: İsrâ ve Miraç farkı, Hüzün Yılı bağlamı, Necm 13-18, Ebû Bekir es-Sıddîk, üç hediye (Ankebût 45, Bakara 286), Mescid-i Aksâ."}},
  {k:"berat",ad:"Berat Kandili",ay:"15 Şaban · Bu yıl: 22 Ocak 2027",c:"#A73061",
   pano:{baslik:"Affın Müjdesi",onek:"Kandil-Panolari-Berat-Kandili-Affin-Mujdesi",sayfa:{"170x85":30,"120x60":20},aciklama:"Ortada mühürlü Berat fermanı (Zümer 53), iki yanda ve altta mühürlü belge kartları: tövbe, helalleşme, Şaban orucu."},lise:{baslik:"Aklanma Gecesi",onek:"Kandil-Panolari-Berat-Kandili-Aklanma-Gecesi-Lise",sayfa:{"170x85":30,"120x60":20},aciklama:"Lise düzeyi: berâet kavramı, Duhân 3-4 tefsiri, tövbenin şartları, tevbe-i nasûh (Tahrîm 8), kıble değişimi (Bakara 144), Hûd 114, kul hakkı."}},
  {k:"kadir",ad:"Kadir Gecesi",ay:"27 Ramazan · Bu yıl: 5 Mart 2027",c:"#90692A",
@@ -97,8 +97,9 @@ function izle(q){var v=q.video,d=document.createElement('div');d.className='pc';
  var mp='href="'+v.onek+'-Sesli-Video.mp4"',ht='href="'+v.onek+'-Akilli-Tahta.html"';
  d.innerHTML='<div class="et">'+q.ad+' · Video ve akıllı tahta · '+v.sure+'</div><h3>'+v.baslik+'</h3><p class="ds">'+v.aciklama+'</p>'+
   '<video class="pv" style="cursor:auto;aspect-ratio:16/9;background:#0a1030" controls playsinline preload="none" poster="onizleme/'+v.kapak+'" src="'+v.onek+'-Sesli-Video.mp4"></video>'+
-  '<div class="dl"><div class="col m"><h4>Video</h4><a '+mp+' download="'+v.ad+' (video).mp4" data-sayac="indir">⬇ Videoyu indir<small>MP4 · '+v.mb.video+'</small></a></div>'+
+  '<div class="dl"><div class="col m"><h4>Video</h4><a '+mp+' download="'+v.ad+' (video).mp4" data-sayac="indir">⬇ Videoyu indir<small>MP4 · '+v.mb.video+' · internetsiz oynar</small></a><button type="button" class="vp">↗ Videoyu paylaş<small>Bağlantıyı gönder</small></button></div>'+
   '<div class="col m"><h4>Akıllı tahta (internetsiz çalışır)</h4><a '+ht+' target="_blank" rel="noopener">▶ Tahtada aç<small>Sahne atlama, altyazı, cevap düğmesi</small></a><a '+ht+' download="'+v.ad+' (akıllı tahta).html">⬇ İndir<small>HTML · '+v.mb.tahta+'</small></a></div></div>';
+ d.querySelector('.vp').onclick=function(){var b=d.querySelector('.pyl');if(b)b.click();};
  return d;}
 function route(){
  var h=location.hash.slice(1),q=KANDILLER.filter(function(x){return x.k===h})[0];
