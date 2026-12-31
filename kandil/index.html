@@ -52,6 +52,7 @@ main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:28px 16px 40px}
 footer{text-align:center;color:var(--mut);font-size:.85rem;padding:18px 12px 24px;border-top:1px solid var(--line);background:#fbfaf7}
 footer b{color:var(--ink)}
 @media (max-width:640px){.dl{grid-template-columns:1fr}}
+.sy{margin:0 0 14px;text-align:center}.sy a{display:inline-block;background:#9B4A12;color:#fff;font-weight:800;text-decoration:none;border-radius:999px;padding:10px 20px}.sy a:hover{filter:brightness(1.1)}
 </style><link rel="stylesheet" href="/dkab/ortak/tasarim.css">
 </head><body>
 <header>
@@ -70,7 +71,7 @@ footer b{color:var(--ink)}
 // Kandiller hicri yıl sırasıyla. Hazır olanlarda pano:{baslik,onek,sayfa,aciklama}
 const KANDILLER = [
  {k:"mevlid",ad:"Mevlid Kandili",ay:"12 Rebîülevvel · Bu yıl: 13 Ağustos 2027",c:"#347557",
-  pano:{baslik:"Hoş Geldin Ey Nebi",sunum:"Mevlid-Yedi-Yaprakli-Gul-Akilli-Tahta.html",sunumBilgi:{kim:"ortaokul",slayt:28,mb:11,ad:"Mevlid - Yedi Yapraklı Gül (ortaokul).html"},onek:"Kandil-Panolari-Mevlid-Kandili-Hos-Geldin-Ey-Nebi",sayfa:{"170x85":50,"120x60":29},aciklama:"Ortada güllü kemer ve gülabdan (Enbiyâ 107); çevresinde 571’den 632’ye sekiz hayat madalyonu; Peygamberimizin ailesi, Süleyman Çelebi’nin Mevlidi, altı güzel ahlak kartı ve dantelli kandil kartları."},lise:{baslik:"Âlemlere Rahmet",sunum:"Mevlid-Alemlere-Rahmet-Akilli-Tahta.html",sunumBilgi:{kim:"lise",slayt:27,mb:6,ad:"Mevlid - Âlemlere Rahmet (lise).html"},onek:"Kandil-Panolari-Mevlid-Kandili-Alemlere-Rahmet-Lise",sayfa:{"170x85":39,"120x60":25},aciklama:"Lise düzeyi: mevlid kavramı, Ahzâb 21, Hılfu’l-fudûl, Vesîletü’n-Necât (1409), Kökböri (1207) ve III. Murad (1588) merasimleri, Kalem 4, hadis ve düşün-tartış kartları."}},
+  pano:{baslik:"Hoş Geldin Ey Nebi",sunumYer:"mevlid",onek:"Kandil-Panolari-Mevlid-Kandili-Hos-Geldin-Ey-Nebi",sayfa:{"170x85":50,"120x60":29},aciklama:"Ortada güllü kemer ve gülabdan (Enbiyâ 107); çevresinde 571’den 632’ye sekiz hayat madalyonu; Peygamberimizin ailesi, Süleyman Çelebi’nin Mevlidi, altı güzel ahlak kartı ve dantelli kandil kartları."},lise:{baslik:"Âlemlere Rahmet",sunumYer:"mevlid",onek:"Kandil-Panolari-Mevlid-Kandili-Alemlere-Rahmet-Lise",sayfa:{"170x85":39,"120x60":25},aciklama:"Lise düzeyi: mevlid kavramı, Ahzâb 21, Hılfu’l-fudûl, Vesîletü’n-Necât (1409), Kökböri (1207) ve III. Murad (1588) merasimleri, Kalem 4, hadis ve düşün-tartış kartları."}},
  {k:"regaip",ad:"Regaip Kandili",ay:"Recep ayının ilk cuma gecesi · Bu yıl: 2 Aralık 2027",c:"#674497",
   pano:{baslik:"Üç Ayların Müjdesi",onek:"Kandil-Panolari-Regaip-Kandili-Uc-Aylarin-Mujdesi",sayfa:{"170x85":48,"120x60":27},aciklama:"Ortada üç kubbeli cami: Recep ekme, Şaban sulama, Ramazan hasat ayı (Bakara 186); iki yanda kandil simidi tarifi, “kandil” adının hikâyesi, simitli çocuklar ve cam kandiller; altta sekiz çini karo."},lise:{baslik:"Rahmet Mevsimi",onek:"Kandil-Panolari-Regaip-Kandili-Rahmet-Mevsimi-Lise",sayfa:{"170x85":29,"120x60":20},aciklama:"Lise düzeyi: regâib kavramı, haram aylar (Tevbe 36), sağır ay Recep, Mü’min 60, kandil adının II. Selim dönemindeki kaynağı, İnşirâh 7-8, düşün-tartış."}},
  {k:"mirac",ad:"Miraç Kandili",ay:"27 Recep · Bu yıl: 4 Ocak 2027",c:"#274D83",
@@ -104,12 +105,11 @@ function crumbs(parts){var up=parts.length>1?parts[parts.length-2][1]:'../';BC.i
 function detay(q,L2){var p=L2?q.lise:q.pano,kk=q.k+(L2?'l':'');
  var d=document.createElement('div');d.className='pc';d.style.setProperty('--c',q.c);
  function btn(v,s,lab){return '<a href="'+p.onek+'-'+v+'-Pano-'+s+'.pdf" download>⬇ '+lab+'<small>'+p.sayfa[s]+' sayfa · PDF</small></a>';}
- d.innerHTML='<div class="et">'+q.ad+(L2?' · Lise sürümü':' · '+q.ay)+'</div><h3>'+p.baslik+'</h3><p class="ds">'+p.aciklama+'</p>'+
+ d.innerHTML='<div class="et">'+q.ad+(L2?' · Lise sürümü':' · '+q.ay)+'</div><h3>'+p.baslik+'</h3><p class="ds">'+p.aciklama+'</p>'+(p.sunumYer?'<p class="sy"><a href="/dkab/ozel-gun-sunumlari/#'+p.sunumYer+'">Bu konunun akıllı tahta sunumuna git →</a></p>':'')+
   '<div class="tg"><button class="b on" type="button">Bordo pano</button><button class="m" type="button">Mavi pano</button></div>'+
   '<a href="onizleme/'+kk+'-bordo.jpg?v=3" target="_blank" rel="noopener"><img class="pv" alt="Bitmiş pano görünümü" src="onizleme/'+kk+'-bordo.jpg?v=3"></a>'+
   '<div class="dl"><div class="col b"><h4>Bordo panolar için</h4>'+btn('Bordo','170x85','170 × 85 cm')+btn('Bordo','120x60','120 × 60 cm')+'</div>'+
-  '<div class="col m"><h4>Mavi panolar için</h4>'+btn('Mavi','170x85','170 × 85 cm')+btn('Mavi','120x60','120 × 60 cm')+'</div>'+
-  (p.sunum?'<div class="col e"><h4>Akıllı tahta sunumu ('+p.sunumBilgi.kim+')</h4><a href="'+p.sunum+'" target="_blank" rel="noopener">▶ Tahtada aç<small>'+p.sunumBilgi.slayt+' slayt · tarayıcıda açılır</small></a><a href="'+p.sunum+'" download="'+p.sunumBilgi.ad+'">⬇ İndir<small>'+p.sunumBilgi.mb+' MB · internetsiz çalışır</small></a></div>':'')+'</div>';
+  '<div class="col m"><h4>Mavi panolar için</h4>'+btn('Mavi','170x85','170 × 85 cm')+btn('Mavi','120x60','120 × 60 cm')+'</div>'+'</div>';
  var bs=d.querySelectorAll('.tg button'),img=d.querySelector('.pv'),a=img.parentNode;
  bs.forEach(function(b){b.onclick=function(){bs.forEach(function(x){x.classList.remove('on')});b.classList.add('on');
   var f='onizleme/'+kk+'-'+(b.classList.contains('b')?'bordo':'mavi')+'.jpg?v=3';img.src=f;a.href=f;};});
@@ -131,7 +131,7 @@ function route(){
   var g=document.createElement('div');g.className='gr';
   b[1].forEach(function(x,i){var p=x.pano,a=document.createElement(p?'a':'div');a.className='gc uc'+(p?'':' yk');a.style.setProperty('--c',x.c);
    if(p)a.href='#'+x.k;
-   a.innerHTML='<div class="no">'+(i+1)+'</div><div class="vk">'+x.ay+'</div><h4>'+x.ad+'</h4>'+(p?'<img alt="" src="onizleme/'+x.k+'-bordo.jpg?v=3" loading="lazy"><div class="vk">Pano: <b>'+p.baslik+'</b></div>'+(x.lise?'<div class="vk">+ Lise sürümü: <b>'+x.lise.baslik+'</b></div>':'')+(x.video?'<div class="vk">+ <b>Sesli video ve akıllı tahta</b></div>':'')+(p.sunum?'<div class="vk">+ <b>Akıllı tahta sunumu</b></div>':'')+'<span class="go">Panoyu Aç →</span>':'<div class="ph">Hazırlanıyor</div>');
+   a.innerHTML='<div class="no">'+(i+1)+'</div><div class="vk">'+x.ay+'</div><h4>'+x.ad+'</h4>'+(p?'<img alt="" src="onizleme/'+x.k+'-bordo.jpg?v=3" loading="lazy"><div class="vk">Pano: <b>'+p.baslik+'</b></div>'+(x.lise?'<div class="vk">+ Lise sürümü: <b>'+x.lise.baslik+'</b></div>':'')+(x.video?'<div class="vk">+ <b>Sesli video ve akıllı tahta</b></div>':'')+(p.sunumYer?'<div class="vk">+ <b>Akıllı tahta sunumu</b></div>':'')+'<span class="go">Panoyu Aç →</span>':'<div class="ph">Hazırlanıyor</div>');
    g.appendChild(a);});
   L.appendChild(g);});
   if(h==='ucaylar')document.getElementById('ucaylar').scrollIntoView();
