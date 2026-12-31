@@ -100,6 +100,30 @@ const UCAYLAR = [
   pano:{baslik:"Bilgi Dedektifi",onek:"Uc-Aylar-Panolari-5-Bilgi-Dedektifi",sayfa:{"170x85":38,"120x60":26},aciklama:"Üç aylarla ilgili sekiz söz, sekiz dosya: doğru mu, yanlış mı, aslı yok mu? Ortada büyüteç ve Hucurât 6; altta ayak izlerinde bilgiyi araştırmanın altı adımı."},
   lise:{baslik:"Kaynağı Ne?",onek:"Uc-Aylar-Panolari-5-Kaynagi-Ne-Lise",sayfa:{"170x85":40,"120x60":25},aciklama:"Lise düzeyi: üç aylarla ilgili sekiz rivayet, sahih, zayıf ve uydurma ayrımıyla; metin, kaynak, sened, hüküm, Kur’an’a uygunluk ve sonuç basamakları."}}
 ];
+// Mevlid panoları: yedi ayrı konu, her biri ortaokul ve lise. Panolardaki karekodlar #mevlidler1 … #mevlidler7 adreslerini açar, adları değiştirmeyin.
+const MEVLIDLER = [
+ {k:"mevlidler1",ad:"Hilye",ay:"Mevlid Kandili",c:"#A73A4A",
+  pano:{baslik:"Gül Yüzlü Nebi",onek:"Mevlid-Panolari-1-Gul-Yuzlu-Nebi",sayfa:{"170x85":37,"120x60":24},aciklama:"Peygamberimiz sözlerle anlatılıyor. Ortada Kalem 4 ayetli hilye levhası; iki yanda boyu, bakışı, dostluğu gibi özellikleri, hilyenin bölümleri, hat yazılı ismi ve salavat. Resimlerde insan yok."},
+  lise:{baslik:"Sözle Çizilen Portre",onek:"Mevlid-Panolari-1-Sozle-Cizilen-Portre-Lise",sayfa:{"170x85":39,"120x60":24},aciklama:"Lise düzeyi: hilye nedir, kaynağı, neden yazıldı; sureti ve sîreti, levhanın bölümleri, Hâfız Osman ve hilye geleneği, hat yazılı isim ve salavat."}},
+ {k:"mevlidler2",ad:"Bir Gün",ay:"Mevlid Kandili",c:"#2D4F9E",
+  pano:{baslik:"Peygamberimle Bir Gün",onek:"Mevlid-Panolari-2-Peygamberimle-Bir-Gun",sayfa:{"170x85":40,"120x60":28},aciklama:"Seherden geceye sekiz çalar saat, sekiz güzel alışkanlık. Ortada günün sekiz vaktini gösteren disk ve Ahzâb 21; altta Allah, aile, kendisi ve insanlar için ayrılan vakitler."},
+  lise:{baslik:"Bir Günün Sünneti",onek:"Mevlid-Panolari-2-Bir-Gunun-Sunneti-Lise",sayfa:{"170x85":39,"120x60":29},aciklama:"Lise düzeyi: günün sekiz vaktindeki sünnetler hadis kaynaklarıyla; ortada gün diski ve Ahzâb 21, altta ibadet, aile, kendisi ve toplum için ayrılan vakitler."}},
+ {k:"mevlidler3",ad:"Telefon",ay:"Mevlid Kandili",c:"#1F6F8B",
+  pano:{baslik:"Kalbine Yükle",onek:"Mevlid-Panolari-3-Kalbine-Yukle",sayfa:{"170x85":39,"120x60":21},aciklama:"Ortada ekranında Ahzâb 56 bulunan bir telefon ve dokuz güzel davranış uygulaması; çevresinde hadislerden altı bildirim, açık ve kapalı ayarlar, kalbin pilleri."},
+  lise:{baslik:"Kendini Güncelle",onek:"Mevlid-Panolari-3-Kendini-Guncelle-Lise",sayfa:{"170x85":37,"120x60":24},aciklama:"Lise düzeyi: iletişim, öğretmek, emek, nezaket, dikkat ve çevre bildirimleri kaynaklarıyla; sabır, emanet, irade ayarları ve dört pil."}},
+ {k:"mevlidler4",ad:"Dünya",ay:"Mevlid Kandili",c:"#2E7D46",
+  pano:{baslik:"Dünyada Mevlid",onek:"Mevlid-Panolari-4-Dunyada-Mevlid",sayfa:{"170x85":39,"120x60":28},aciklama:"Ayaklı kürenin çevresinde on iki ülkede mevlid geleneği: Türkiye’den Endonezya’ya on iki bendir kartı. Ortada Sebe’ 28."},
+  lise:{baslik:"Bir Doğum Bin Dil",onek:"Mevlid-Panolari-4-Bir-Dogum-Bin-Dil-Lise",sayfa:{"170x85":40,"120x60":28},aciklama:"Lise düzeyi: on iki ülkenin mevlid metinleri ve gelenekleri, dört dilde mevlid kelimesi ve evrensel çağrı (Sebe’ 28)."}},
+ {k:"mevlidler5",ad:"Güneş",ay:"Mevlid Kandili",c:"#C9851A",
+  pano:{baslik:"Bir Güneş Doğdu",onek:"Mevlid-Panolari-5-Bir-Gunes-Dogdu",sayfa:{"170x85":43,"120x60":23},aciklama:"İslam’dan önce ve sonra: sekiz yapboz çiftinde putlardan tevhide, kavgadan kardeşliğe değişim. Ortada güneş ve Ahzâb 45-46."},
+  lise:{baslik:"Karanlıktan Nura",onek:"Mevlid-Panolari-5-Karanliktan-Nura-Lise",sayfa:{"170x85":41,"120x60":24},aciklama:"Lise düzeyi: şirk, kan davası, faiz, miras ve kölelik gibi sekiz konuda Câhiliye’den İslam’a değişim, ayetlerle; ilk vahiy ve Veda Hutbesi."}},
+ {k:"mevlidler6",ad:"Ailesi",ay:"Mevlid Kandili",c:"#A73061",
+  pano:{baslik:"Güller Ailesi",onek:"Mevlid-Panolari-6-Guller-Ailesi",sayfa:{"170x85":34,"120x60":18},aciklama:"Peygamberimizin ailesi: ortada yedi evladının adını taşıyan yedi güllü ağaç ve Ahzâb 33; çevresinde anne babası, dedesi, sütannesi, eşleri, damatları ve torunları için on iki madalyon. Resimlerde insan yok."},
+  lise:{baslik:"Saadet Hanesi",onek:"Mevlid-Panolari-6-Saadet-Hanesi-Lise",sayfa:{"170x85":34,"120x60":18},aciklama:"Lise düzeyi: üç oğul, dört kız; dedesinden kız torunu Ümâme’ye on iki yakını, kısa bilgilerle. Ortada Ahzâb 33."}},
+ {k:"mevlidler7",ad:"Hayatı",ay:"Mevlid Kandili",c:"#674497",
+  pano:{baslik:"İnci İnci Siyer",onek:"Mevlid-Panolari-7-Inci-Inci-Siyer",sayfa:{"170x85":39,"120x60":21},aciklama:"Peygamberimizin kronolojik hayatı: 63 yılı gösteren 63 incili gerdanlık ve Enbiyâ 107; solda Mekke, sağda Medine yılları, doğumundan vefatına on altı olay. Resimlerde insan yok."},
+  lise:{baslik:"Nebevî Kronoloji",onek:"Mevlid-Panolari-7-Nebevi-Kronoloji-Lise",sayfa:{"170x85":39,"120x60":20},aciklama:"Lise düzeyi: 571’den 632’ye on altı olay tarih ve ayrıntılarıyla; 40, 13 ve 10 yıllık dönemler, Enbiyâ 107."}}
+];
 const L=document.getElementById('list'),BC=document.getElementById('bc');
 function crumbs(parts){var up=parts.length>1?parts[parts.length-2][1]:'../';BC.innerHTML='<a class="gb" href="'+up+'">← Geri</a><a href="../">⌂ Ana sayfa</a>'+parts.map(function(x,i){return '<span class="s">›</span>'+(i<parts.length-1?'<a href="'+x[1]+'">'+x[0]+'</a>':'<b>'+x[0]+'</b>');}).join('');}
 function detay(q,L2){var p=L2?q.lise:q.pano,kk=q.k+(L2?'l':'');
@@ -123,10 +147,10 @@ function izle(q){var v=q.video,d=document.createElement('div');d.className='pc';
  d.querySelector('.vp').onclick=function(){var b=d.querySelector('.pyl');if(b)b.click();};
  return d;}
 function route(){
- var h=location.hash.slice(1),q=KANDILLER.concat(UCAYLAR).filter(function(x){return x.k===h})[0];
+ var h=location.hash.slice(1),q=KANDILLER.concat(UCAYLAR,MEVLIDLER).filter(function(x){return x.k===h})[0];
  L.innerHTML='';window.scrollTo(0,0);
  if(!q){crumbs([['Kandil Panoları','#']]);
-  [['Üç Aylar Panoları',UCAYLAR,'ucaylar'],['Kandil Panoları',KANDILLER,'']].forEach(function(b){
+  [['Üç Aylar Panoları',UCAYLAR,'ucaylar'],['Kandil Panoları',KANDILLER,''],['Mevlid Panoları',MEVLIDLER,'mevlidler']].forEach(function(b){
   var bh=document.createElement('h2');bh.className='bh';bh.textContent=b[0];if(b[2])bh.id=b[2];L.appendChild(bh);
   var g=document.createElement('div');g.className='gr';
   b[1].forEach(function(x,i){var p=x.pano,a=document.createElement(p?'a':'div');a.className='gc uc'+(p?'':' yk');a.style.setProperty('--c',x.c);
@@ -134,9 +158,9 @@ function route(){
    a.innerHTML='<div class="no">'+(i+1)+'</div><div class="vk">'+x.ay+'</div><h4>'+x.ad+'</h4>'+(p?'<img alt="" src="onizleme/'+x.k+'-bordo.jpg?v=3" loading="lazy"><div class="vk">Pano: <b>'+p.baslik+'</b></div>'+(x.lise?'<div class="vk">+ Lise sürümü: <b>'+x.lise.baslik+'</b></div>':'')+(x.video?'<div class="vk">+ <b>Sesli video ve akıllı tahta</b></div>':'')+(p.sunumYer?'<div class="vk">+ <b>Akıllı tahta sunumu</b></div>':'')+'<span class="go">Panoyu Aç →</span>':'<div class="ph">Hazırlanıyor</div>');
    g.appendChild(a);});
   L.appendChild(g);});
-  if(h==='ucaylar')document.getElementById('ucaylar').scrollIntoView();
+  if(h==='ucaylar'||h==='mevlidler')document.getElementById(h).scrollIntoView();
   return;}
- crumbs([['Kandil Panoları','#']].concat(UCAYLAR.indexOf(q)<0?[]:[['Üç Aylar','#ucaylar']],[[q.ad,'#'+q.k]]));
+ crumbs([['Kandil Panoları','#']].concat(UCAYLAR.indexOf(q)<0?[]:[['Üç Aylar','#ucaylar']],MEVLIDLER.indexOf(q)<0?[]:[['Mevlid','#mevlidler']],[[q.ad,'#'+q.k]]));
  if(q.video)L.appendChild(izle(q));
  if(q.pano){L.appendChild(detay(q));if(q.lise)L.appendChild(detay(q,true));}else L.innerHTML='<p class="hz">Bu kandilin panosu hazırlanıyor.</p>';}
 window.addEventListener('hashchange',route);route();
