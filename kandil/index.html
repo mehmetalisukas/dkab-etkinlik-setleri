@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kandil ve Üç Aylar Panoları · Mehmet Ali Sukas</title>
+<title>Üç Aylar ve Kandil Panoları · Mehmet Ali Sukas</title>
 <style>
 *{box-sizing:border-box}
 :root{--ink:#1d2433;--mut:#667085;--bg:#f4f2ee;--line:#e4dfd5;--gold:#A88536}
@@ -54,8 +54,8 @@ footer b{color:var(--ink)}
 </style><link rel="stylesheet" href="/dkab/ortak/tasarim.css">
 </head><body>
 <header>
- <h1>Kandil ve Üç Aylar Panoları</h1>
- <p>Her kandil ve üç aylar için yazdır-kes-as pano paketleri · 170×85 ve 120×60 cm</p>
+ <h1>Üç Aylar ve Kandil Panoları</h1>
+ <p>Üç aylar ve her kandil için yazdır-kes-as pano paketleri · 170×85 ve 120×60 cm</p>
 </header>
 <main>
  <nav class="bc" id="bc"></nav>
@@ -124,7 +124,7 @@ function route(){
  var h=location.hash.slice(1),q=KANDILLER.concat(UCAYLAR).filter(function(x){return x.k===h})[0];
  L.innerHTML='';window.scrollTo(0,0);
  if(!q){crumbs([['Kandil Panoları','#']]);
-  [['Kandiller',KANDILLER,''],['Üç Aylar Panoları',UCAYLAR,'ucaylar']].forEach(function(b){
+  [['Üç Aylar Panoları',UCAYLAR,'ucaylar'],['Kandil Panoları',KANDILLER,'']].forEach(function(b){
   var bh=document.createElement('h2');bh.className='bh';bh.textContent=b[0];if(b[2])bh.id=b[2];L.appendChild(bh);
   var g=document.createElement('div');g.className='gr';
   b[1].forEach(function(x,i){var p=x.pano,a=document.createElement(p?'a':'div');a.className='gc uc'+(p?'':' yk');a.style.setProperty('--c',x.c);
