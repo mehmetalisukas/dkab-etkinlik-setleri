@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kandil Panoları · Mehmet Ali Sukas</title>
+<title>Kandil ve Üç Aylar Panoları · Mehmet Ali Sukas</title>
 <style>
 *{box-sizing:border-box}
 :root{--ink:#1d2433;--mut:#667085;--bg:#f4f2ee;--line:#e4dfd5;--gold:#A88536}
@@ -29,6 +29,7 @@ main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:28px 16px 40px}
 .dl .b a{background:#82263B}.dl .m a,.dl .m .vp{background:#284A80}
 .dl a small,.dl .vp small{display:block;font-weight:600;font-size:.74rem;opacity:.9;margin-top:2px}
 .dl a:hover,.dl .vp:hover{filter:brightness(1.12)}
+.bh{text-align:center;font-size:1.7rem;margin:8px 0 18px;color:#2B3346}.gr+.bh{margin-top:40px}
 .hz{text-align:center;color:var(--mut);font-weight:700;margin-top:26px}
 .bc{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin:0 auto 24px;font-weight:800;font-size:1.25rem}
 .bc a{color:#2B3346;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 20px;box-shadow:0 2px 6px rgba(20,30,50,.06)}
@@ -53,8 +54,8 @@ footer b{color:var(--ink)}
 </style><link rel="stylesheet" href="/dkab/ortak/tasarim.css">
 </head><body>
 <header>
- <h1>Kandil Panoları</h1>
- <p>Her kandil için ayrı, yazdır-kes-as pano paketi · 170×85 ve 120×60 cm</p>
+ <h1>Kandil ve Üç Aylar Panoları</h1>
+ <p>Her kandil ve üç aylar için yazdır-kes-as pano paketleri · 170×85 ve 120×60 cm</p>
 </header>
 <main>
  <nav class="bc" id="bc"></nav>
@@ -79,6 +80,24 @@ const KANDILLER = [
  {k:"kadir",ad:"Kadir Gecesi",ay:"27 Ramazan · Bu yıl: 5 Mart 2027",c:"#90692A",
   pano:{baslik:"Bin Aydan Hayırlı",onek:"Kandil-Panolari-Kadir-Gecesi-Bin-Aydan-Hayirli",sayfa:{"170x85":43,"120x60":27},aciklama:"Ortada açık Mushaf’ta Kadr suresi ve meali; asılı altı fener, Ramazan’ın son on gecesi, “bir gece, bir ömür” levhası ve sekiz kitapta Kur’an’ın vahiyden bugüne yolculuğu."},lise:{baslik:"Kur’an’ın İndiği Gece",onek:"Kandil-Panolari-Kadir-Gecesi-Kurani-Indigi-Gece-Lise",sayfa:{"170x85":33,"120x60":23},aciklama:"Lise düzeyi: Bakara 185, inzâl ve tenzîl, ilk vahiy (Alak 1), af duası, kadr kavramı, son on gece, ihya ve itikâf."}}
 ];
+// Üç Aylar panoları: beş ayrı konu, her biri ortaokul ve lise. Panolardaki karekodlar #ucaylar1 … #ucaylar5 adreslerini açar, adları değiştirmeyin.
+const UCAYLAR = [
+ {k:"ucaylar1",ad:"Metro Hattı",ay:"Recep · Şaban · Ramazan",c:"#1F6F8B",
+  pano:{baslik:"Üç Aylar Hattı",onek:"Uc-Aylar-Panolari-1-Uc-Aylar-Hatti",sayfa:{"170x85":46,"120x60":26},aciklama:"Üç aylar bir metro hattı: Niyet durağından Bayram durağına on bir durak, dört kandil. Ortada vagon ve Haşr 18; altta tutamak biçimli altı görev kartı ile yolcu çocuklar."},
+  lise:{baslik:"Rahmet Rotası",onek:"Uc-Aylar-Panolari-1-Rahmet-Rotasi-Lise",sayfa:{"170x85":44,"120x60":25},aciklama:"Lise düzeyi: haram ay (Tevbe 36), regâib kavramı, İsrâ 1, orucun farz oluşu (Bakara 183), Kadir gecesi ve itikâf durakları; muhasebe, süreklilik, dikkat ve dayanışma kartları."}},
+ {k:"ucaylar2",ad:"Gök Takvimi",ay:"Recep · Şaban · Ramazan",c:"#2D4F9E",
+  pano:{baslik:"Gökteki Takvim",onek:"Uc-Aylar-Panolari-2-Gokteki-Takvim",sayfa:{"170x85":40,"120x60":29},aciklama:"Ortada on iki hicri ayı ve ayın otuz gecesini gösteren gök takvimi, içinde Yûnus 5; iki yanda rasathane kubbesi biçimli on iki kart: hilal, evreler, dolunay, usturlap, iki takvim."},
+  lise:{baslik:"Ayın Matematiği",onek:"Uc-Aylar-Panolari-2-Ayin-Matematigi-Lise",sayfa:{"170x85":40,"120x60":29},aciklama:"Lise düzeyi: Tevbe 36, kavuşum ayı, 354 ve 365 gün farkı, 33 yıllık döngü, rü’yet ve hesap, 1978 İstanbul ölçütü, nesî, rasathane ve vakit bilinci."}},
+ {k:"ucaylar3",ad:"Gazete",ay:"Recep · Şaban · Ramazan",c:"#A73A4A",
+  pano:{baslik:"Üç Aylar Postası",onek:"Uc-Aylar-Panolari-3-Uc-Aylar-Postasi",sayfa:{"170x85":37,"120x60":28},aciklama:"Üç aylar bir gazetenin ilk sayfasında: manşet, Bakara 185 ve hava durumu; çevresinde mahya, davulcu, diş kirası, surre kervanı ve tekne orucu haberleri, küçük ilanlar ve pullar."},
+  lise:{baslik:"Üç Aylar Gündemi",onek:"Uc-Aylar-Panolari-3-Uc-Aylar-Gundemi-Lise",sayfa:{"170x85":38,"120x60":28},aciklama:"Lise düzeyi, kültür ve tarih sayısı: mahya, huzur dersleri, diş kirası, surre alayı, kandil adının kaynağı, ilk Regaip kutlaması ve arşivden üç tarih (1588, 1722, 1759)."}},
+ {k:"ucaylar4",ad:"Futbol Sahası",ay:"Recep · Şaban · Ramazan",c:"#2E7D46",
+  pano:{baslik:"Kalbimin Takımı",onek:"Uc-Aylar-Panolari-4-Kalbimin-Takimi",sayfa:{"170x85":47,"120x60":29},aciklama:"Sahada on bir forma, on bir güzel davranış; ortada İnşirâh 7-8. Recep ısınma, Şaban antrenman, Ramazan büyük maç; iki yanda armalar ve hakem kartları."},
+  lise:{baslik:"İrade Kampı",onek:"Uc-Aylar-Panolari-4-Irade-Kampi-Lise",sayfa:{"170x85":48,"120x60":28},aciklama:"Lise düzeyi: plan, sabır, dürüstlük, odak, infak, tefekkür ve tövbe formaları; dayanıklılık, kondisyon, rakip analizi ve takım ruhu armaları; hedef takva, ödül bayram."}},
+ {k:"ucaylar5",ad:"Dedektif",ay:"Recep · Şaban · Ramazan",c:"#8A6420",
+  pano:{baslik:"Bilgi Dedektifi",onek:"Uc-Aylar-Panolari-5-Bilgi-Dedektifi",sayfa:{"170x85":38,"120x60":26},aciklama:"Üç aylarla ilgili sekiz söz, sekiz dosya: doğru mu, yanlış mı, aslı yok mu? Ortada büyüteç ve Hucurât 6; altta ayak izlerinde bilgiyi araştırmanın altı adımı."},
+  lise:{baslik:"Kaynağı Ne?",onek:"Uc-Aylar-Panolari-5-Kaynagi-Ne-Lise",sayfa:{"170x85":40,"120x60":25},aciklama:"Lise düzeyi: üç aylarla ilgili sekiz rivayet, sahih, zayıf ve uydurma ayrımıyla; metin, kaynak, sened, hüküm, Kur’an’a uygunluk ve sonuç basamakları."}}
+];
 const L=document.getElementById('list'),BC=document.getElementById('bc');
 function crumbs(parts){var up=parts.length>1?parts[parts.length-2][1]:'../';BC.innerHTML='<a class="gb" href="'+up+'">← Geri</a><a href="../">⌂ Ana sayfa</a>'+parts.map(function(x,i){return '<span class="s">›</span>'+(i<parts.length-1?'<a href="'+x[1]+'">'+x[0]+'</a>':'<b>'+x[0]+'</b>');}).join('');}
 function detay(q,L2){var p=L2?q.lise:q.pano,kk=q.k+(L2?'l':'');
@@ -102,16 +121,20 @@ function izle(q){var v=q.video,d=document.createElement('div');d.className='pc';
  d.querySelector('.vp').onclick=function(){var b=d.querySelector('.pyl');if(b)b.click();};
  return d;}
 function route(){
- var h=location.hash.slice(1),q=KANDILLER.filter(function(x){return x.k===h})[0];
+ var h=location.hash.slice(1),q=KANDILLER.concat(UCAYLAR).filter(function(x){return x.k===h})[0];
  L.innerHTML='';window.scrollTo(0,0);
  if(!q){crumbs([['Kandil Panoları','#']]);
+  [['Kandiller',KANDILLER,''],['Üç Aylar Panoları',UCAYLAR,'ucaylar']].forEach(function(b){
+  var bh=document.createElement('h2');bh.className='bh';bh.textContent=b[0];if(b[2])bh.id=b[2];L.appendChild(bh);
   var g=document.createElement('div');g.className='gr';
-  KANDILLER.forEach(function(x,i){var p=x.pano,a=document.createElement(p?'a':'div');a.className='gc uc'+(p?'':' yk');a.style.setProperty('--c',x.c);
+  b[1].forEach(function(x,i){var p=x.pano,a=document.createElement(p?'a':'div');a.className='gc uc'+(p?'':' yk');a.style.setProperty('--c',x.c);
    if(p)a.href='#'+x.k;
    a.innerHTML='<div class="no">'+(i+1)+'</div><div class="vk">'+x.ay+'</div><h4>'+x.ad+'</h4>'+(p?'<img alt="" src="onizleme/'+x.k+'-bordo.jpg?v=3" loading="lazy"><div class="vk">Pano: <b>'+p.baslik+'</b></div>'+(x.lise?'<div class="vk">+ Lise sürümü: <b>'+x.lise.baslik+'</b></div>':'')+(x.video?'<div class="vk">+ <b>Sesli video ve akıllı tahta</b></div>':'')+'<span class="go">Panoyu Aç →</span>':'<div class="ph">Hazırlanıyor</div>');
    g.appendChild(a);});
-  L.appendChild(g);return;}
- crumbs([['Kandil Panoları','#'],[q.ad,'#'+q.k]]);
+  L.appendChild(g);});
+  if(h==='ucaylar')document.getElementById('ucaylar').scrollIntoView();
+  return;}
+ crumbs([['Kandil Panoları','#']].concat(UCAYLAR.indexOf(q)<0?[]:[['Üç Aylar','#ucaylar']],[[q.ad,'#'+q.k]]));
  if(q.video)L.appendChild(izle(q));
  if(q.pano){L.appendChild(detay(q));if(q.lise)L.appendChild(detay(q,true));}else L.innerHTML='<p class="hz">Bu kandilin panosu hazırlanıyor.</p>';}
 window.addEventListener('hashchange',route);route();
