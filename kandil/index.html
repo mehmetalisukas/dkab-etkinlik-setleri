@@ -100,7 +100,7 @@ const UCAYLAR = [
   pano:{baslik:"Bilgi Dedektifi",sunumYer:"ucaylar",onek:"Uc-Aylar-Panolari-5-Bilgi-Dedektifi",sayfa:{"170x85":38,"120x60":26},aciklama:"Üç aylarla ilgili sekiz söz, sekiz dosya: doğru mu, yanlış mı, aslı yok mu? Ortada büyüteç ve Hucurât 6; altta ayak izlerinde bilgiyi araştırmanın altı adımı."},
   lise:{baslik:"Kaynağı Ne?",sunumYer:"ucaylar",onek:"Uc-Aylar-Panolari-5-Kaynagi-Ne-Lise",sayfa:{"170x85":40,"120x60":25},aciklama:"Lise düzeyi: üç aylarla ilgili sekiz rivayet, sahih, zayıf ve uydurma ayrımıyla; metin, kaynak, sened, hüküm, Kur’an’a uygunluk ve sonuç basamakları."}}
 ];
-// Mevlid panoları: yedi ayrı konu, her biri ortaokul ve lise. Panolardaki karekodlar #mevlidler1 … #mevlidler7 adreslerini açar, adları değiştirmeyin.
+// Mevlid panoları: ilk yedi konu ortaokul ve lise, sekizinci tek sürüm. Panolardaki karekodlar #mevlidler1 … #mevlidler8 ve mevlid/#1 … #8 adreslerini açar, adları değiştirmeyin.
 const MEVLIDLER = [
  {k:"mevlidler1",ad:"Hilye",ay:"Mevlid Kandili",c:"#A73A4A",
   pano:{baslik:"Gül Yüzlü Nebi",onek:"Mevlid-Panolari-1-Gul-Yuzlu-Nebi",sayfa:{"170x85":37,"120x60":24},aciklama:"Peygamberimiz sözlerle anlatılıyor. Ortada Kalem 4 ayetli hilye levhası; iki yanda boyu, bakışı, dostluğu gibi özellikleri, hilyenin bölümleri, hat yazılı ismi ve salavat. Resimlerde insan yok."},
@@ -122,7 +122,10 @@ const MEVLIDLER = [
   lise:{baslik:"Saadet Hanesi",onek:"Mevlid-Panolari-6-Saadet-Hanesi-Lise",sayfa:{"170x85":34,"120x60":18},aciklama:"Lise düzeyi: üç oğul, dört kız; dedesinden kız torunu Ümâme’ye on iki yakını, kısa bilgilerle. Ortada Ahzâb 33."}},
  {k:"mevlidler7",ad:"Hayatı",ay:"Mevlid Kandili",c:"#674497",
   pano:{baslik:"İnci İnci Siyer",onek:"Mevlid-Panolari-7-Inci-Inci-Siyer",sayfa:{"170x85":39,"120x60":21},aciklama:"Peygamberimizin kronolojik hayatı: 63 yılı gösteren 63 incili gerdanlık ve Enbiyâ 107; solda Mekke, sağda Medine yılları, doğumundan vefatına on altı olay. Resimlerde insan yok."},
-  lise:{baslik:"Nebevî Kronoloji",onek:"Mevlid-Panolari-7-Nebevi-Kronoloji-Lise",sayfa:{"170x85":39,"120x60":20},aciklama:"Lise düzeyi: 571’den 632’ye on altı olay tarih ve ayrıntılarıyla; 40, 13 ve 10 yıllık dönemler, Enbiyâ 107."}}
+  lise:{baslik:"Nebevî Kronoloji",onek:"Mevlid-Panolari-7-Nebevi-Kronoloji-Lise",sayfa:{"170x85":39,"120x60":20},aciklama:"Lise düzeyi: 571’den 632’ye on altı olay tarih ve ayrıntılarıyla; 40, 13 ve 10 yıllık dönemler, Enbiyâ 107."}},
+ {k:"mevlidler8",ad:"Süleyman Çelebi",ay:"Mevlid Kandili",c:"#8E0C1E",
+  pano:{baslik:"Altı Asırlık Merhaba",sunumYer:"suleymancelebi",onek:"Mevlid-Panolari-8-Alti-Asirlik-Merhaba",sayfa:{"170x85":38,"120x60":26},aciklama:"Süleyman Çelebi’nin Mevlid’i: sekiz buhurdan kartta bahirlerin törenlerde okunan metni, bahir öncesi salavat çağrıları, nerede ayağa kalkılıp ne söyleneceği. Ortada Bursa Ulucami; her kartta o bahrin okunuşunu açan karekod.",
+   ek:[["mevlid/#1","▶ Bahirleri dinle","Karekodların açtığı sayfa · internet gerekir",0],["Mevlid-Okuma-Kitapcigi.pdf","⬇ Mevlid Okuma Kitapçığı","11 sayfa · PDF",1]]}}
 ];
 const L=document.getElementById('list'),BC=document.getElementById('bc');
 function crumbs(parts){var up=parts.length>1?parts[parts.length-2][1]:'../';BC.innerHTML='<a class="gb" href="'+up+'">← Geri</a><a href="../">⌂ Ana sayfa</a>'+parts.map(function(x,i){return '<span class="s">›</span>'+(i<parts.length-1?'<a href="'+x[1]+'">'+x[0]+'</a>':'<b>'+x[0]+'</b>');}).join('');}
@@ -133,7 +136,7 @@ function detay(q,L2){var p=L2?q.lise:q.pano,kk=q.k+(L2?'l':'');
   '<div class="tg"><button class="b on" type="button">Bordo pano</button><button class="m" type="button">Mavi pano</button></div>'+
   '<a href="onizleme/'+kk+'-bordo.jpg?v=3" target="_blank" rel="noopener"><img class="pv" alt="Bitmiş pano görünümü" src="onizleme/'+kk+'-bordo.jpg?v=3"></a>'+
   '<div class="dl"><div class="col b"><h4>Bordo panolar için</h4>'+btn('Bordo','170x85','170 × 85 cm')+btn('Bordo','120x60','120 × 60 cm')+'</div>'+
-  '<div class="col m"><h4>Mavi panolar için</h4>'+btn('Mavi','170x85','170 × 85 cm')+btn('Mavi','120x60','120 × 60 cm')+'</div>'+'</div>';
+  '<div class="col m"><h4>Mavi panolar için</h4>'+btn('Mavi','170x85','170 × 85 cm')+btn('Mavi','120x60','120 × 60 cm')+'</div>'+'</div>'+(p.ek?'<div class="dl">'+p.ek.map(function(e){return '<div class="col b"><a href="'+e[0]+'"'+(e[3]?' download':'')+'>'+e[1]+'<small>'+e[2]+'</small></a></div>';}).join('')+'</div>':'');
  var bs=d.querySelectorAll('.tg button'),img=d.querySelector('.pv'),a=img.parentNode;
  bs.forEach(function(b){b.onclick=function(){bs.forEach(function(x){x.classList.remove('on')});b.classList.add('on');
   var f='onizleme/'+kk+'-'+(b.classList.contains('b')?'bordo':'mavi')+'.jpg?v=3';img.src=f;a.href=f;};});

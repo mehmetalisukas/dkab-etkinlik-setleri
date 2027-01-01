@@ -177,6 +177,7 @@ Mevlid Kandili için yedi ayrı konu, her biri ortaokul ve lise sürümlü ([kan
 | 6. Ailesi (Lise) | Saadet Hanesi | [Bordo](kandil/Mevlid-Panolari-6-Saadet-Hanesi-Lise-Bordo-Pano-170x85.pdf) · [Mavi](kandil/Mevlid-Panolari-6-Saadet-Hanesi-Lise-Mavi-Pano-170x85.pdf) | [Bordo](kandil/Mevlid-Panolari-6-Saadet-Hanesi-Lise-Bordo-Pano-120x60.pdf) · [Mavi](kandil/Mevlid-Panolari-6-Saadet-Hanesi-Lise-Mavi-Pano-120x60.pdf) |
 | 7. Hayatı | İnci İnci Siyer | [Bordo](kandil/Mevlid-Panolari-7-Inci-Inci-Siyer-Bordo-Pano-170x85.pdf) · [Mavi](kandil/Mevlid-Panolari-7-Inci-Inci-Siyer-Mavi-Pano-170x85.pdf) | [Bordo](kandil/Mevlid-Panolari-7-Inci-Inci-Siyer-Bordo-Pano-120x60.pdf) · [Mavi](kandil/Mevlid-Panolari-7-Inci-Inci-Siyer-Mavi-Pano-120x60.pdf) |
 | 7. Hayatı (Lise) | Nebevî Kronoloji | [Bordo](kandil/Mevlid-Panolari-7-Nebevi-Kronoloji-Lise-Bordo-Pano-170x85.pdf) · [Mavi](kandil/Mevlid-Panolari-7-Nebevi-Kronoloji-Lise-Mavi-Pano-170x85.pdf) | [Bordo](kandil/Mevlid-Panolari-7-Nebevi-Kronoloji-Lise-Bordo-Pano-120x60.pdf) · [Mavi](kandil/Mevlid-Panolari-7-Nebevi-Kronoloji-Lise-Mavi-Pano-120x60.pdf) |
+| 8. Süleyman Çelebi | Altı Asırlık Merhaba | [Bordo](kandil/Mevlid-Panolari-8-Alti-Asirlik-Merhaba-Bordo-Pano-170x85.pdf) · [Mavi](kandil/Mevlid-Panolari-8-Alti-Asirlik-Merhaba-Mavi-Pano-170x85.pdf) | [Bordo](kandil/Mevlid-Panolari-8-Alti-Asirlik-Merhaba-Bordo-Pano-120x60.pdf) · [Mavi](kandil/Mevlid-Panolari-8-Alti-Asirlik-Merhaba-Mavi-Pano-120x60.pdf) |
 
 Hat: Morgan Phoenix, Wikimedia Commons, CC BY-SA 3.0.
 
